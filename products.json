@@ -3688,5 +3688,293 @@
       "images/DetoD_Fo3Ey-1-6c523aa7fe8c.webp"
     ],
     "tag": "#gokrumantartütsü"
+  },
+  {
+    "id": "Detn_NKoKdG",
+    "name": "Tütsülük kalıbı",
+    "price": "2250 tl",
+    "description": "",
+    "category": "Tütsülük",
+    "image": "images/Detn_NKoKdG-1-0a8300c4ecc5.webp",
+    "images": [
+      "images/Detn_NKoKdG-1-0a8300c4ecc5.webp"
+    ],
+    "tag": "#gokrumantartütsü"
+  },
+  {
+    "id": "DeoOQ5MxEng",
+    "name": "Mumluk kalıbı",
+    "price": "450 tl",
+    "description": "",
+    "category": "Mumluk",
+    "image": "images/DeoOQ5MxEng-1-5cf03f6eec52.webp",
+    "images": [
+      "images/DeoOQ5MxEng-1-5cf03f6eec52.webp"
+    ],
+    "tag": "#gokrumum"
+  },
+  {
+    "id": "DeoOOocR9tS",
+    "name": "Mumluk kalıbı",
+    "price": "400 tl",
+    "description": "",
+    "category": "Mumluk",
+    "image": "images/DeoOOocR9tS-1-abf24c8009a5.webp",
+    "images": [
+      "images/DeoOOocR9tS-1-abf24c8009a5.webp"
+    ],
+    "tag": "#gokrumum"
+  },
+  {
+    "id": "DegfR3Rx5vE",
+    "name": "Vazo kalıbı",
+    "price": "kücük  1400 tl\nBüyük  3750 tl",
+    "description": "16 cm\n25 cm",
+    "category": "Vazo",
+    "image": "images/DegfR3Rx5vE-1-ebd38276479f.webp",
+    "images": [
+      "images/DegfR3Rx5vE-1-ebd38276479f.webp"
+    ],
+    "tag": "#gokruvazo1"
+  },
+  {
+    "id": "DecTo1To4zO",
+    "name": "Saksı kalıbı",
+    "price": "1990 tl",
+    "description": "",
+    "category": "Saksı",
+    "image": "images/DecTo1To4zO-1-48acd88b36a7.webp",
+    "images": [
+      "images/DecTo1To4zO-1-48acd88b36a7.webp"
+    ],
+    "tag": "#gokruhayvanlisaksi"
+  },
+  {
+    "id": "DecTmBdoyWF",
+    "name": "Saksı kalıbı",
+    "price": "1990 tl",
+    "description": "",
+    "category": "Saksı",
+    "image": "images/DecTmBdoyWF-1-4a82b8a71878.webp",
+    "images": [
+      "images/DecTmBdoyWF-1-4a82b8a71878.webp"
+    ],
+    "tag": "#gokruhayvansaksı"
+  },
+  {
+    "id": "DecThg9I_CI",
+    "name": "Saksı kalıbı",
+    "price": "1990 tl",
+    "description": "",
+    "category": "Saksı",
+    "image": "images/DecThg9I_CI-1-a5f2cd2d8792.webp",
+    "images": [
+      "images/DecThg9I_CI-1-a5f2cd2d8792.webp"
+    ],
+    "tag": "#gokruhayvansaksı"
+  },
+  {
+    "id": "DebzjebIy9Q",
+    "name": "Biblo kalıbı",
+    "price": "1950 tl",
+    "description": "18 cm",
+    "category": "Biblo",
+    "image": "images/DebzjebIy9Q-1-d61cf3c2223e.webp",
+    "images": [
+      "images/DebzjebIy9Q-1-d61cf3c2223e.webp"
+    ],
+    "tag": "#gokrukartalbiblo"
+  },
+  {
+    "id": "DeRXpoQoCtb",
+    "name": "Saksı kalıbı",
+    "price": "14cm  2500 tl\n18 cm 3500 tl",
+    "description": "10 cm950 t\n18 cm yükseklik 12.5\n14 cm yükseklik 10\n10 cm yükseklik 7.2",
+    "category": "Saksı",
+    "image": "images/DeRXpoQoCtb-1-28bf7c0820ff.webp",
+    "images": [
+      "images/DeRXpoQoCtb-1-28bf7c0820ff.webp"
+    ],
+    "tag": "#gokruhayvanlisaksi"
+  },
+  {
+    "id": "DePXw7PIlnN",
+    "name": "Tütsülük kalıbı",
+    "price": "1450 tl",
+    "description": "",
+    "category": "Tütsülük",
+    "image": "images/DePXw7PIlnN-1-a986569147bc.webp",
+    "images": [
+      "images/DePXw7PIlnN-1-a986569147bc.webp"
+    ],
+    "tag": "#gokrumantartütsü"
+  },
+  {
+    "id": "DePXiLeIHXC",
+    "name": "Silikon kalıp",
+    "price": "13 cm 750 tl\n17 cm 1450 tl",
+    "description": "",
+    "category": "Diğer",
+    "image": "images/DePXiLeIHXC-1-eae4dca07f23.webp",
+    "images": [
+      "images/DePXiLeIHXC-1-eae4dca07f23.webp"
+    ],
+    "tag": "#gokruduvarbalon"
+  },
+  {
+    "id": "DeOrOPFxfDd",
+    "name": "Kalıp",
+    "price": "10 cm 950₺\n14 cm 2.500₺\n18 cm 3500₺",
+    "description": "Kalıp",
+    "category": "Saksı",
+    "image": "images/DeOrOPFxfDd-1-9c9d42c151e5.webp",
+    "images": [
+      "images/DeOrOPFxfDd-1-9c9d42c151e5.webp"
+    ],
+    "tag": "#gokruhayvanlisaksi"
+  },
+  {
+    "id": "DeOrLzix4iV",
+    "name": "Kalıp",
+    "price": "10 cm 950₺\n14 cm 2.500₺\n18 cm 3500₺",
+    "description": "Kalıp",
+    "category": "Saksı",
+    "image": "images/DeOrLzix4iV-1-421669aa51d6.webp",
+    "images": [
+      "images/DeOrLzix4iV-1-421669aa51d6.webp"
+    ],
+    "tag": "#gokruhayvanlisaksi"
+  },
+  {
+    "id": "DeOrJNVxfIU",
+    "name": "Kalıp",
+    "price": "10 cm 950₺\n14 cm 2.500₺\n18 cm 3500₺",
+    "description": "Kalıp",
+    "category": "Saksı",
+    "image": "images/DeOrJNVxfIU-1-1d1fba052398.webp",
+    "images": [
+      "images/DeOrJNVxfIU-1-1d1fba052398.webp"
+    ],
+    "tag": "#gokruhayvanlisaksi"
+  },
+  {
+    "id": "DeOrGNLx4Wo",
+    "name": "Kalıp",
+    "price": "10 cm 950₺\n14 cm 2.500₺\n18 cm 3500₺",
+    "description": "Kalıp",
+    "category": "Saksı",
+    "image": "images/DeOrGNLx4Wo-1-2d9fb3abeb6a.webp",
+    "images": [
+      "images/DeOrGNLx4Wo-1-2d9fb3abeb6a.webp"
+    ],
+    "tag": "#gokruhayvanlisaksi"
+  },
+  {
+    "id": "DeOrEUlxd1S",
+    "name": "Kalıp",
+    "price": "10 cm 950₺\n14 cm 2.500₺\n18 cm 3500₺",
+    "description": "Kalıp\n18 cm yükseklik 15\n14 cm yükseklik 12.3\n10 cm yükseklik 8.7",
+    "category": "Saksı",
+    "image": "images/DeOrEUlxd1S-1-84f2823e6d37.webp",
+    "images": [
+      "images/DeOrEUlxd1S-1-84f2823e6d37.webp"
+    ],
+    "tag": "#gokruhayvanlisaksi"
+  },
+  {
+    "id": "DeOn1aFx2xG",
+    "name": "Kalıp",
+    "price": "10 cm 950₺\n14 cm 2.500₺\n18 cm 3750₺",
+    "description": "Kalıp",
+    "category": "Saksı",
+    "image": "images/DeOn1aFx2xG-1-c2533d644bb6.webp",
+    "images": [
+      "images/DeOn1aFx2xG-1-c2533d644bb6.webp"
+    ],
+    "tag": "#gokruhayvanlisaksi"
+  },
+  {
+    "id": "DeOnyMDR6r0",
+    "name": "Kalıp",
+    "price": "10 cm 950₺\n14 cm 2.500₺\n18 cm 3500₺",
+    "description": "Kalıp",
+    "category": "Saksı",
+    "image": "images/DeOnyMDR6r0-1-9e4274c995d0.webp",
+    "images": [
+      "images/DeOnyMDR6r0-1-9e4274c995d0.webp"
+    ],
+    "tag": "#gokruhayvanlisaksi"
+  },
+  {
+    "id": "DeOniwuRfS2",
+    "name": "Kalıp",
+    "price": "10 cm 950₺\n14 cm 2.500₺\n18 cm 3500₺",
+    "description": "Kalıp",
+    "category": "Saksı",
+    "image": "images/DeOniwuRfS2-1-ec2f18476fca.webp",
+    "images": [
+      "images/DeOniwuRfS2-1-ec2f18476fca.webp"
+    ],
+    "tag": "#gokruhayvanlisaksi"
+  },
+  {
+    "id": "DeOnflHxjCL",
+    "name": "Kalıp",
+    "price": "10 cm 950₺\n14 cm 2.500₺\n18 cm 3500₺",
+    "description": "Kalıp",
+    "category": "Saksı",
+    "image": "images/DeOnflHxjCL-1-cf6c30aa2861.webp",
+    "images": [
+      "images/DeOnflHxjCL-1-cf6c30aa2861.webp"
+    ],
+    "tag": "#gokruhayvanlisaksi"
+  },
+  {
+    "id": "DeOncBYRQfy",
+    "name": "Kalıp",
+    "price": "10 cm 950₺\n14 cm 2.500₺\n18 cm 3500₺",
+    "description": "Kalıp",
+    "category": "Saksı",
+    "image": "images/DeOncBYRQfy-1-55f02c573c8a.webp",
+    "images": [
+      "images/DeOncBYRQfy-1-55f02c573c8a.webp"
+    ],
+    "tag": "#gokruhayvanlisaksi"
+  },
+  {
+    "id": "DeOnYs4R7lo",
+    "name": "Kalıp",
+    "price": "10 cm 950₺\n14 cm 2.500₺\n18 cm 3500₺",
+    "description": "Kalıp",
+    "category": "Saksı",
+    "image": "images/DeOnYs4R7lo-1-1e02f713cb0a.webp",
+    "images": [
+      "images/DeOnYs4R7lo-1-1e02f713cb0a.webp"
+    ],
+    "tag": "#gokruhayvanlisaksi"
+  },
+  {
+    "id": "DeOMkqlItNo",
+    "name": "Tütsülük kalıbı",
+    "price": "2450 tl",
+    "description": "",
+    "category": "Tütsülük",
+    "image": "images/DeOMkqlItNo-1-d6239f797273.webp",
+    "images": [
+      "images/DeOMkqlItNo-1-d6239f797273.webp"
+    ],
+    "tag": "#gokrututsukartal"
+  },
+  {
+    "id": "DeJad1XRa0e",
+    "name": "Kalıp",
+    "price": "15 cm. 3650tl\n13 cm. 2750 tl\n12 cm. 1650 tl",
+    "description": "Kalıp",
+    "category": "Saksı",
+    "image": "images/DeJad1XRa0e-1-1fdf1673f9f8.webp",
+    "images": [
+      "images/DeJad1XRa0e-1-1fdf1673f9f8.webp"
+    ],
+    "tag": "#gokruhayvanlisaksi"
   }
 ]
