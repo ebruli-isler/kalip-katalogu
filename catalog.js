@@ -30,7 +30,7 @@ let activePhotoIndex = 0;
 function selectPhoto(index) {
   if (!activePhotos.length) return;
   activePhotoIndex = (index + activePhotos.length) % activePhotos.length;
-  detailImage.src = activePhotos[activePhotoIndex];
+  detailImage.src = activePhotos[activePhotoIndex] + "?v=3";
   for (const [idx, btn] of [...thumbnails.children].entries()) {
     btn.setAttribute('aria-pressed', String(idx === activePhotoIndex));
   }
@@ -50,7 +50,7 @@ function showProduct(item) {
   detailDescription.hidden = !detailDescription.textContent;
   detailImage.hidden = !photos.length;
   detailImage.alt = name;
-  if (photos.length) detailImage.src = photos[0];
+  if (photos.length) detailImage.src = photos[0] + "?v=3";
   thumbnails.replaceChildren();
   if (photos.length > 1) {
     for (const [index, src] of photos.entries()) {
@@ -60,7 +60,7 @@ function showProduct(item) {
       button.setAttribute('aria-label', 'Fotoğraf ' + (index + 1));
       button.setAttribute('aria-pressed', String(index === 0));
       thumb.alt = '';
-      thumb.src = src;
+      thumb.src = src + "?v=3";
       button.append(thumb);
       button.addEventListener('click', () => selectPhoto(index));
       thumbnails.append(button);
@@ -94,7 +94,7 @@ function card(item) {
     media.className = 'product-media';
     const image = document.createElement('img');
     image.className = 'product-photo';
-    image.src = photo;
+    image.src = photo + "?v=3";
     image.loading = 'lazy';
     image.alt = '';
     media.append(image);
