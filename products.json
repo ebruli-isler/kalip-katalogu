@@ -2233,5 +2233,269 @@
       "images/DfsreUIP64A-1-fee05b1ff7d3.webp"
     ],
     "tag": "#gokrumum2"
+  },
+  {
+    "id": "DfsrZfTv2Qn",
+    "name": "Mumluk kalıbı",
+    "price": "15 cm  1150 tl",
+    "description": "1 adet",
+    "category": "Mumluk",
+    "image": "images/DfsrZfTv2Qn-1-007e2cd27bc7.webp",
+    "images": [
+      "images/DfsrZfTv2Qn-1-007e2cd27bc7.webp"
+    ],
+    "tag": "#gokrumumluk1"
+  },
+  {
+    "id": "DfsrVVBh0Ut",
+    "name": "Vazo kalıbı",
+    "price": "15 vazo  1490 tl\n15 cm Şamdan 1150 tl",
+    "description": "",
+    "category": "Vazo",
+    "image": "images/DfsrVVBh0Ut-1-1bf5b7ebee17.webp",
+    "images": [
+      "images/DfsrVVBh0Ut-1-1bf5b7ebee17.webp"
+    ],
+    "tag": "#gokruvazo1"
+  },
+  {
+    "id": "DfsrTEauuQn",
+    "name": "Silikon kalıp",
+    "price": "Ortadakı 13 cm 990 tl",
+    "description": "15 cm.  Adet  1150 tl sag ve sol dakı model",
+    "category": "Diğer",
+    "image": "images/DfsrTEauuQn-1-104ac170f1e3.webp",
+    "images": [
+      "images/DfsrTEauuQn-1-104ac170f1e3.webp"
+    ],
+    "tag": "#gokrumum2"
+  },
+  {
+    "id": "DfsrOiaBZCP",
+    "name": "Silikon kalıp",
+    "price": "12 cm 950 tl",
+    "description": "",
+    "category": "Diğer",
+    "image": "images/DfsrOiaBZCP-1-388f65c6cfc5.webp",
+    "images": [
+      "images/DfsrOiaBZCP-1-388f65c6cfc5.webp"
+    ],
+    "tag": "#gokrumum2"
+  },
+  {
+    "id": "DfsrLnshQzG",
+    "name": "Mevlana kalıbı",
+    "price": "11 cM 800 tl\n20 cm 1250 tl",
+    "description": "",
+    "category": "Mevlana",
+    "image": "images/DfsrLnshQzG-1-7152007fa055.webp",
+    "images": [
+      "images/DfsrLnshQzG-1-7152007fa055.webp"
+    ],
+    "tag": "#gokrumevlana48"
+  },
+  {
+    "id": "DfsrHCshCoM",
+    "name": "Mevlana kalıbı",
+    "price": "12.5  cm 700 tl\n20 cm 1250 tl",
+    "description": "",
+    "category": "Mevlana",
+    "image": "images/DfsrHCshCoM-1-2d52641eeb12.webp",
+    "images": [
+      "images/DfsrHCshCoM-1-2d52641eeb12.webp"
+    ],
+    "tag": "#gokrumevlana48"
+  },
+  {
+    "id": "DfsrEnxhd8h",
+    "name": "Mevlana kalıbı",
+    "price": "12.5 cm 700 tl\n20 cm 1250 tl",
+    "description": "",
+    "category": "Mevlana",
+    "image": "images/DfsrEnxhd8h-1-ac5235da920d.webp",
+    "images": [
+      "images/DfsrEnxhd8h-1-ac5235da920d.webp"
+    ],
+    "tag": "#gokrumevlana48"
+  },
+  {
+    "id": "DfsrBC2N5Hs",
+    "name": "Mevlana kalıbı",
+    "price": "850 tl",
+    "description": "8.5x10 cm",
+    "category": "Mevlana",
+    "image": "images/DfsrBC2N5Hs-1-9da6bb6cadcf.webp",
+    "images": [
+      "images/DfsrBC2N5Hs-1-9da6bb6cadcf.webp"
+    ],
+    "tag": "#gokrumevlana48"
+  },
+  {
+    "id": "DfrOYANPkGJ",
+    "name": "Silikon kalıp",
+    "price": "400 tl",
+    "description": "",
+    "category": "Diğer",
+    "image": "images/DfrOYANPkGJ-1-890bfb5f624c.webp",
+    "images": [
+      "images/DfrOYANPkGJ-1-890bfb5f624c.webp"
+    ],
+    "tag": "#gokrumum1"
+  },
+  {
+    "id": "DfrOJLZxGZJ",
+    "name": "Silikon kalıp",
+    "price": "400 tl",
+    "description": "",
+    "category": "Diğer",
+    "image": "images/DfrOJLZxGZJ-1-b5673b32d6ae.webp",
+    "images": [
+      "images/DfrOJLZxGZJ-1-b5673b32d6ae.webp"
+    ],
+    "tag": "#gokrumum2"
+  },
+  {
+    "id": "DfrOCpzhIcd",
+    "name": "Mumluk kalıbı",
+    "price": "1250 tl",
+    "description": "",
+    "category": "Mumluk",
+    "image": "images/DfrOCpzhIcd-1-31ba5ef51e90.webp",
+    "images": [
+      "images/DfrOCpzhIcd-1-31ba5ef51e90.webp"
+    ],
+    "tag": "#gokrumumluk1"
+  },
+  {
+    "id": "DfrJ7ewxFFk",
+    "name": "Kapaklı kutu kalıbı",
+    "price": "550 tl",
+    "description": "",
+    "category": "Kapaklı kutu",
+    "image": "images/DfrJ7ewxFFk-1-0b9d46856e4b.webp",
+    "images": [
+      "images/DfrJ7ewxFFk-1-0b9d46856e4b.webp"
+    ],
+    "tag": "#gokrukapaklikutu"
+  },
+  {
+    "id": "DfrJ5NiR_eP",
+    "name": "Tütsülük kalıbı",
+    "price": "1450 tl",
+    "description": "",
+    "category": "Tütsülük",
+    "image": "images/DfrJ5NiR_eP-1-85fa52eb5159.webp",
+    "images": [
+      "images/DfrJ5NiR_eP-1-85fa52eb5159.webp"
+    ],
+    "tag": "#gokrutütsü1"
+  },
+  {
+    "id": "Dfpj1xqB7tI",
+    "name": "Magnet kalıbı",
+    "price": "200 tl",
+    "description": "",
+    "category": "Magnet",
+    "image": "images/Dfpj1xqB7tI-1-9c03919c1c54.webp",
+    "images": [
+      "images/Dfpj1xqB7tI-1-9c03919c1c54.webp"
+    ],
+    "tag": "#gokrumagnet"
+  },
+  {
+    "id": "DfpjztVBVHP",
+    "name": "Magnet kalıbı",
+    "price": "200 tl",
+    "description": "",
+    "category": "Magnet",
+    "image": "images/DfpjztVBVHP-1-d1e74da7167f.webp",
+    "images": [
+      "images/DfpjztVBVHP-1-d1e74da7167f.webp"
+    ],
+    "tag": "#gokrumagnet"
+  },
+  {
+    "id": "DfjuLbzxw4C",
+    "name": "Saksı kalıbı",
+    "price": "800 tl",
+    "description": "",
+    "category": "Saksı",
+    "image": "images/DfjuLbzxw4C-1-0f54f5137dd6.webp",
+    "images": [
+      "images/DfjuLbzxw4C-1-0f54f5137dd6.webp"
+    ],
+    "tag": "#gokrusaksı"
+  },
+  {
+    "id": "DfjowE6Rs1R",
+    "name": "Silikon kalıp",
+    "price": "550 tl",
+    "description": "",
+    "category": "Diğer",
+    "image": "images/DfjowE6Rs1R-1-07acf1d03770.webp",
+    "images": [
+      "images/DfjowE6Rs1R-1-07acf1d03770.webp"
+    ],
+    "tag": "#gokruküllük"
+  },
+  {
+    "id": "DfjolKPRuP1",
+    "name": "Silikon kalıp",
+    "price": "500 tl",
+    "description": "",
+    "category": "Diğer",
+    "image": "images/DfjolKPRuP1-1-93a1123c508d.webp",
+    "images": [
+      "images/DfjolKPRuP1-1-93a1123c508d.webp"
+    ],
+    "tag": "#gokruküllük"
+  },
+  {
+    "id": "DfjocS1x8wX",
+    "name": "Saksı kalıbı",
+    "price": "750 tl",
+    "description": "",
+    "category": "Saksı",
+    "image": "images/DfjocS1x8wX-1-65b76cf35ef3.webp",
+    "images": [
+      "images/DfjocS1x8wX-1-65b76cf35ef3.webp"
+    ],
+    "tag": "#gokrusaksı"
+  },
+  {
+    "id": "DfjoPPtRtSo",
+    "name": "Silikon kalıp",
+    "price": "adet 600 tl",
+    "description": "",
+    "category": "Diğer",
+    "image": "images/DfjoPPtRtSo-1-5528993a55e1.webp",
+    "images": [
+      "images/DfjoPPtRtSo-1-5528993a55e1.webp"
+    ],
+    "tag": "#gokruküllük"
+  },
+  {
+    "id": "DfjoDhkxsG7",
+    "name": "Saksı kalıbı",
+    "price": "690 tl",
+    "description": "",
+    "category": "Saksı",
+    "image": "images/DfjoDhkxsG7-1-a188eac4e32f.webp",
+    "images": [
+      "images/DfjoDhkxsG7-1-a188eac4e32f.webp"
+    ],
+    "tag": "#gokrusaksi"
+  },
+  {
+    "id": "Dfjnw7ox2a4",
+    "name": "Kapaklı kutu kalıbı",
+    "price": "950 tl",
+    "description": "",
+    "category": "Kapaklı kutu",
+    "image": "images/Dfjnw7ox2a4-1-c083084ce314.webp",
+    "images": [
+      "images/Dfjnw7ox2a4-1-c083084ce314.webp"
+    ],
+    "tag": "#gokrukapaklikutu"
   }
 ]
