@@ -1,7 +1,9 @@
 const query = document.querySelector('#query');
 const category = document.querySelector('#category');
+const chips = document.querySelector('#chips');
 const products = document.querySelector('#products');
 const results = document.querySelector('#results');
+const totalBadge = document.querySelector('#total-badge');
 const modal = document.querySelector('#detail');
 const detailImage = document.querySelector('#detail-image');
 const detailName = document.querySelector('#detail-name');
@@ -22,12 +24,28 @@ const text = (tag, value, className) => {
   return element;
 };
 
+let activePhotos = [];
+let activePhotoIndex = 0;
+
+function selectPhoto(index) {
+  if (!activePhotos.length) return;
+  activePhotoIndex = (index + activePhotos.length) % activePhotos.length;
+  detailImage.src = activePhotos[activePhotoIndex];
+  for (const [idx, btn] of [...thumbnails.children].entries()) {
+    btn.setAttribute('aria-pressed', String(idx === activePhotoIndex));
+  }
+}
+
 function showProduct(item) {
   const photos = gallery(item);
   const name = nameOf(item);
+  activePhotos = photos;
+  activePhotoIndex = 0;
   detailName.textContent = name;
   detailCategory.textContent = item.category || '';
+  detailCategory.hidden = !item.category;
   detailPrices.replaceChildren(...prices(item).map(line => text('p', line)));
+  detailPrices.hidden = !detailPrices.children.length;
   detailDescription.textContent = lines(item.description).filter(line => fold(line) !== fold(name)).join('\n');
   detailDescription.hidden = !detailDescription.textContent;
   detailImage.hidden = !photos.length;
@@ -44,10 +62,7 @@ function showProduct(item) {
       thumb.alt = '';
       thumb.src = src;
       button.append(thumb);
-      button.addEventListener('click', () => {
-        detailImage.src = src;
-        for (const other of thumbnails.children) other.setAttribute('aria-pressed', String(other === button));
-      });
+      button.addEventListener('click', () => selectPhoto(index));
       thumbnails.append(button);
     }
   }
@@ -58,22 +73,35 @@ document.querySelector('#close').addEventListener('click', () => modal.close());
 modal.addEventListener('click', event => {
   if (event.target === modal) modal.close();
 });
+modal.addEventListener('keydown', event => {
+  if (activePhotos.length > 1 && (event.key === 'ArrowRight' || event.key === 'ArrowLeft')) {
+    event.preventDefault();
+    selectPhoto(activePhotoIndex + (event.key === 'ArrowRight' ? 1 : -1));
+  }
+});
 
 function card(item) {
   const article = document.createElement('article');
   const button = document.createElement('button');
-  const photo = gallery(item)[0];
+  const photos = gallery(item);
+  const photo = photos[0];
   const name = nameOf(item);
   button.type = 'button';
   button.className = 'product';
   button.addEventListener('click', () => showProduct(item));
   if (photo) {
+    const media = document.createElement('span');
+    media.className = 'product-media';
     const image = document.createElement('img');
     image.className = 'product-photo';
     image.src = photo;
     image.loading = 'lazy';
     image.alt = '';
-    button.append(image);
+    media.append(image);
+    if (photos.length > 1) {
+      media.append(text('span', photos.length + ' fotoğraf', 'photo-count'));
+    }
+    button.append(media);
   }
   const copy = document.createElement('span');
   copy.className = 'product-copy';
@@ -86,25 +114,57 @@ function card(item) {
   return article;
 }
 
+function syncChips() {
+  for (const chip of chips.children) {
+    chip.setAttribute('aria-pressed', String(chip.dataset.value === category.value));
+  }
+}
+
 function render(rows) {
   const term = fold(query.value.trim());
   const filtered = rows.filter(item => (!category.value || item.category === category.value)
     && fold([nameOf(item), item.description, item.category, item.tag].join(' ')).includes(term));
-  products.replaceChildren(...filtered.map(card));
-  results.textContent = filtered.length ? filtered.length + ' ürün' : 'Ürün bulunamadı.';
+  if (filtered.length) {
+    products.replaceChildren(...filtered.map(card));
+    results.textContent = filtered.length + ' ürün listeleniyor';
+  } else {
+    const empty = text('p', 'Aradığınız kriterlere uygun kalıp bulunamadı.', 'empty-state');
+    products.replaceChildren(empty);
+    results.textContent = '0 ürün';
+  }
+  syncChips();
 }
 
 fetch('products.json', { cache: 'no-cache' }).then(response => {
   if (!response.ok) throw Error(response.status);
   return response.json();
 }).then(rows => {
-  for (const value of [...new Set(rows.map(item => item.category).filter(Boolean))].sort((a,b) => a.localeCompare(b, 'tr'))) {
-    category.add(new Option(value, value));
+  if (totalBadge) totalBadge.textContent = rows.length + ' Kalıp Çeşidi';
+  const counts = new Map();
+  for (const item of rows) {
+    if (item.category) counts.set(item.category, (counts.get(item.category) || 0) + 1);
   }
+  const sorted = [...counts.keys()].sort((a, b) => a.localeCompare(b, 'tr'));
+  for (const value of sorted) {
+    category.add(new Option(value + ' (' + counts.get(value) + ')', value));
+  }
+  const addChip = (label, value) => {
+    const btn = text('button', label, 'chip');
+    btn.type = 'button';
+    btn.dataset.value = value;
+    btn.setAttribute('aria-pressed', String(value === category.value));
+    btn.addEventListener('click', () => {
+      category.value = value;
+      render(rows);
+    });
+    chips.append(btn);
+  };
+  addChip('Tümü (' + rows.length + ')', '');
+  for (const value of sorted) addChip(value + ' (' + counts.get(value) + ')', value);
+
   query.addEventListener('input', () => render(rows));
   category.addEventListener('change', () => render(rows));
   render(rows);
 }).catch(() => {
   results.textContent = 'Katalog yüklenemedi. Sayfayı yenileyip tekrar dene.';
 });
-

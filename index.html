@@ -3,21 +3,38 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Silikon kalıpların fotoğraflarını, ölçülerini ve fiyatlarını inceleyin.">
+<meta name="description" content="Ebruli İşler silikon kalıp kataloğu — fotoğrafları, ölçüleri ve güncel fiyatları inceleyin.">
 <title>Ebruli İşler · Kalıp Kataloğu</title>
-<link rel="stylesheet" href="catalog.css?v=a8a70c2a68">
-<script defer src="catalog.js?v=45e463b2ec"></script>
+<link rel="stylesheet" href="catalog.css?v=61fe01fc09">
+<script defer src="catalog.js?v=9f71295ce3"></script>
 </head>
 <body>
-<header class="masthead"><div class="wrap"><p class="brand">Ebruli İşler</p><h1>Kalıp Kataloğu</h1></div></header>
-<main class="wrap">
-  <div class="filters">
-    <label>Ürün ara<input id="query" type="search" placeholder="Örn. kapaklı kutu"></label>
-    <label>Kategori<select id="category"><option value="">Tüm kategoriler</option></select></label>
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <div>
+      <p class="brand">Ebruli İşler · Silikon Kalıp Atölyesi</p>
+      <h1>Kalıp Kataloğu</h1>
+      <p class="subtitle">Tüm silikon kalıplarımızı kategorilere göre inceleyebilir, detay ve fiyat bilgilerine ulaşabilirsiniz.</p>
+    </div>
+    <span class="hero-badge" id="total-badge">Katalog yükleniyor…</span>
   </div>
-  <p class="results" id="results" role="status">Ürünler yükleniyor…</p>
+</header>
+<main class="wrap">
+  <section class="controls" aria-label="Arama ve filtreler">
+    <div class="filters">
+      <label>Ürün ara<input id="query" type="search" placeholder="Örn. saksı, mevlana, kapaklı kutu…"></label>
+      <label>Kategori<select id="category"><option value="">Tüm kategoriler</option></select></label>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Hızlı kategori filtreleri"></div>
+  </section>
+  <div class="results-bar">
+    <p class="results" id="results" role="status">Ürünler yükleniyor…</p>
+  </div>
   <div class="products" id="products"></div>
 </main>
+<footer class="site-footer">
+  <div class="wrap">Ebruli İşler · Silikon Kalıp Kataloğu</div>
+</footer>
 <dialog id="detail" aria-labelledby="detail-name">
   <div class="detail">
     <button type="button" id="close" class="close" aria-label="Kapat">×</button>
