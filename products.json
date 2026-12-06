@@ -1,0 +1,566 @@
+[
+  {
+    "id": "De4DcWBRtx7",
+    "name": "Kapaklı mumluk",
+    "price": "Büyük kalıp 1 450\nOrta kalıp 1.350₺\nKüçük kalıp 1150₺",
+    "description": "Kapaklı mumluk",
+    "category": "Mumluk",
+    "image": "images/De4DcWBRtx7.webp",
+    "images": [
+      "images/De4DcWBRtx7.webp"
+    ],
+    "tag": "#gokrukalıp"
+  },
+  {
+    "id": "DgTNsoDxTVO",
+    "name": "Saksı, kupa üstü ve lokumluk",
+    "price": "Saksı 1650 tl\nKupa üstü 150 tl\nLokumluk 350 tl",
+    "description": "Saksı kız 16 cm\nKupa üstü 6 cm\nLokumluk 6 cm cap",
+    "category": "Set",
+    "image": "images/DgTNsoDxTVO.webp",
+    "images": [
+      "images/DgTNsoDxTVO.webp"
+    ],
+    "tag": "#gokruset48"
+  },
+  {
+    "id": "DgcljEjIQ1u",
+    "name": "Sepet görünümlü kapaklı kutu",
+    "price": "adet 800 tl",
+    "description": "",
+    "category": "Kapaklı kutu",
+    "image": "images/DgcljEjIQ1u.webp",
+    "images": [
+      "images/DgcljEjIQ1u.webp"
+    ],
+    "tag": "#gokrukapaklikutu"
+  },
+  {
+    "id": "DgcldbgI1DG",
+    "name": "Magnet · gI1DG",
+    "price": "225 tl",
+    "description": "",
+    "category": "Magnet",
+    "image": "images/DgcldbgI1DG.webp",
+    "images": [
+      "images/DgcldbgI1DG.webp"
+    ],
+    "tag": "#gokrumagnet"
+  },
+  {
+    "id": "DgclX7IILZK",
+    "name": "Magnet · IILZK",
+    "price": "250 tl",
+    "description": "",
+    "category": "Magnet",
+    "image": "images/DgclX7IILZK.webp",
+    "images": [
+      "images/DgclX7IILZK.webp"
+    ],
+    "tag": "#gokrumagnet"
+  },
+  {
+    "id": "DgclSBNoO4h",
+    "name": "Magnet · NoO4h",
+    "price": "200 tl",
+    "description": "",
+    "category": "Magnet",
+    "image": "images/DgclSBNoO4h.webp",
+    "images": [
+      "images/DgclSBNoO4h.webp"
+    ],
+    "tag": "#gokrumagnet"
+  },
+  {
+    "id": "DgclMfYodOl",
+    "name": "Magnet · YodOl",
+    "price": "225 tl",
+    "description": "",
+    "category": "Magnet",
+    "image": "images/DgclMfYodOl.webp",
+    "images": [
+      "images/DgclMfYodOl.webp"
+    ],
+    "tag": "#gokrumagnet"
+  },
+  {
+    "id": "DgclGzvou9h",
+    "name": "Magnet · vou9h",
+    "price": "225 tl",
+    "description": "",
+    "category": "Magnet",
+    "image": "images/DgclGzvou9h.webp",
+    "images": [
+      "images/DgclGzvou9h.webp"
+    ],
+    "tag": "#gokrumagnet"
+  },
+  {
+    "id": "DgclAw9ou-S",
+    "name": "Magnet · 9ou-S",
+    "price": "225 tl",
+    "description": "",
+    "category": "Magnet",
+    "image": "images/DgclAw9ou-S.webp",
+    "images": [
+      "images/DgclAw9ou-S.webp"
+    ],
+    "tag": "#gokrumagnet"
+  },
+  {
+    "id": "Dgck6CWoXKX",
+    "name": "Magnet · WoXKX",
+    "price": "200 tl",
+    "description": "",
+    "category": "Magnet",
+    "image": "images/Dgck6CWoXKX.webp",
+    "images": [
+      "images/Dgck6CWoXKX.webp"
+    ],
+    "tag": "#gokrumagnet"
+  },
+  {
+    "id": "Dgck01CIHWl",
+    "name": "Magnet · CIHWl",
+    "price": "225 tl",
+    "description": "",
+    "category": "Magnet",
+    "image": "images/Dgck01CIHWl.webp",
+    "images": [
+      "images/Dgck01CIHWl.webp"
+    ],
+    "tag": "#gokrumagnet"
+  },
+  {
+    "id": "DgcktpBIN0c",
+    "name": "Magnet · BIN0c",
+    "price": "250 tl",
+    "description": "",
+    "category": "Magnet",
+    "image": "images/DgcktpBIN0c-1-8a695a73ef53.webp",
+    "images": [
+      "images/DgcktpBIN0c-1-8a695a73ef53.webp"
+    ],
+    "tag": "#gokrumagnet"
+  },
+  {
+    "id": "Dgckn8pIzlc",
+    "name": "Magnet · pIzlc",
+    "price": "225 tl",
+    "description": "",
+    "category": "Magnet",
+    "image": "images/Dgckn8pIzlc-1-5d83ef2a1197.webp",
+    "images": [
+      "images/Dgckn8pIzlc-1-5d83ef2a1197.webp"
+    ],
+    "tag": "#gokrumagnet"
+  },
+  {
+    "id": "Dgckiu5oMnh",
+    "name": "Magnet · 5oMnh",
+    "price": "225 tl",
+    "description": "",
+    "category": "Magnet",
+    "image": "images/Dgckiu5oMnh-1-e6377c9acb04.webp",
+    "images": [
+      "images/Dgckiu5oMnh-1-e6377c9acb04.webp"
+    ],
+    "tag": "#gokrumagnet"
+  },
+  {
+    "id": "DgckdHyIeBb",
+    "name": "Magnet · yIeBb",
+    "price": "225 tl",
+    "description": "",
+    "category": "Magnet",
+    "image": "images/DgckdHyIeBb-1-2fbc4ba1a1d2.webp",
+    "images": [
+      "images/DgckdHyIeBb-1-2fbc4ba1a1d2.webp"
+    ],
+    "tag": "#gokrumagnet"
+  },
+  {
+    "id": "DgckXtkI1vD",
+    "name": "Magnet · kI1vD",
+    "price": "225 tl",
+    "description": "",
+    "category": "Magnet",
+    "image": "images/DgckXtkI1vD-1-57e365b419cd.webp",
+    "images": [
+      "images/DgckXtkI1vD-1-57e365b419cd.webp"
+    ],
+    "tag": "#gokrumagnet"
+  },
+  {
+    "id": "DgckORAIbbc",
+    "name": "Magnet · AIbbc",
+    "price": "225 tl",
+    "description": "",
+    "category": "Magnet",
+    "image": "images/DgckORAIbbc-1-b1515cb27d2e.webp",
+    "images": [
+      "images/DgckORAIbbc-1-b1515cb27d2e.webp"
+    ],
+    "tag": "#gokrumagnet"
+  },
+  {
+    "id": "DgckDtuI-Wf",
+    "name": "Magnet · uI-Wf",
+    "price": "225 tl",
+    "description": "",
+    "category": "Magnet",
+    "image": "images/DgckDtuI-Wf-1-a58f02aa1f3a.webp",
+    "images": [
+      "images/DgckDtuI-Wf-1-a58f02aa1f3a.webp"
+    ],
+    "tag": "#gokrumagnet"
+  },
+  {
+    "id": "Dgcj9CTI-Bq",
+    "name": "Magnet · TI-Bq",
+    "price": "200 tl",
+    "description": "",
+    "category": "Magnet",
+    "image": "images/Dgcj9CTI-Bq-1-c56e49617fb9.webp",
+    "images": [
+      "images/Dgcj9CTI-Bq-1-c56e49617fb9.webp"
+    ],
+    "tag": "#gokrumagnet"
+  },
+  {
+    "id": "DgcjzcwI13T",
+    "name": "Magnet · wI13T",
+    "price": "250 tl",
+    "description": "",
+    "category": "Magnet",
+    "image": "images/DgcjzcwI13T-1-d6e5f60bdf9f.webp",
+    "images": [
+      "images/DgcjzcwI13T-1-d6e5f60bdf9f.webp"
+    ],
+    "tag": "#gokrumagnet"
+  },
+  {
+    "id": "Dgcjw1xI4xS",
+    "name": "Magnet · xI4xS",
+    "price": "225 tl",
+    "description": "",
+    "category": "Magnet",
+    "image": "images/Dgcjw1xI4xS-1-0f50013e4a10.webp",
+    "images": [
+      "images/Dgcjw1xI4xS-1-0f50013e4a10.webp"
+    ],
+    "tag": "#gokrumagnet"
+  },
+  {
+    "id": "DgcjIgeIt8m",
+    "name": "Kalıp · eIt8m",
+    "price": "1550 tl",
+    "description": "",
+    "category": "Diğer",
+    "image": "images/DgcjIgeIt8m-1-3b0147a19764.webp",
+    "images": [
+      "images/DgcjIgeIt8m-1-3b0147a19764.webp"
+    ],
+    "tag": "#gokrumevlana48"
+  },
+  {
+    "id": "Dgcf738iJyR",
+    "name": "Kalıp · 8iJyR",
+    "price": "1550 tl",
+    "description": "",
+    "category": "Diğer",
+    "image": "images/Dgcf738iJyR-1-f50403acab92.webp",
+    "images": [
+      "images/Dgcf738iJyR-1-f50403acab92.webp"
+    ],
+    "tag": "#gokrumevlana48"
+  },
+  {
+    "id": "DgcQgxhRhy0",
+    "name": "Kalıp · hRhy0",
+    "price": "1250 tl",
+    "description": "11 cm cap",
+    "category": "Diğer",
+    "image": "images/DgcQgxhRhy0-1-6fe883f1b731.webp",
+    "images": [
+      "images/DgcQgxhRhy0-1-6fe883f1b731.webp"
+    ],
+    "tag": "#gokrumevlana48"
+  },
+  {
+    "id": "DgcQAx9Rph9",
+    "name": "Kalıp · 9Rph9",
+    "price": "10cm 850 tl\n15 cm 1250 tl\n20 cm 1950 tl",
+    "description": "",
+    "category": "Diğer",
+    "image": "images/DgcQAx9Rph9-1-ef36b2f6ba9c.webp",
+    "images": [
+      "images/DgcQAx9Rph9-1-ef36b2f6ba9c.webp"
+    ],
+    "tag": "#gokrumevlana48"
+  },
+  {
+    "id": "Dgb81FlxeM6",
+    "name": "Kalıp · lxeM6",
+    "price": "Kalıp fiyatı 1.950 tl",
+    "description": "Cap 15 cm",
+    "category": "Diğer",
+    "image": "images/Dgb81FlxeM6-1-fd7073f79149.webp",
+    "images": [
+      "images/Dgb81FlxeM6-1-fd7073f79149.webp"
+    ],
+    "tag": "#gokrumevlana48"
+  },
+  {
+    "id": "Dgb8yEdxYYM",
+    "name": "Kalıp · dxYYM",
+    "price": "Kalıp fiyatı 2.500₺",
+    "description": "Yükseklik 15 cm",
+    "category": "Diğer",
+    "image": "images/Dgb8yEdxYYM-1-aa2a8c386faa.webp",
+    "images": [
+      "images/Dgb8yEdxYYM-1-aa2a8c386faa.webp"
+    ],
+    "tag": "#gokrumevlana48"
+  },
+  {
+    "id": "Dgb8sENxKgs",
+    "name": "Kalıp · NxKgs",
+    "price": "kalıp 1250 tl",
+    "description": "17 cm 2 boyutlu",
+    "category": "Diğer",
+    "image": "images/Dgb8sENxKgs-1-7bfc9023372f.webp",
+    "images": [
+      "images/Dgb8sENxKgs-1-7bfc9023372f.webp"
+    ],
+    "tag": "#gokrumevlana48"
+  },
+  {
+    "id": "Dgb5XxKRN3r",
+    "name": "Kalıp · KRN3r",
+    "price": "2990 tl",
+    "description": "",
+    "category": "Diğer",
+    "image": "images/Dgb5XxKRN3r-1-84e4c318e011.webp",
+    "images": [
+      "images/Dgb5XxKRN3r-1-84e4c318e011.webp"
+    ],
+    "tag": "#gokrumevlana48"
+  },
+  {
+    "id": "Dgb5MfuRW--",
+    "name": "Kalıp · uRW--",
+    "price": "2990 tl",
+    "description": "",
+    "category": "Diğer",
+    "image": "images/Dgb5MfuRW---1-e0afdc5cecad.webp",
+    "images": [
+      "images/Dgb5MfuRW---1-e0afdc5cecad.webp"
+    ],
+    "tag": "#gokrumevlana48"
+  },
+  {
+    "id": "Dgb5CUnR8Vu",
+    "name": "Kalıp · nR8Vu",
+    "price": "2550 tl",
+    "description": "",
+    "category": "Diğer",
+    "image": "images/Dgb5CUnR8Vu-1-72d2ae04371a.webp",
+    "images": [
+      "images/Dgb5CUnR8Vu-1-72d2ae04371a.webp"
+    ],
+    "tag": "#gokrumevlana48"
+  },
+  {
+    "id": "Dgb40GAREih",
+    "name": "Mumluk · AREih",
+    "price": "350 tl",
+    "description": "",
+    "category": "Mumluk",
+    "image": "images/Dgb40GAREih-1-fc214d96aca6.webp",
+    "images": [
+      "images/Dgb40GAREih-1-fc214d96aca6.webp"
+    ],
+    "tag": "#gokrumumluk1"
+  },
+  {
+    "id": "Dgb4nYWRPWo",
+    "name": "Mumluk · WRPWo",
+    "price": "950 tl",
+    "description": "",
+    "category": "Mumluk",
+    "image": "images/Dgb4nYWRPWo-1-2d716e66904d.webp",
+    "images": [
+      "images/Dgb4nYWRPWo-1-2d716e66904d.webp"
+    ],
+    "tag": "#gokrumumluk1"
+  },
+  {
+    "id": "DgVSx_Vxjaj",
+    "name": "Kalıp · Vxjaj",
+    "price": "18 cm 1950 tl\n15 cm 1650 tl",
+    "description": "",
+    "category": "Diğer",
+    "image": "images/DgVSx_Vxjaj-1-3d61ad40b388.webp",
+    "images": [
+      "images/DgVSx_Vxjaj-1-3d61ad40b388.webp"
+    ],
+    "tag": "#gokrusevgili"
+  },
+  {
+    "id": "DgVSsYdRmK6",
+    "name": "Kalıp · dRmK6",
+    "price": "16 cm 2850 tl\n25 cm 3950 tl",
+    "description": "",
+    "category": "Diğer",
+    "image": "images/DgVSsYdRmK6-1-bd243788bfdb.webp",
+    "images": [
+      "images/DgVSsYdRmK6-1-bd243788bfdb.webp"
+    ],
+    "tag": "#gokrusunumkiztepsili"
+  },
+  {
+    "id": "DgVSoutxKbA",
+    "name": "Kalıp · txKbA",
+    "price": "990 tl",
+    "description": "11 cm",
+    "category": "Diğer",
+    "image": "images/DgVSoutxKbA-1-101812de9b1f.webp",
+    "images": [
+      "images/DgVSoutxKbA-1-101812de9b1f.webp"
+    ],
+    "tag": "#gokrusevgili"
+  },
+  {
+    "id": "DgVSmtgxHZO",
+    "name": "Kalıp · gxHZO",
+    "price": "990 tl",
+    "description": "11 cm",
+    "category": "Diğer",
+    "image": "images/DgVSmtgxHZO-1-1bdb3d12fc73.webp",
+    "images": [
+      "images/DgVSmtgxHZO-1-1bdb3d12fc73.webp"
+    ],
+    "tag": "#gokrusevgili"
+  },
+  {
+    "id": "DgVSkMYxJPv",
+    "name": "Kalıp · YxJPv",
+    "price": "1890 tl",
+    "description": "",
+    "category": "Diğer",
+    "image": "images/DgVSkMYxJPv-1-36a284d08483.webp",
+    "images": [
+      "images/DgVSkMYxJPv-1-36a284d08483.webp"
+    ],
+    "tag": "#gokrusevgili"
+  },
+  {
+    "id": "DgVSguxxGk4",
+    "name": "Kalıp · xxGk4",
+    "price": "2000 tl",
+    "description": "",
+    "category": "Diğer",
+    "image": "images/DgVSguxxGk4-1-c958d48f81ad.webp",
+    "images": [
+      "images/DgVSguxxGk4-1-c958d48f81ad.webp"
+    ],
+    "tag": "#gokrusevgili"
+  },
+  {
+    "id": "DgVSQ4zxO67",
+    "name": "Kalıp · zxO67",
+    "price": "adet 650 tl",
+    "description": "",
+    "category": "Diğer",
+    "image": "images/DgVSQ4zxO67-1-b39a6b052cd2.webp",
+    "images": [
+      "images/DgVSQ4zxO67-1-b39a6b052cd2.webp"
+    ],
+    "tag": "#gokrusaksı"
+  },
+  {
+    "id": "DgVSO4vRmlk",
+    "name": "Kalıp · vRmlk",
+    "price": "adet 650 tl",
+    "description": "",
+    "category": "Diğer",
+    "image": "images/DgVSO4vRmlk-1-4beab9b5b354.webp",
+    "images": [
+      "images/DgVSO4vRmlk-1-4beab9b5b354.webp"
+    ],
+    "tag": "#gokrusaksı"
+  },
+  {
+    "id": "DgVSL_wRQm-",
+    "name": "Kalıp · wRQm-",
+    "price": "2350 tl",
+    "description": "",
+    "category": "Diğer",
+    "image": "images/DgVSL_wRQm--1-431d6d98e5be.webp",
+    "images": [
+      "images/DgVSL_wRQm--1-431d6d98e5be.webp"
+    ],
+    "tag": "#gokrusaksı"
+  },
+  {
+    "id": "DgVSJu9xnIa",
+    "name": "Kalıp · 9xnIa",
+    "price": "2350 tl",
+    "description": "",
+    "category": "Diğer",
+    "image": "images/DgVSJu9xnIa-1-7254bc5f4d08.webp",
+    "images": [
+      "images/DgVSJu9xnIa-1-7254bc5f4d08.webp"
+    ],
+    "tag": "#gokrusaksı"
+  },
+  {
+    "id": "DgVB0QAxZQB",
+    "name": "Kalıp · AxZQB",
+    "price": "Samdan 1 adet 850 tl\nNoal sepetli m. 1850 tl",
+    "description": "Samdan 11 cm\nNoal sepet yüksekliği 13.3\nGenişlik cap 16 cm",
+    "category": "Diğer",
+    "image": "images/DgVB0QAxZQB-1-cf08ba484236.webp",
+    "images": [
+      "images/DgVB0QAxZQB-1-cf08ba484236.webp"
+    ],
+    "tag": "#gokrunoal"
+  },
+  {
+    "id": "DgTNw30xx2C",
+    "name": "Set · 0xx2C",
+    "price": "Saksı 1650 tl\nKupa üstü 150 tl\nLokumluk 350 tl",
+    "description": "Saksı kız 16 cm\nKupa üstü 6 cm\nLokumluk 6 cm cap",
+    "category": "Set",
+    "image": "images/DgTNw30xx2C-1-35f6bd3586f1.webp",
+    "images": [
+      "images/DgTNw30xx2C-1-35f6bd3586f1.webp"
+    ],
+    "tag": "#gokruset48"
+  },
+  {
+    "id": "DgTNuilRroC",
+    "name": "Set · lRroC",
+    "price": "Saksı 1650 tl\nKupa üstü 150 tl\nLokumluk 350 tl",
+    "description": "Saksı kız 16 cm\nKupa üstü 6 cm\nLokumluk 6 cm cap",
+    "category": "Set",
+    "image": "images/DgTNuilRroC-1-b8773f025adf.webp",
+    "images": [
+      "images/DgTNuilRroC-1-b8773f025adf.webp"
+    ],
+    "tag": "#gokruset48"
+  },
+  {
+    "id": "DgNT2rRxSMZ",
+    "name": "Kalıp · RxSMZ",
+    "price": "adet 200 tl",
+    "description": "",
+    "category": "Diğer",
+    "image": "images/DgNT2rRxSMZ-1-656a804ea446.webp",
+    "images": [
+      "images/DgNT2rRxSMZ-1-656a804ea446.webp"
+    ],
+    "tag": "#gokrusukülent"
+  }
+]

@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kalıp Kataloğu</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f1eb;color:#262822;font:16px system-ui,sans-serif}header{background:#20392f;color:#fff9eb;padding:48px max(5%,calc((100% - 1160px)/2))}h1{font:clamp(36px,7vw,70px) Georgia;margin:0}main{max-width:1160px;margin:auto;padding:28px 18px}.filters{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:22px}input,select{padding:11px;border:1px solid #b6b4a8;border-radius:7px;background:#fffdf7;font:inherit;color:inherit}input{flex:1;min-width:180px}#products{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:18px}article{background:#fffdf7;border:1px solid #ded8cb;border-radius:13px;overflow:hidden}img{width:100%;aspect-ratio:4/3;object-fit:contain;background:#e8e1d6;display:block}h2{margin:16px 16px 8px;font:25px Georgia}p{margin:0 16px 16px;white-space:pre-line;line-height:1.55}
+.gallery{display:flex;gap:6px;padding:8px 16px}.gallery button{background:#20392f;color:white;border:0;border-radius:5px;padding:5px 10px;cursor:pointer}.order{display:inline-block;margin:0 16px 16px;background:#20392f;color:white;border-radius:6px;padding:8px 12px;text-decoration:none}</style>
+<header><h1>Kalıp Kataloğu</h1></header>
+<main><div class="filters"><input id="query" type="search" placeholder="Ürün ara" aria-label="Ürün ara"><select id="category" aria-label="Kategori"><option value="">Tüm kategoriler</option></select></div><div id="products"></div><div id="status" role="status"></div></main>
+<script defer src="catalog.js"></script>
