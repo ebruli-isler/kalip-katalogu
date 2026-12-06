@@ -94,7 +94,7 @@ function render(rows) {
   results.textContent = filtered.length ? filtered.length + ' ürün' : 'Ürün bulunamadı.';
 }
 
-fetch('products.json').then(response => {
+fetch('products.json', { cache: 'no-cache' }).then(response => {
   if (!response.ok) throw Error(response.status);
   return response.json();
 }).then(rows => {
