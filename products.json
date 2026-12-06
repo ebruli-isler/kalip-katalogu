@@ -4840,5 +4840,305 @@
       "images/DdERotAswPT-1-835989c1a035.webp"
     ],
     "tag": "#gokrukalemlik"
+  },
+  {
+    "id": "DdERmKvMCPI",
+    "name": "Kalemlik kalıbı",
+    "price": "1150 tl",
+    "description": "",
+    "category": "Kalemlik",
+    "image": "images/DdERmKvMCPI-1-b2bed58a6e1b.webp",
+    "images": [
+      "images/DdERmKvMCPI-1-b2bed58a6e1b.webp"
+    ],
+    "tag": "#gokrukalemlik"
+  },
+  {
+    "id": "Dc_9iVgRwF3",
+    "name": "Silikon kalıp",
+    "price": "1250 tl",
+    "description": "",
+    "category": "Diğer",
+    "image": "images/Dc_9iVgRwF3-1-3e43f9f5376f.webp",
+    "images": [
+      "images/Dc_9iVgRwF3-1-3e43f9f5376f.webp"
+    ],
+    "tag": "#gokruduvarsusu"
+  },
+  {
+    "id": "Dc_JgwEItBK",
+    "name": "Lokumluk kalıbı",
+    "price": "Küçük 850 tl",
+    "description": "Büyük 2250",
+    "category": "Lokumluk",
+    "image": "images/Dc_JgwEItBK-1-f4ee50d6f3e2.webp",
+    "images": [
+      "images/Dc_JgwEItBK-1-f4ee50d6f3e2.webp"
+    ],
+    "tag": "#gokrulokumluk"
+  },
+  {
+    "id": "Dc_AhH9IufX",
+    "name": "Silikon kalıp",
+    "price": "2100 tl",
+    "description": "",
+    "category": "Diğer",
+    "image": "images/Dc_AhH9IufX-1-b7b8664e403e.webp",
+    "images": [
+      "images/Dc_AhH9IufX-1-b7b8664e403e.webp"
+    ],
+    "tag": "#gokrudikişmakinasi"
+  },
+  {
+    "id": "Dc_Af7Eo2vJ",
+    "name": "Silikon kalıp",
+    "price": "2100 tl",
+    "description": "",
+    "category": "Diğer",
+    "image": "images/Dc_Af7Eo2vJ-1-3f14359d15f7.webp",
+    "images": [
+      "images/Dc_Af7Eo2vJ-1-3f14359d15f7.webp"
+    ],
+    "tag": "#gokrudikişmakinasi"
+  },
+  {
+    "id": "Dc9NKE8xusI",
+    "name": "Kalemlik kalıbı",
+    "price": "1250 tl",
+    "description": "",
+    "category": "Kalemlik",
+    "image": "images/Dc9NKE8xusI-1-2ffcb7b8de94.webp",
+    "images": [
+      "images/Dc9NKE8xusI-1-2ffcb7b8de94.webp"
+    ],
+    "tag": "#gokrukalemlik"
+  },
+  {
+    "id": "Dc1JyJUou6w",
+    "name": "Silikon kalıp",
+    "price": "6 lı 300 tl",
+    "description": "",
+    "category": "Diğer",
+    "image": "images/Dc1JyJUou6w-1-423031ed6e95.webp",
+    "images": [
+      "images/Dc1JyJUou6w-1-423031ed6e95.webp"
+    ],
+    "tag": "#gokrusabun"
+  },
+  {
+    "id": "Dc1JqgioctJ",
+    "name": "İstenilen boy yapılır ♥️",
+    "price": "15. Cm  900 tl\n10 cm 550 tl\n20cm1450 tl",
+    "description": "İstenilen boy yapılır ♥️",
+    "category": "Diğer",
+    "image": "images/Dc1JqgioctJ-1-cef812d14b35.webp",
+    "images": [
+      "images/Dc1JqgioctJ-1-cef812d14b35.webp"
+    ],
+    "tag": "#gokruboyama"
+  },
+  {
+    "id": "Dc0r0LQIjeY",
+    "name": "İstenilen boy yapılır ♥️",
+    "price": "15. Cm  900 tl\n10 cm 550 tl\n20cm1450 tl",
+    "description": "İstenilen boy yapılır ♥️",
+    "category": "Diğer",
+    "image": "images/Dc0r0LQIjeY-1-e26a87c53e34.webp",
+    "images": [
+      "images/Dc0r0LQIjeY-1-e26a87c53e34.webp"
+    ],
+    "tag": "#gokruboyama"
+  },
+  {
+    "id": "DcyumAyIiY-",
+    "name": "Vazo kalıbı",
+    "price": "küçük  1590 tl\nBüyük  2690 tl",
+    "description": "",
+    "category": "Vazo",
+    "image": "images/DcyumAyIiY--1-6fc351d1b636.webp",
+    "images": [
+      "images/DcyumAyIiY--1-6fc351d1b636.webp"
+    ],
+    "tag": "#gokruvazo"
+  },
+  {
+    "id": "DcyuVziI90t",
+    "name": "Saksı kalıbı",
+    "price": "1950 tl",
+    "description": "",
+    "category": "Saksı",
+    "image": "images/DcyuVziI90t-1-0e22490dc68a.webp",
+    "images": [
+      "images/DcyuVziI90t-1-0e22490dc68a.webp"
+    ],
+    "tag": "#gokrusaksi"
+  },
+  {
+    "id": "DcyuI2nInOi",
+    "name": "Lokumluk kalıbı",
+    "price": "1350 tl",
+    "description": "",
+    "category": "Lokumluk",
+    "image": "images/DcyuI2nInOi-1-013a8536607f.webp",
+    "images": [
+      "images/DcyuI2nInOi-1-013a8536607f.webp"
+    ],
+    "tag": "#gokrulokumluk"
+  },
+  {
+    "id": "Dcyt_y4oKOV",
+    "name": "Saksı kalıbı",
+    "price": "1250  tl",
+    "description": "",
+    "category": "Saksı",
+    "image": "images/Dcyt_y4oKOV-1-5614f8678391.webp",
+    "images": [
+      "images/Dcyt_y4oKOV-1-5614f8678391.webp"
+    ],
+    "tag": "#gokrusaksi"
+  },
+  {
+    "id": "Dcyt33oIj4i",
+    "name": "Saksı kalıbı",
+    "price": "1250 tl",
+    "description": "",
+    "category": "Saksı",
+    "image": "images/Dcyt33oIj4i-1-9e395dc0efca.webp",
+    "images": [
+      "images/Dcyt33oIj4i-1-9e395dc0efca.webp"
+    ],
+    "tag": "#gokrusaksi"
+  },
+  {
+    "id": "DcyttDko-Hc",
+    "name": "Saksı kalıbı",
+    "price": "890tl",
+    "description": "",
+    "category": "Saksı",
+    "image": "images/DcyttDko-Hc-1-a240df1339c4.webp",
+    "images": [
+      "images/DcyttDko-Hc-1-a240df1339c4.webp"
+    ],
+    "tag": "#gokrusaksi"
+  },
+  {
+    "id": "DcrcucaRnUp",
+    "name": "Lokumluk kalıbı",
+    "price": "10 lu çiçek 180 tl\nVazo 180 tl",
+    "description": "",
+    "category": "Lokumluk",
+    "image": "images/DcrcucaRnUp-1-96917275c067.webp",
+    "images": [
+      "images/DcrcucaRnUp-1-96917275c067.webp"
+    ],
+    "tag": "#gokrulokumluk"
+  },
+  {
+    "id": "Dcrcefcxzbh",
+    "name": "Sunumluk & Tepsi kalıbı",
+    "price": "tabak 400 tl\nİstiridye 200 tl\n10 lu çiçek 180 tl\nVazo 180 tl",
+    "description": "",
+    "category": "Sunumluk & Tepsi",
+    "image": "images/Dcrcefcxzbh-1-6001fc174100.webp",
+    "images": [
+      "images/Dcrcefcxzbh-1-6001fc174100.webp"
+    ],
+    "tag": "#gokrutepsi"
+  },
+  {
+    "id": "DcrcWZLR1CI",
+    "name": "Sunumluk & Tepsi kalıbı",
+    "price": "750 tl",
+    "description": "",
+    "category": "Sunumluk & Tepsi",
+    "image": "images/DcrcWZLR1CI-1-6b3e13bcf4d8.webp",
+    "images": [
+      "images/DcrcWZLR1CI-1-6b3e13bcf4d8.webp"
+    ],
+    "tag": "#gokrutepsi"
+  },
+  {
+    "id": "DclS4Suofae",
+    "name": "Yılbaşı kalıbı",
+    "price": "695 tl",
+    "description": "",
+    "category": "Yılbaşı",
+    "image": "images/DclS4Suofae-1-a975d2f4e007.webp",
+    "images": [
+      "images/DclS4Suofae-1-a975d2f4e007.webp"
+    ],
+    "tag": "#gokrunoal"
+  },
+  {
+    "id": "Dck-G3AIfLw",
+    "name": "Tütsülük kalıbı",
+    "price": "1750  tl",
+    "description": "",
+    "category": "Tütsülük",
+    "image": "images/Dck-G3AIfLw-1-fba72a110854.webp",
+    "images": [
+      "images/Dck-G3AIfLw-1-fba72a110854.webp"
+    ],
+    "tag": "#gokrutütsü"
+  },
+  {
+    "id": "Dck-EJooJJC",
+    "name": "Tütsülük kalıbı",
+    "price": "1500  tl",
+    "description": "",
+    "category": "Tütsülük",
+    "image": "images/Dck-EJooJJC-1-52d43499e6fe.webp",
+    "images": [
+      "images/Dck-EJooJJC-1-52d43499e6fe.webp"
+    ],
+    "tag": "#gokrutütsü"
+  },
+  {
+    "id": "Dck9w4AoACX",
+    "name": "Lokumluk kalıbı",
+    "price": "375 tl",
+    "description": "",
+    "category": "Lokumluk",
+    "image": "images/Dck9w4AoACX-1-3c4a342baa1f.webp",
+    "images": [
+      "images/Dck9w4AoACX-1-3c4a342baa1f.webp"
+    ],
+    "tag": "#gokrulokumluk"
+  },
+  {
+    "id": "Dck9ncpIScG",
+    "name": "Sunumluk & Tepsi kalıbı",
+    "price": "1250 tl",
+    "description": "",
+    "category": "Sunumluk & Tepsi",
+    "image": "images/Dck9ncpIScG-1-ddbfb13250ce.webp",
+    "images": [
+      "images/Dck9ncpIScG-1-ddbfb13250ce.webp"
+    ],
+    "tag": "#gokrutepsi"
+  },
+  {
+    "id": "Dck9RktIDB9",
+    "name": "Kalemlik kalıbı",
+    "price": "1250 tl",
+    "description": "",
+    "category": "Kalemlik",
+    "image": "images/Dck9RktIDB9-1-3620f1aa0709.webp",
+    "images": [
+      "images/Dck9RktIDB9-1-3620f1aa0709.webp"
+    ],
+    "tag": "#gokrukalemlik"
+  },
+  {
+    "id": "Dck9NL-IggW",
+    "name": "Kalemlik kalıbı",
+    "price": "1250 tl",
+    "description": "",
+    "category": "Kalemlik",
+    "image": "images/Dck9NL-IggW-1-c7d93039abc2.webp",
+    "images": [
+      "images/Dck9NL-IggW-1-c7d93039abc2.webp"
+    ],
+    "tag": "#gokrukalemlik"
   }
 ]
