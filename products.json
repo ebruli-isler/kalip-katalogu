@@ -12741,8 +12741,8 @@
     "id": "DgpMyRXRC4e",
     "name": "Kalıp Fiyatı",
     "price": "1850 tl",
-    "description": "13 cm\n3 boyutlu",
-    "category": "Diğer",
+    "description": "13 cm\r\n3 boyutlu",
+    "category": "Biblo",
     "image": "images/DgpMyRXRC4e-1-cf19f4730901.webp",
     "images": [
       "images/DgpMyRXRC4e-1-cf19f4730901.webp"
