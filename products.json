@@ -4460,9 +4460,9 @@
   {
     "id": "Ddhka-eIcy3",
     "name": "Kalıp Fiyatı",
-    "price": "20cm 1450 tl\n15 cm 900 tl\n10 cm 550 tl\n8.5 cm 250 tl",
+    "price": "20cm 1450 tl\r\n15 cm 900 tl\r\n10 cm 550 tl\r\n8.5 cm 250 tl",
     "description": "",
-    "category": "Diğer",
+    "category": "Bayrak",
     "image": "images/Ddhka-eIcy3-1-93700042f827.webp",
     "images": [
       "images/Ddhka-eIcy3-1-93700042f827.webp"
