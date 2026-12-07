@@ -22686,6 +22686,54 @@
     "tag": "#gokruset48"
   },
   {
+    "id": "DgpMkE1xRqO",
+    "name": "Kalıp Fiyatı",
+    "price": "750 TL",
+    "description": "18 cm",
+    "category": "Sunumluk & Tepsi",
+    "image": "images/DgpMkE1xRqO-1-b863fd9a0e66.webp",
+    "images": [
+      "images/DgpMkE1xRqO-1-b863fd9a0e66.webp"
+    ],
+    "tag": "#gokrutepsi48"
+  },
+  {
+    "id": "DgpMhIJR2sS",
+    "name": "Kalıp Fiyatı",
+    "price": "750 TL",
+    "description": "",
+    "category": "Diğer",
+    "image": "images/DgpMhIJR2sS-1-5938f238d611.webp",
+    "images": [
+      "images/DgpMhIJR2sS-1-5938f238d611.webp"
+    ],
+    "tag": "#gokrutelefontutucu"
+  },
+  {
+    "id": "DgpMeRqxqA7",
+    "name": "Kalıp Fiyatı",
+    "price": "750 TL",
+    "description": "8x10",
+    "category": "Saksı",
+    "image": "images/DgpMeRqxqA7-1-c71f603d86b8.webp",
+    "images": [
+      "images/DgpMeRqxqA7-1-c71f603d86b8.webp"
+    ],
+    "tag": "#gokrusaksı"
+  },
+  {
+    "id": "DgpMb7Lxnsq",
+    "name": "Kalıp Fiyatı",
+    "price": "750 TL",
+    "description": "8x.10",
+    "category": "Saksı",
+    "image": "images/DgpMb7Lxnsq-1-16a5c9150be3.webp",
+    "images": [
+      "images/DgpMb7Lxnsq-1-16a5c9150be3.webp"
+    ],
+    "tag": "#gokrusaksı"
+  },
+  {
     "id": "DfnOQ00BwMn",
     "name": "Kalıp Fiyatı",
     "price": "16cm 1.950TL                                                                                                                                                            25 cm 5.100TL",
