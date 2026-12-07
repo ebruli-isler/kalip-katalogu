@@ -1119,8 +1119,8 @@
   {
     "id": "DgIQctmRViE",
     "name": "Kalıp Fiyatı",
-    "price": "6 cm cap  lokumluk 350 tl\n6 cm kupa 150 tl\nTepsi 17 cm 1250 tl",
-    "description": "",
+    "price": "6 cm cap  lokumluk 350 tl\r\n6 cm kupa 150 tl\r\nTepsi 17 cm 1250 tl",
+    "description": "lokumluk",
     "category": "Set",
     "image": "images/DgIQctmRViE-1-0e51a58126ac.webp",
     "images": [
