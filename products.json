@@ -2309,9 +2309,9 @@
   {
     "id": "DfsrEnxhd8h",
     "name": "Kalıp Fiyatı",
-    "price": "12.5 cm 700 tl\n20 cm 1250 tl",
+    "price": "12.5 cm 700 tl\r\n20 cm 1250 tl",
     "description": "",
-    "category": "Mevlana",
+    "category": "Ramazan",
     "image": "images/DfsrEnxhd8h-1-ac5235da920d.webp",
     "images": [
       "images/DfsrEnxhd8h-1-ac5235da920d.webp"
