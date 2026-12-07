@@ -3584,9 +3584,9 @@
   {
     "id": "De2M0KQRDU0",
     "name": "Kalıp Fiyatı",
-    "price": "9 cm silindir mum 550 tl\n9 cm İnce uzun mum 300 tl\nEv mum  690 tl\nNar mum 600 tl",
+    "price": "9 cm silindir mum 550 tl\r\n9 cm İnce uzun mum 300 tl\r\nEv mum  690 tl\r\nNar mum 600 tl",
     "description": "",
-    "category": "Mumluk",
+    "category": "Mum",
     "image": "images/De2M0KQRDU0-1-ddf6b66029cf.webp",
     "images": [
       "images/De2M0KQRDU0-1-ddf6b66029cf.webp"
