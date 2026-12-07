@@ -22737,7 +22737,11 @@
     "id": "DfnOQ00BwMn",
     "name": "Kalıp Fiyatı",
     "price": "16cm 1.950TL                                                                                                                                                            25 cm 5.100TL",
-    "description": "Çiçek buketi kalıbı ayrıdır",
-    "category": "Biblo"
+    "description": "Çiçek buketi kalıbı da vardır.",
+    "category": "Biblo",
+    "image": "images/panel-e4216d985a349fbf2ad3e7d4.webp",
+    "images": [
+      "images/panel-e4216d985a349fbf2ad3e7d4.webp"
+    ]
   }
 ]
