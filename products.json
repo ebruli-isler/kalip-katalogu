@@ -4868,8 +4868,8 @@
   {
     "id": "Dc_JgwEItBK",
     "name": "Kalıp Fiyatı",
-    "price": "Küçük 850 tl",
-    "description": "Büyük 2250",
+    "price": "Büyük boy 2250TL\r\nKüçük boy 850 tl",
+    "description": "",
     "category": "Lokumluk",
     "image": "images/Dc_JgwEItBK-1-f4ee50d6f3e2.webp",
     "images": [
