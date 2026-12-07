@@ -301,10 +301,10 @@
   },
   {
     "id": "Dgb81FlxeM6",
-    "name": "Mevlana kalıbı",
-    "price": "Kalıp fiyatı 1.950 tl",
-    "description": "Cap 15 cm",
-    "category": "Mevlana",
+    "name": "Kalıp Fiyatı",
+    "price": "Kalıp fiyatı 1.950TL",
+    "description": "15cm çap",
+    "category": "Ramazan",
     "image": "images/Dgb81FlxeM6-1-fd7073f79149.webp",
     "images": [
       "images/Dgb81FlxeM6-1-fd7073f79149.webp"
