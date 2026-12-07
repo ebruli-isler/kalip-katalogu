@@ -5024,9 +5024,9 @@
   {
     "id": "DcrcucaRnUp",
     "name": "Kalıp Fiyatı",
-    "price": "10 lu çiçek 180 tl\nVazo 180 tl",
+    "price": "10 lu çiçek 180 tl\r\nVazo 180 tl",
     "description": "",
-    "category": "Lokumluk",
+    "category": "Vazo",
     "image": "images/DcrcucaRnUp-1-96917275c067.webp",
     "images": [
       "images/DcrcucaRnUp-1-96917275c067.webp"
