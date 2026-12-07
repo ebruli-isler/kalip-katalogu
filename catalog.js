@@ -10,6 +10,7 @@ const detailName = document.querySelector('#detail-name');
 const detailCategory = document.querySelector('#detail-category');
 const detailPrices = document.querySelector('#detail-prices');
 const detailDescription = document.querySelector('#detail-description');
+const detailEdit = document.querySelector('#detail-edit');
 const thumbnails = document.querySelector('#thumbnails');
 
 const fold = value => String(value ?? '').toLocaleLowerCase('tr').normalize('NFD').replace(/\p{M}/gu, '').replaceAll('ı', 'i');
@@ -30,7 +31,7 @@ let activePhotoIndex = 0;
 function selectPhoto(index) {
   if (!activePhotos.length) return;
   activePhotoIndex = (index + activePhotos.length) % activePhotos.length;
-  detailImage.src = activePhotos[activePhotoIndex] + "?v=3";
+  detailImage.src = activePhotos[activePhotoIndex] + "?v=4";
   for (const [idx, btn] of [...thumbnails.children].entries()) {
     btn.setAttribute('aria-pressed', String(idx === activePhotoIndex));
   }
@@ -50,7 +51,7 @@ function showProduct(item) {
   detailDescription.hidden = !detailDescription.textContent;
   detailImage.hidden = !photos.length;
   detailImage.alt = name;
-  if (photos.length) detailImage.src = photos[0] + "?v=3";
+  if (photos.length) detailImage.src = photos[0] + "?v=4";
   thumbnails.replaceChildren();
   if (photos.length > 1) {
     for (const [index, src] of photos.entries()) {
@@ -60,11 +61,14 @@ function showProduct(item) {
       button.setAttribute('aria-label', 'Fotoğraf ' + (index + 1));
       button.setAttribute('aria-pressed', String(index === 0));
       thumb.alt = '';
-      thumb.src = src + "?v=3";
+      thumb.src = src + "?v=4";
       button.append(thumb);
       button.addEventListener('click', () => selectPhoto(index));
       thumbnails.append(button);
     }
+  }
+  if (detailEdit) {
+    detailEdit.href = 'https://kalip-panel.3dmodelarsivi.com/urun/' + encodeURIComponent(item.id);
   }
   modal.showModal();
 }
@@ -94,7 +98,7 @@ function card(item) {
     media.className = 'product-media';
     const image = document.createElement('img');
     image.className = 'product-photo';
-    image.src = photo + "?v=3";
+    image.src = photo + "?v=4";
     image.loading = 'lazy';
     image.alt = '';
     media.append(image);

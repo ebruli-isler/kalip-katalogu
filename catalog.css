@@ -392,3 +392,21 @@ dialog::backdrop {
   .detail-copy { padding: 20px 18px 26px; }
   #detail-image { max-height: 56dvh; }
 }
+
+.detail-edit {
+  justify-self: start;
+  margin-top: 6px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--border, #d8d0c3);
+  background: var(--paper-soft, #f4efe6);
+  color: var(--ink, #262822);
+  font-size: .88rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background .15s, border-color .15s;
+}
+.detail-edit:hover {
+  background: var(--accent-soft, #efe3d2);
+  border-color: #c2b49f;
+}
