@@ -68,7 +68,11 @@ function showProduct(item) {
     }
   }
   if (detailEdit) {
-    detailEdit.href = 'https://kalip-panel.3dmodelarsivi.com/urun/' + encodeURIComponent(item.id);
+    const inPanel = location.pathname.startsWith('/onizleme');
+    detailEdit.hidden = !inPanel;
+    if (inPanel) {
+      detailEdit.href = '/urun/' + encodeURIComponent(item.id);
+    }
   }
   modal.showModal();
 }
