@@ -542,9 +542,9 @@
   {
     "id": "DgTNuilRroC",
     "name": "Kalıp Fiyatı",
-    "price": "Saksı 1650 tl\nKupa üstü 150 tl\nLokumluk 350 tl",
-    "description": "Saksı kız 16 cm\nKupa üstü 6 cm\nLokumluk 6 cm cap",
-    "category": "Set",
+    "price": "Saksı 1650 tl\r\nKupa üstü 150 tl\r\nLokumluk 350 tl",
+    "description": "Saksı kız 16 cm\r\nKupa üstü 6 cm\r\nLokumluk 6 cm cap",
+    "category": "Yılbaşı Set",
     "image": "images/DgTNuilRroC-1-b8773f025adf.webp",
     "images": [
       "images/DgTNuilRroC-1-b8773f025adf.webp"
