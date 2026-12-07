@@ -17586,6 +17586,606 @@
     "tag": "#gokrukitap"
   },
   {
+    "id": "DVOdFukiHcl",
+    "name": "Kalıp Fiyatı",
+    "price": "Kalıp 950 TL",
+    "description": "",
+    "category": "Biblo",
+    "image": "images/DVOdFukiHcl-1-258d43171589.webp",
+    "images": [
+      "images/DVOdFukiHcl-1-258d43171589.webp"
+    ],
+    "tag": "#gokrubiblo"
+  },
+  {
+    "id": "DVOcyS3COaf",
+    "name": "Kalıp Fiyatı",
+    "price": "Kalıp 390 TL",
+    "description": "40w",
+    "category": "Çerçeve",
+    "image": "images/DVOcyS3COaf-1-15a0e682985d.webp",
+    "images": [
+      "images/DVOcyS3COaf-1-15a0e682985d.webp"
+    ],
+    "tag": "#gokrucerceve"
+  },
+  {
+    "id": "DVOckJsCEZ5",
+    "name": "Kalıp Fiyatı",
+    "price": "Kalıp 250 TL",
+    "description": "40w",
+    "category": "Duvar süsü",
+    "image": "images/DVOckJsCEZ5-1-c2509c2d3dd5.webp",
+    "images": [
+      "images/DVOckJsCEZ5-1-c2509c2d3dd5.webp"
+    ],
+    "tag": "#gokruduvarsusu"
+  },
+  {
+    "id": "DVOcfkTiD3b",
+    "name": "Kalıp Fiyatı",
+    "price": "Kalıp 200 TL",
+    "description": "40w",
+    "category": "Duvar süsü",
+    "image": "images/DVOcfkTiD3b-1-513e8ea70d5a.webp",
+    "images": [
+      "images/DVOcfkTiD3b-1-513e8ea70d5a.webp"
+    ],
+    "tag": "#gokruduvarsusu"
+  },
+  {
+    "id": "DVMUTZaCI_V",
+    "name": "Kalıp Fiyatı",
+    "price": "Kalıp 200 TL",
+    "description": "40w",
+    "category": "Boyama",
+    "image": "images/DVMUTZaCI_V-1-018a3ad5193a.webp",
+    "images": [
+      "images/DVMUTZaCI_V-1-018a3ad5193a.webp"
+    ],
+    "tag": "#gokruboyama"
+  },
+  {
+    "id": "DVMULqaiCE5",
+    "name": "Kalıp Fiyatı",
+    "price": "Kalıp 190 TL",
+    "description": "40w",
+    "category": "Boyama",
+    "image": "images/DVMULqaiCE5-1-efef499f2fc5.webp",
+    "images": [
+      "images/DVMULqaiCE5-1-efef499f2fc5.webp"
+    ],
+    "tag": "#gokruboyama"
+  },
+  {
+    "id": "DVMUFiUCFqx",
+    "name": "Kalıp Fiyatı",
+    "price": "Kalıp 180 TL",
+    "description": "40w",
+    "category": "Boyama",
+    "image": "images/DVMUFiUCFqx-1-840b2680e382.webp",
+    "images": [
+      "images/DVMUFiUCFqx-1-840b2680e382.webp"
+    ],
+    "tag": "#gokruboyama"
+  },
+  {
+    "id": "DVMTw_ICNYS",
+    "name": "Kalıp Fiyatı",
+    "price": "Kalıp 1950 TL",
+    "description": "",
+    "category": "Diğer",
+    "image": "images/DVMTw_ICNYS-1-463b5af90fc5.webp",
+    "images": [
+      "images/DVMTw_ICNYS-1-463b5af90fc5.webp"
+    ],
+    "tag": "#gokrumelek"
+  },
+  {
+    "id": "DVMTm0CCI_h",
+    "name": "Kalıp Fiyatı",
+    "price": "Kalıp 550 TL",
+    "description": "40w",
+    "category": "Diğer",
+    "image": "images/DVMTm0CCI_h-1-ce75716c217e.webp",
+    "images": [
+      "images/DVMTm0CCI_h-1-ce75716c217e.webp"
+    ],
+    "tag": "#gokrunotluk"
+  },
+  {
+    "id": "DVIEnoYiAt9",
+    "name": "Kalıp Fiyatı",
+    "price": "Kalıp 2150 TL",
+    "description": "",
+    "category": "Saksı",
+    "image": "images/DVIEnoYiAt9-1-4395b48e7a0c.webp",
+    "images": [
+      "images/DVIEnoYiAt9-1-4395b48e7a0c.webp"
+    ],
+    "tag": "#gokrusaksi"
+  },
+  {
+    "id": "DU8ZDJECNaH",
+    "name": "Kalıp Fiyatı",
+    "price": "Kalıp 470 TL",
+    "description": "41w",
+    "category": "Diğer",
+    "image": "images/DU8ZDJECNaH-1-7cd15763d190.webp",
+    "images": [
+      "images/DU8ZDJECNaH-1-7cd15763d190.webp"
+    ],
+    "tag": "#gokruaşcı"
+  },
+  {
+    "id": "DU8Y90QCMh5",
+    "name": "Kalıp Fiyatı",
+    "price": "Kalıp 470 TL",
+    "description": "41w",
+    "category": "Diğer",
+    "image": "images/DU8Y90QCMh5-1-ef1aa194f5ff.webp",
+    "images": [
+      "images/DU8Y90QCMh5-1-ef1aa194f5ff.webp"
+    ],
+    "tag": "#gokruaşcı"
+  },
+  {
+    "id": "DU8YAAxiLHB",
+    "name": "Kalıp Fiyatı",
+    "price": "Kalıp 470 TL",
+    "description": "41w",
+    "category": "Diğer",
+    "image": "images/DU8YAAxiLHB-1-a0e76dfe431a.webp",
+    "images": [
+      "images/DU8YAAxiLHB-1-a0e76dfe431a.webp"
+    ],
+    "tag": "#gokruaşcı"
+  },
+  {
+    "id": "DU8XzZoCIXx",
+    "name": "Kalıp Fiyatı",
+    "price": "Kalıp 470 TL",
+    "description": "41w",
+    "category": "Diğer",
+    "image": "images/DU8XzZoCIXx-1-5c24d00a526d.webp",
+    "images": [
+      "images/DU8XzZoCIXx-1-5c24d00a526d.webp"
+    ],
+    "tag": "#gokruaşcı"
+  },
+  {
+    "id": "DU8XnvyiOoK",
+    "name": "Kalıp Fiyatı",
+    "price": "Kürdanlık kalıp 470 TL",
+    "description": "41w",
+    "category": "Diğer",
+    "image": "images/DU8XnvyiOoK-1-f58403fe46d3.webp",
+    "images": [
+      "images/DU8XnvyiOoK-1-f58403fe46d3.webp"
+    ],
+    "tag": "#gokruaşcı"
+  },
+  {
+    "id": "DU8XeVHCML-",
+    "name": "Kalıp Fiyatı",
+    "price": "Kürdanlık kalıp 470 TL",
+    "description": "41w",
+    "category": "Diğer",
+    "image": "images/DU8XeVHCML--1-9f14ff64a311.webp",
+    "images": [
+      "images/DU8XeVHCML--1-9f14ff64a311.webp"
+    ],
+    "tag": "#gokruaşcı"
+  },
+  {
+    "id": "DU8V5FmCK2J",
+    "name": "Kalıp Fiyatı",
+    "price": "Ev  kalıp 270 TL\nYazı 100 TL",
+    "description": "41w",
+    "category": "Duvar süsü",
+    "image": "images/DU8V5FmCK2J-1-22783158d050.webp",
+    "images": [
+      "images/DU8V5FmCK2J-1-22783158d050.webp"
+    ],
+    "tag": "#gokruduvarsusu"
+  },
+  {
+    "id": "DU8VqDziEu4",
+    "name": "Kalıp Fiyatı",
+    "price": "Taban 250  TL\nBardak süsü  150 TL",
+    "description": "",
+    "category": "Bardak Süsü",
+    "image": "images/DU8VqDziEu4-1-ab775dd993fb.webp",
+    "images": [
+      "images/DU8VqDziEu4-1-ab775dd993fb.webp"
+    ],
+    "tag": "#gokrubardaksüsü"
+  },
+  {
+    "id": "DU5Q9_vCEvS",
+    "name": "Kalıp Fiyatı",
+    "price": "16 li kalıp 500 TL",
+    "description": "41w",
+    "category": "Diğer",
+    "image": "images/DU5Q9_vCEvS-1-8773a0651cd7.webp",
+    "images": [
+      "images/DU5Q9_vCEvS-1-8773a0651cd7.webp"
+    ],
+    "tag": "#gokruminikler"
+  },
+  {
+    "id": "DU21AwtiHlg",
+    "name": "Kalıp Fiyatı",
+    "price": "Kalıp  set 1500  TL",
+    "description": "",
+    "category": "Tütsülük",
+    "image": "images/DU21AwtiHlg-1-b34b75af83c5.webp",
+    "images": [
+      "images/DU21AwtiHlg-1-b34b75af83c5.webp"
+    ],
+    "tag": "#gokrutütsü"
+  },
+  {
+    "id": "DU0YAgXiNxC",
+    "name": "Kalıp Fiyatı",
+    "price": "Kalıp 150 TL",
+    "description": "",
+    "category": "Bardak Süsü",
+    "image": "images/DU0YAgXiNxC-1-aa0852763062.webp",
+    "images": [
+      "images/DU0YAgXiNxC-1-aa0852763062.webp"
+    ],
+    "tag": "#gokrubardaksüsü"
+  },
+  {
+    "id": "DU0X7U6CKZb",
+    "name": "Kalıp Fiyatı",
+    "price": "Kalıp 150 TL",
+    "description": "",
+    "category": "Bardak Süsü",
+    "image": "images/DU0X7U6CKZb-1-17202e281ede.webp",
+    "images": [
+      "images/DU0X7U6CKZb-1-17202e281ede.webp"
+    ],
+    "tag": "#gokrubardaksüsü"
+  },
+  {
+    "id": "DU0QfTQCEAu",
+    "name": "Kalıp Fiyatı",
+    "price": "Kalıp 2850 TL",
+    "description": "",
+    "category": "Duvar süsü",
+    "image": "images/DU0QfTQCEAu-1-6115d7673ef4.webp",
+    "images": [
+      "images/DU0QfTQCEAu-1-6115d7673ef4.webp"
+    ],
+    "tag": "#gokruduvarsusu"
+  },
+  {
+    "id": "DU0QZtViBg_",
+    "name": "Kalıp Fiyatı",
+    "price": "Kalıp 130 TL",
+    "description": "42w",
+    "category": "Duvar süsü",
+    "image": "images/DU0QZtViBg_-1-e49f57ae1f76.webp",
+    "images": [
+      "images/DU0QZtViBg_-1-e49f57ae1f76.webp"
+    ],
+    "tag": "#gokruduvarsusu"
+  },
+  {
+    "id": "DU0QK84CI6V",
+    "name": "Kalıp Fiyatı",
+    "price": "Ayakkabı 150 TL\nÇanta 150 TL",
+    "description": "",
+    "category": "Bardak Süsü",
+    "image": "images/DU0QK84CI6V-1-86a861e6452f.webp",
+    "images": [
+      "images/DU0QK84CI6V-1-86a861e6452f.webp"
+    ],
+    "tag": "#gokrubardaksüsü"
+  },
+  {
+    "id": "DU0P6b3iAZb",
+    "name": "Kalıp Fiyatı",
+    "price": "Kalıp 150 TL",
+    "description": "",
+    "category": "Bardak Süsü",
+    "image": "images/DU0P6b3iAZb-1-d0dd3e0d386b.webp",
+    "images": [
+      "images/DU0P6b3iAZb-1-d0dd3e0d386b.webp"
+    ],
+    "tag": "#gokrubardaksüsü"
+  },
+  {
+    "id": "DU0Pyy_iMsg",
+    "name": "Kalıp Fiyatı",
+    "price": "Kalıp 150 TL",
+    "description": "",
+    "category": "Bardak Süsü",
+    "image": "images/DU0Pyy_iMsg-1-7e74e8ec1bdb.webp",
+    "images": [
+      "images/DU0Pyy_iMsg-1-7e74e8ec1bdb.webp"
+    ],
+    "tag": "#gokrubardaksüsü"
+  },
+  {
+    "id": "DU0PuZ9CC6s",
+    "name": "Kalıp Fiyatı",
+    "price": "Kalıp 150 TL",
+    "description": "",
+    "category": "Bardak Süsü",
+    "image": "images/DU0PuZ9CC6s-1-11c488c133a4.webp",
+    "images": [
+      "images/DU0PuZ9CC6s-1-11c488c133a4.webp"
+    ],
+    "tag": "#gokrubardaksüsü"
+  },
+  {
+    "id": "DU0PpYGiDqb",
+    "name": "Kalıp Fiyatı",
+    "price": "Kalıp 200 TL",
+    "description": "42w",
+    "category": "Bardak Süsü",
+    "image": "images/DU0PpYGiDqb-1-8848de309860.webp",
+    "images": [
+      "images/DU0PpYGiDqb-1-8848de309860.webp"
+    ],
+    "tag": "#gokrubardaksüsü"
+  },
+  {
+    "id": "DU0Pk7KiEKW",
+    "name": "Kalıp Fiyatı",
+    "price": "Kalıp 150 TL",
+    "description": "",
+    "category": "Bardak Süsü",
+    "image": "images/DU0Pk7KiEKW-1-1e7a3c7441d3.webp",
+    "images": [
+      "images/DU0Pk7KiEKW-1-1e7a3c7441d3.webp"
+    ],
+    "tag": "#gokrubardaksüsü"
+  },
+  {
+    "id": "DU0LqILiDdU",
+    "name": "Kalıp Fiyatı",
+    "price": "Kalıp 150 TL",
+    "description": "",
+    "category": "Bardak Süsü",
+    "image": "images/DU0LqILiDdU-1-8f098a10d9b4.webp",
+    "images": [
+      "images/DU0LqILiDdU-1-8f098a10d9b4.webp"
+    ],
+    "tag": "#gokrubardaksüsü"
+  },
+  {
+    "id": "DU0LkMhiBHj",
+    "name": "Kalıp Fiyatı",
+    "price": "Kalıp 150 TL",
+    "description": "",
+    "category": "Bardak Süsü",
+    "image": "images/DU0LkMhiBHj-1-c0e72c47123d.webp",
+    "images": [
+      "images/DU0LkMhiBHj-1-c0e72c47123d.webp"
+    ],
+    "tag": "#gokrubardaksüsü"
+  },
+  {
+    "id": "DU0LbjECEZ5",
+    "name": "Kalıp Fiyatı",
+    "price": "Kalıp 150 TL",
+    "description": "",
+    "category": "Bardak Süsü",
+    "image": "images/DU0LbjECEZ5-1-3e80272e6a97.webp",
+    "images": [
+      "images/DU0LbjECEZ5-1-3e80272e6a97.webp"
+    ],
+    "tag": "#gokrubardaksüsü"
+  },
+  {
+    "id": "DU0LVy0iMXC",
+    "name": "Kalıp Fiyatı",
+    "price": "Kalıp 150 TL",
+    "description": "",
+    "category": "Bardak Süsü",
+    "image": "images/DU0LVy0iMXC-1-f74e2d10048a.webp",
+    "images": [
+      "images/DU0LVy0iMXC-1-f74e2d10048a.webp"
+    ],
+    "tag": "#gokrubardaksüsü"
+  },
+  {
+    "id": "DU0LNYrCNIx",
+    "name": "Kalıp Fiyatı",
+    "price": "Kalıp 150  TL",
+    "description": "",
+    "category": "Bardak Süsü",
+    "image": "images/DU0LNYrCNIx-1-96678cfa1cd7.webp",
+    "images": [
+      "images/DU0LNYrCNIx-1-96678cfa1cd7.webp"
+    ],
+    "tag": "#gokrubardaksüsü"
+  },
+  {
+    "id": "DU0LJD4CIEe",
+    "name": "Kalıp Fiyatı",
+    "price": "Kalıp 150 TL",
+    "description": "",
+    "category": "Bardak Süsü",
+    "image": "images/DU0LJD4CIEe-1-a762a1de1301.webp",
+    "images": [
+      "images/DU0LJD4CIEe-1-a762a1de1301.webp"
+    ],
+    "tag": "#gokrubardaksüsü"
+  },
+  {
+    "id": "DU0LDO2iBOy",
+    "name": "Kalıp Fiyatı",
+    "price": "Kalıp 150 TL",
+    "description": "",
+    "category": "Bardak Süsü",
+    "image": "images/DU0LDO2iBOy-1-f801e0ca5b8d.webp",
+    "images": [
+      "images/DU0LDO2iBOy-1-f801e0ca5b8d.webp"
+    ],
+    "tag": "#gokrubardaksüsü"
+  },
+  {
+    "id": "DU0K-wAiNkQ",
+    "name": "Kalıp Fiyatı",
+    "price": "Kalıp 150 TL",
+    "description": "",
+    "category": "Bardak Süsü",
+    "image": "images/DU0K-wAiNkQ-1-438e4d560035.webp",
+    "images": [
+      "images/DU0K-wAiNkQ-1-438e4d560035.webp"
+    ],
+    "tag": "#gokrubardaksüsü"
+  },
+  {
+    "id": "DU0K03GiCTU",
+    "name": "Kalıp Fiyatı",
+    "price": "Kalıp 150  TL",
+    "description": "",
+    "category": "Bardak Süsü",
+    "image": "images/DU0K03GiCTU-1-91eb04b0134c.webp",
+    "images": [
+      "images/DU0K03GiCTU-1-91eb04b0134c.webp"
+    ],
+    "tag": "#gokrubardaksüsü"
+  },
+  {
+    "id": "DU0IzUUiEIc",
+    "name": "Kalıp Fiyatı",
+    "price": "Kalıp 150 TL",
+    "description": "42w",
+    "category": "Bardak Süsü",
+    "image": "images/DU0IzUUiEIc-1-38a660b5c27a.webp",
+    "images": [
+      "images/DU0IzUUiEIc-1-38a660b5c27a.webp"
+    ],
+    "tag": "#gokrubardaksüsü"
+  },
+  {
+    "id": "DU0IN57CI0H",
+    "name": "Kalıp Fiyatı",
+    "price": "Kalıp 150 TL",
+    "description": "",
+    "category": "Bardak Süsü",
+    "image": "images/DU0IN57CI0H-1-6669bd5b792a.webp",
+    "images": [
+      "images/DU0IN57CI0H-1-6669bd5b792a.webp"
+    ],
+    "tag": "#gokrubardaksüsü"
+  },
+  {
+    "id": "DU0IHBOiPPs",
+    "name": "Kalıp Fiyatı",
+    "price": "Kalıp 150 TL",
+    "description": "42w",
+    "category": "Bardak Süsü",
+    "image": "images/DU0IHBOiPPs-1-71fa7565d667.webp",
+    "images": [
+      "images/DU0IHBOiPPs-1-71fa7565d667.webp"
+    ],
+    "tag": "#gokrubardaksüsü"
+  },
+  {
+    "id": "DUy1Zh6iPRW",
+    "name": "Kalıp Fiyatı",
+    "price": "Kalıp 150 TL",
+    "description": "42w",
+    "category": "Bardak Süsü",
+    "image": "images/DUy1Zh6iPRW-1-94d649cf04f0.webp",
+    "images": [
+      "images/DUy1Zh6iPRW-1-94d649cf04f0.webp"
+    ],
+    "tag": "#gokrubardaksüsü"
+  },
+  {
+    "id": "DUy1UcHiNtg",
+    "name": "Kalıp Fiyatı",
+    "price": "Kalıp 150 TL",
+    "description": "42w",
+    "category": "Bardak Süsü",
+    "image": "images/DUy1UcHiNtg-1-f980654546a5.webp",
+    "images": [
+      "images/DUy1UcHiNtg-1-f980654546a5.webp"
+    ],
+    "tag": "#gokrubardaksüsü"
+  },
+  {
+    "id": "DUy1PWnCD1b",
+    "name": "Kalıp Fiyatı",
+    "price": "Kalıp 150 TL",
+    "description": "",
+    "category": "Bardak Süsü",
+    "image": "images/DUy1PWnCD1b-1-14a097b84123.webp",
+    "images": [
+      "images/DUy1PWnCD1b-1-14a097b84123.webp"
+    ],
+    "tag": "#gokrubardaksüsü"
+  },
+  {
+    "id": "DUy1KHoCIun",
+    "name": "Kalıp Fiyatı",
+    "price": "Kalıp 150 TL",
+    "description": "",
+    "category": "Bardak Süsü",
+    "image": "images/DUy1KHoCIun-1-b8e504d6bfe3.webp",
+    "images": [
+      "images/DUy1KHoCIun-1-b8e504d6bfe3.webp"
+    ],
+    "tag": "#gokrubardaksüsü"
+  },
+  {
+    "id": "DUy1FbwiIdl",
+    "name": "Kalıp Fiyatı",
+    "price": "Kalıp 150  TL",
+    "description": "",
+    "category": "Bardak Süsü",
+    "image": "images/DUy1FbwiIdl-1-498d969140cd.webp",
+    "images": [
+      "images/DUy1FbwiIdl-1-498d969140cd.webp"
+    ],
+    "tag": "#gokrubardaksüsü"
+  },
+  {
+    "id": "DUy0_KHCH6W",
+    "name": "Kalıp Fiyatı",
+    "price": "Kalıp 150 TL",
+    "description": "",
+    "category": "Bardak Süsü",
+    "image": "images/DUy0_KHCH6W-1-81d14dd881d2.webp",
+    "images": [
+      "images/DUy0_KHCH6W-1-81d14dd881d2.webp"
+    ],
+    "tag": "#gokrubardaksüsü"
+  },
+  {
+    "id": "DUy07N0iLzw",
+    "name": "Kalıp Fiyatı",
+    "price": "Kalıp 150  TL",
+    "description": "",
+    "category": "Bardak Süsü",
+    "image": "images/DUy07N0iLzw-1-a075d76aa78b.webp",
+    "images": [
+      "images/DUy07N0iLzw-1-a075d76aa78b.webp"
+    ],
+    "tag": "#gokrubardaksüsü"
+  },
+  {
+    "id": "DUy02IXiKXW",
+    "name": "Kalıp Fiyatı",
+    "price": "Kalıp 150 TL",
+    "description": "",
+    "category": "Bardak Süsü",
+    "image": "images/DUy02IXiKXW-1-9450dd397f20.webp",
+    "images": [
+      "images/DUy02IXiKXW-1-9450dd397f20.webp"
+    ],
+    "tag": "#gokrubardaksüsü"
+  },
+  {
     "id": "DfnOQ00BwMn",
     "price": "16cm 1.950TL                                                                                                                                                            25 cm 5.100TL",
     "description": "Çiçek buketi kalıbı ayrıdır",
