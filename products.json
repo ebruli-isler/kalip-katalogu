@@ -22544,9 +22544,9 @@
   {
     "id": "DQBxMKFCLtf",
     "name": "Kalıp Fiyatı",
-    "price": "20 li 1500 TL\n15 li 1200 TL\n10 lu 1000 TL",
+    "price": "20 li 1500 TL\r\n15 li 1200 TL\r\n10 lu 1000 TL",
     "description": "",
-    "category": "Diğer",
+    "category": "Epoksi",
     "image": "images/DQBxMKFCLtf-1-91d086656e25.webp",
     "images": [
       "images/DQBxMKFCLtf-1-91d086656e25.webp"
