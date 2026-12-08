@@ -20194,7 +20194,7 @@
     "name": "Kalıp Fiyatı",
     "price": "Kalıp 1650 TL",
     "description": "",
-    "category": "Diğer",
+    "category": "**ATATÜRK**",
     "image": "images/DUXyGboiFHK-1-1b1fdd5815ea.webp",
     "images": [
       "images/DUXyGboiFHK-1-1b1fdd5815ea.webp"
@@ -22746,14 +22746,24 @@
   },
   {
     "id": "DRFos7zCMbw",
+    "name": "Kalıp Fiyatı",
     "price": "100TL",
     "description": "",
-    "category": "Yılbaşı"
+    "category": "Yılbaşı",
+    "image": "images/DRFos7zCMbw-1-44d45dd5d521.webp",
+    "images": [
+      "images/DRFos7zCMbw-1-44d45dd5d521.webp"
+    ]
   },
   {
     "id": "DXw39QAiMU-",
+    "name": "Kalıp Fiyatı",
     "price": "390TL",
     "description": "vazo",
-    "category": "Magnet"
+    "category": "Magnet",
+    "image": "images/DXw39QAiMU--1-3b2a0c067d11.webp",
+    "images": [
+      "images/DXw39QAiMU--1-3b2a0c067d11.webp"
+    ]
   }
 ]
