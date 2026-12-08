@@ -8372,9 +8372,9 @@
   {
     "id": "Db6i5dfRQi9",
     "name": "Kalıp Fiyatı",
-    "price": "büyük 150 tl\nKüçük 85 tl",
+    "price": "büyük 150 tl\r\nKüçük 85 tl",
     "description": "",
-    "category": "Mumluk",
+    "category": "Mum",
     "image": "images/Db6i5dfRQi9-1-39a6eec54ce2.webp",
     "images": [
       "images/Db6i5dfRQi9-1-39a6eec54ce2.webp"
