@@ -9704,9 +9704,9 @@
   {
     "id": "DbxN-rjIQYD",
     "name": "Kalıp Fiyatı",
-    "price": "12 lı 580 tl\n6 lı. Kalıp 300 tl",
+    "price": "12 lı 580 tl\r\n6 lı. Kalıp 300 tl",
     "description": "",
-    "category": "Mumluk",
+    "category": "Sabun",
     "image": "images/DbxN-rjIQYD-1-53697c6217de.webp",
     "images": [
       "images/DbxN-rjIQYD-1-53697c6217de.webp"
