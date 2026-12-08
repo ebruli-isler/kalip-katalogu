@@ -20157,11 +20157,12 @@
     "id": "DUXzEOeiKgN",
     "name": "Kalıp Fiyatı",
     "price": "Kalıp 300 TL",
-    "description": "43w",
+    "description": "",
     "category": "**ATATÜRK**",
     "image": "images/DUXzEOeiKgN-1-390326b07de5.webp",
     "images": [
-      "images/DUXzEOeiKgN-1-390326b07de5.webp"
+      "images/DUXzEOeiKgN-1-390326b07de5.webp",
+      "images/panel-f53b0f90297145d0e8a00031.webp"
     ],
     "tag": "#gokruatatürk"
   },
