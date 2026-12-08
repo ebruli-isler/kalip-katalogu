@@ -6536,9 +6536,9 @@
   {
     "id": "Db-Un0LIzRj",
     "name": "Kalıp Fiyatı",
-    "price": "küçük 100 tl\nOrta boy 200 tl\nBüyük boy 350 tl",
+    "price": "küçük 100 tl\r\nOrta boy 200 tl\r\nBüyük boy 350 tl",
     "description": "",
-    "category": "Mumluk",
+    "category": "Mum",
     "image": "images/Db-Un0LIzRj-1-acb09be7c120.webp",
     "images": [
       "images/Db-Un0LIzRj-1-acb09be7c120.webp"
