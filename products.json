@@ -1541,9 +1541,9 @@
   {
     "id": "DfzDg2FxPWI",
     "name": "Kalıp Fiyatı",
-    "price": "10 cm 850 tl\n15 cm 1250 tl\n20 cm 2250 tl",
+    "price": "10 cm 850 tl\r\n15 cm 1250 tl\r\n20 cm 2250 tl",
     "description": "",
-    "category": "Kaftan",
+    "category": "Biblo",
     "image": "images/DfzDg2FxPWI-1-e64105300e75.webp",
     "images": [
       "images/DfzDg2FxPWI-1-e64105300e75.webp"
