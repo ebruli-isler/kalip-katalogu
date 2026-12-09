@@ -176,3 +176,13 @@ fetch('products.json', { cache: 'no-cache' }).then(response => {
 }).catch(() => {
   results.textContent = 'Katalog yüklenemedi. Sayfayı yenileyip tekrar dene.';
 });
+
+const toTop = document.querySelector('#to-top');
+if (toTop) {
+  window.addEventListener('scroll', () => {
+    toTop.hidden = window.scrollY < 420;
+  }, { passive: true });
+  toTop.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+}

@@ -410,3 +410,21 @@ dialog::backdrop {
   background: var(--accent-soft, #efe3d2);
   border-color: #c2b49f;
 }
+
+.to-top {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 40;
+  padding: 10px 16px;
+  border: 1px solid rgba(32, 57, 47, 0.2);
+  border-radius: 999px;
+  background: #20392f;
+  color: #fff9eb;
+  font: 600 .9rem/1 system-ui, sans-serif;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, .18);
+  cursor: pointer;
+}
+.to-top:hover {
+  background: #172b23;
+}
