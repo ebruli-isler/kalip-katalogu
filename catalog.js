@@ -116,7 +116,7 @@ function card(item) {
   if (item.category) copy.append(text('span', item.category, 'category'));
   copy.append(text('span', name, 'product-name'));
   const values = prices(item);
-  if (values.length) copy.append(text('span', values.length === 1 ? values[0] : 'Seçenekli fiyat', 'price'));
+  if (values.length) copy.append(text('span', values.join(' · '), 'price'));
   button.append(copy);
   article.append(button);
   return article;
