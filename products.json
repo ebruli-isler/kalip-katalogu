@@ -1348,12 +1348,12 @@
   {
     "id": "DgAGKYSxUSH",
     "name": "Kalıp Fiyatı",
-    "price": "büyük 650 TL\nKüçük 450 TL",
+    "price": "büyük 650 TL\r\nKüçük 450 TL",
     "description": "",
     "category": "Mumluk",
-    "image": "images/DgAGKYSxUSH-1-a11377bb9efb.webp",
+    "image": "images/panel-2d40917b867a8ae6db31fb79.webp",
     "images": [
-      "images/DgAGKYSxUSH-1-a11377bb9efb.webp"
+      "images/panel-2d40917b867a8ae6db31fb79.webp"
     ],
     "tag": "#gokrumumluk1"
   },
