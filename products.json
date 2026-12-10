@@ -2490,12 +2490,12 @@
   {
     "id": "Dfcu6VqxSkd",
     "name": "Kalıp Fiyatı",
-    "price": "9.5 kapakla beraber  kalıp 850 TL\n7.5 cm. 650 TL\n6 cm 350 TL",
+    "price": "9.5 kapakla beraber  kalıp 850 TL\r\n7.5 cm. 650 TL\r\n6 cm 350 TL",
     "description": "",
     "category": "Kapaklı kutu",
-    "image": "images/Dfcu6VqxSkd-1-5422e1e063e2.webp",
+    "image": "images/panel-f1854d90e17f29eef1c1bdad.webp",
     "images": [
-      "images/Dfcu6VqxSkd-1-5422e1e063e2.webp"
+      "images/panel-f1854d90e17f29eef1c1bdad.webp"
     ],
     "tag": "#gokrukapaklikutu"
   },
