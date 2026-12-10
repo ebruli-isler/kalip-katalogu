@@ -1084,12 +1084,12 @@
   {
     "id": "DgIQjDTRJt6",
     "name": "Kalıp Fiyatı",
-    "price": "6 cm cap 350 TL\n10 cm cap 950 TL",
+    "price": "6 cm cap 350 TL\r\n10 cm cap 950 TL",
     "description": "",
     "category": "Lokumluk",
-    "image": "images/DgIQjDTRJt6-1-4f5d1f8d5ed3.webp",
+    "image": "images/panel-feda91a3e2eb271b37687ed0.webp",
     "images": [
-      "images/DgIQjDTRJt6-1-4f5d1f8d5ed3.webp"
+      "images/panel-feda91a3e2eb271b37687ed0.webp"
     ],
     "tag": "#gokrulokumluk"
   },
