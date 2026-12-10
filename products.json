@@ -2286,12 +2286,12 @@
   {
     "id": "DfsrHCshCoM",
     "name": "Kalıp Fiyatı",
-    "price": "12.5  cm 700 TL\n20 cm 1250 TL",
+    "price": "12.5  cm 700 TL\r\n20 cm 1250 TL",
     "description": "",
     "category": "Ramazan",
-    "image": "images/DfsrHCshCoM-1-2d52641eeb12.webp",
+    "image": "images/panel-b9d1ee64e16901eeb953fc26.webp",
     "images": [
-      "images/DfsrHCshCoM-1-2d52641eeb12.webp"
+      "images/panel-b9d1ee64e16901eeb953fc26.webp"
     ],
     "tag": "#gokrumevlana48"
   },
