@@ -2298,12 +2298,12 @@
   {
     "id": "DfsrEnxhd8h",
     "name": "Kalıp Fiyatı",
-    "price": "12.5 cm 700 TL\n20 cm 1250 TL",
+    "price": "12.5 cm 700 TL\r\n20 cm 1250 TL",
     "description": "",
     "category": "Ramazan",
-    "image": "images/DfsrEnxhd8h-1-ac5235da920d.webp",
+    "image": "images/panel-e8f4b111469cdb786f22d398.webp",
     "images": [
-      "images/DfsrEnxhd8h-1-ac5235da920d.webp"
+      "images/panel-e8f4b111469cdb786f22d398.webp"
     ],
     "tag": "#gokrumevlana48"
   },
@@ -2313,9 +2313,9 @@
     "price": "850 TL",
     "description": "8.5x10 cm\r\nDeve",
     "category": "Ramazan",
-    "image": "images/DfsrBC2N5Hs-1-9da6bb6cadcf.webp",
+    "image": "images/panel-2bfd11229e6ad9d09efe86b6.webp",
     "images": [
-      "images/DfsrBC2N5Hs-1-9da6bb6cadcf.webp"
+      "images/panel-2bfd11229e6ad9d09efe86b6.webp"
     ],
     "tag": "#gokrumevlana48"
   },
