@@ -3392,12 +3392,12 @@
   {
     "id": "DfFttuxOblP",
     "name": "Kalıp Fiyatı",
-    "price": "kupa üstü 150 TL\nLokumluk 350 TL",
-    "description": "",
+    "price": "kupa üstü 150 TL\r\nLokumluk 350 TL",
+    "description": "sevgili",
     "category": "Bardak Süsü",
-    "image": "images/DfFttuxOblP-1-2cb47d1e6680.webp",
+    "image": "images/panel-d45ad4fc380dade87cfe9541.webp",
     "images": [
-      "images/DfFttuxOblP-1-2cb47d1e6680.webp"
+      "images/panel-d45ad4fc380dade87cfe9541.webp"
     ],
     "tag": "#gokrubardaksüsü48"
   },
