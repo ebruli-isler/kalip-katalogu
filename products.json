@@ -2224,8 +2224,8 @@
   {
     "id": "DfsrZfTv2Qn",
     "name": "Kalıp Fiyatı",
-    "price": "15 cm  1150 TL",
-    "description": "1 adet",
+    "price": "Kalıp Adet Fiyatı :1150TL",
+    "description": "",
     "category": "Mumluk",
     "image": "images/panel-9ba6b28847d36b00138c692f.webp",
     "images": [
