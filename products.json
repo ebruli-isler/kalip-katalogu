@@ -2212,12 +2212,12 @@
   {
     "id": "DfsreUIP64A",
     "name": "Kalıp Fiyatı",
-    "price": "11 cm 1150 TL\n15 cm biblo 1650 TL",
+    "price": "11 cm 1150 TL\r\n15 cm biblo 1650 TL",
     "description": "",
     "category": "Mum",
-    "image": "images/DfsreUIP64A-1-fee05b1ff7d3.webp",
+    "image": "images/panel-6cdc3bdebc81b52cd6a14037.webp",
     "images": [
-      "images/DfsreUIP64A-1-fee05b1ff7d3.webp"
+      "images/panel-6cdc3bdebc81b52cd6a14037.webp"
     ],
     "tag": "#gokrumum2"
   },
