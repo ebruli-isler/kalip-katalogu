@@ -530,12 +530,12 @@
   {
     "id": "DgTNuilRroC",
     "name": "Kalıp Fiyatı",
-    "price": "Saksı 1650 TL\nKupa üstü 150 TL\nLokumluk 350 TL",
+    "price": "Saksı 1650 TL\r\nKupa üstü 150 TL\r\nLokumluk 350 TL",
     "description": "Saksı kız 16 cm\r\nKupa üstü 6 cm\r\nLokumluk 6 cm cap",
     "category": "Yılbaşı",
-    "image": "images/DgTNuilRroC-1-b8773f025adf.webp",
+    "image": "images/panel-ad8ae3faeea7025d3cabc48d.webp",
     "images": [
-      "images/DgTNuilRroC-1-b8773f025adf.webp"
+      "images/panel-ad8ae3faeea7025d3cabc48d.webp"
     ],
     "tag": "#gokruset48"
   },
