@@ -7542,18 +7542,6 @@
     "tag": "#gokrumum"
   },
   {
-    "id": "Db8msBwocgC",
-    "name": "Kalıp Fiyatı",
-    "price": "800 TL",
-    "description": "",
-    "category": "Mumluk",
-    "image": "images/Db8msBwocgC-1-fa74f8b2a57a.webp",
-    "images": [
-      "images/Db8msBwocgC-1-fa74f8b2a57a.webp"
-    ],
-    "tag": "#gokrumumluk"
-  },
-  {
     "id": "Db8mi8RIldB",
     "name": "Kalıp Fiyatı",
     "price": "550 TL",
@@ -20044,18 +20032,6 @@
       "images/panel-6b97458604eaa9e90dbe2737.webp"
     ],
     "tag": "#gokruatatürk"
-  },
-  {
-    "id": "DUaAej0iLav",
-    "name": "Kalıp Fiyatı",
-    "price": "Kalıp 1250 TL",
-    "description": "",
-    "category": "Kalemlik",
-    "image": "images/DUaAej0iLav-1-6f2da1b2975b.webp",
-    "images": [
-      "images/DUaAej0iLav-1-6f2da1b2975b.webp"
-    ],
-    "tag": "#gokrukalemlik"
   },
   {
     "id": "DUZ5jRnCNEA",
