@@ -15068,9 +15068,9 @@
   {
     "id": "DX5DzdSiK0O",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp kız 500 TL\nKalıp erkek 500 TL\nKalıp kurabiye 200 TL",
+    "price": "Kalıp kız 500 TL\r\nKalıp erkek 500 TL\r\nKalıp kurabiye 200 TL",
     "description": "",
-    "category": "Diğer",
+    "category": "Lokumluk",
     "image": "images/DX5DzdSiK0O-1-c58db319b3cd.webp",
     "images": [
       "images/DX5DzdSiK0O-1-c58db319b3cd.webp"
