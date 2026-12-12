@@ -18,6 +18,11 @@ const fold = value => String(value ?? '').toLocaleLowerCase('tr').normalize('NFD
 const gallery = item => item.images?.length ? item.images : [item.image].filter(Boolean);
 const nameOf = item => item.name;
 const lines = value => (value || '').split('\n').map(line => line.trim()).filter(Boolean);
+const IG_ALPHA = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_';
+const igKey = id => {
+  if (!id || id.length > 15) return 'z';
+  return [...id].map(ch => String(Math.max(0, IG_ALPHA.indexOf(ch))).padStart(2, '0')).join('');
+};
 const minPrice = item => {
   const vals = [];
   for (const line of lines(item.price)) {
@@ -147,7 +152,7 @@ function render(rows) {
   let filtered = rows.filter(item => (!category.value || item.category === category.value)
     && fold([nameOf(item), item.description, item.category, item.tag].join(' ')).includes(term));
   if (sortSelect?.value === 'newest') {
-    filtered = [...filtered].reverse();
+    filtered = [...filtered].sort((a, b) => igKey(b.id).localeCompare(igKey(a.id)));
   } else if (sortSelect?.value === 'price-asc') {
     filtered = [...filtered].sort((a, b) => minPrice(a) - minPrice(b));
   }
