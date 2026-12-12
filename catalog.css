@@ -102,7 +102,7 @@ main { padding: 26px 0 72px; }
 }
 .filters {
   display: grid;
-  grid-template-columns: minmax(0, 1.4fr) minmax(190px, 280px);
+  grid-template-columns: minmax(0, 1.4fr) minmax(170px, 240px) minmax(160px, 210px);
   gap: 12px;
 }
 .filters label {

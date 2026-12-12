@@ -1,5 +1,6 @@
 const query = document.querySelector('#query');
 const category = document.querySelector('#category');
+const sortSelect = document.querySelector('#sort');
 const chips = document.querySelector('#chips');
 const products = document.querySelector('#products');
 const results = document.querySelector('#results');
@@ -17,6 +18,19 @@ const fold = value => String(value ?? '').toLocaleLowerCase('tr').normalize('NFD
 const gallery = item => item.images?.length ? item.images : [item.image].filter(Boolean);
 const nameOf = item => item.name;
 const lines = value => (value || '').split('\n').map(line => line.trim()).filter(Boolean);
+const minPrice = item => {
+  const vals = [];
+  for (const line of lines(item.price)) {
+    const cleaned = line
+      .replace(/\b\d+(?:[.,]\d+)?\s*(?:cm|mm|x\d+|lu|lı|li|adet)\b/gi, ' ')
+      .replace(/(?<=\d)\.(?=\d{3}\b)/g, '');
+    const matches = cleaned.match(/\d{2,6}/g);
+    if (matches) {
+      for (const m of matches) vals.push(Number(m));
+    }
+  }
+  return vals.length ? Math.min(...vals) : Number.POSITIVE_INFINITY;
+};
 const prices = item => lines(item.price).map(line => line.replace(/\s*(?:tl|₺)$/i, ' TL'));
 const text = (tag, value, className) => {
   const element = document.createElement(tag);
@@ -130,8 +144,13 @@ function syncChips() {
 
 function render(rows) {
   const term = fold(query.value.trim());
-  const filtered = rows.filter(item => (!category.value || item.category === category.value)
+  let filtered = rows.filter(item => (!category.value || item.category === category.value)
     && fold([nameOf(item), item.description, item.category, item.tag].join(' ')).includes(term));
+  if (sortSelect?.value === 'newest') {
+    filtered = [...filtered].reverse();
+  } else if (sortSelect?.value === 'price-asc') {
+    filtered = [...filtered].sort((a, b) => minPrice(a) - minPrice(b));
+  }
   if (filtered.length) {
     products.replaceChildren(...filtered.map(card));
     results.textContent = filtered.length + ' ürün listeleniyor';
@@ -172,6 +191,7 @@ fetch('products.json', { cache: 'no-cache' }).then(response => {
 
   query.addEventListener('input', () => render(rows));
   category.addEventListener('change', () => render(rows));
+  sortSelect?.addEventListener('change', () => render(rows));
   render(rows);
 }).catch(() => {
   results.textContent = 'Katalog yüklenemedi. Sayfayı yenileyip tekrar dene.';
