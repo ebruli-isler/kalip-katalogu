@@ -7338,18 +7338,6 @@
     "tag": "#gokrumum"
   },
   {
-    "id": "Db6i5dfRQi9",
-    "name": "Kalıp Fiyatı",
-    "price": "büyük 150 TL\nKüçük 85 TL",
-    "description": "",
-    "category": "Mum",
-    "image": "images/Db6i5dfRQi9-1-39a6eec54ce2.webp",
-    "images": [
-      "images/Db6i5dfRQi9-1-39a6eec54ce2.webp"
-    ],
-    "tag": "#gokrumum"
-  },
-  {
     "id": "Db6iryXRC_c",
     "name": "Kalıp Fiyatı",
     "price": "200 TL",
@@ -7374,30 +7362,6 @@
     "tag": "#gokrumum"
   },
   {
-    "id": "Db6iRlsxMbt",
-    "name": "Kalıp Fiyatı",
-    "price": "400 TL",
-    "description": "",
-    "category": "Mum",
-    "image": "images/Db6iRlsxMbt-1-8482cf0e53f5.webp",
-    "images": [
-      "images/Db6iRlsxMbt-1-8482cf0e53f5.webp"
-    ],
-    "tag": "#gokrumum"
-  },
-  {
-    "id": "Db6iGy2RQEl",
-    "name": "Kalıp Fiyatı",
-    "price": "büyük 375 TL\nKüçük 175 TL",
-    "description": "",
-    "category": "Mum",
-    "image": "images/Db6iGy2RQEl-1-8796fee630fd.webp",
-    "images": [
-      "images/Db6iGy2RQEl-1-8796fee630fd.webp"
-    ],
-    "tag": "#gokrumum"
-  },
-  {
     "id": "Db3bjb1IaFx",
     "name": "Kalıp Fiyatı",
     "price": "100 TL",
@@ -7406,54 +7370,6 @@
     "image": "images/Db3bjb1IaFx-1-f31ae11800ee.webp",
     "images": [
       "images/Db3bjb1IaFx-1-f31ae11800ee.webp"
-    ],
-    "tag": "#gokrumum"
-  },
-  {
-    "id": "Db3bZzHIDDM",
-    "name": "Kalıp Fiyatı",
-    "price": "350 TL",
-    "description": "",
-    "category": "Mum",
-    "image": "images/Db3bZzHIDDM-1-707a40317acf.webp",
-    "images": [
-      "images/Db3bZzHIDDM-1-707a40317acf.webp"
-    ],
-    "tag": "#gokrumum"
-  },
-  {
-    "id": "Db3bWtpIoyb",
-    "name": "Kalıp Fiyatı",
-    "price": "385 TL",
-    "description": "",
-    "category": "Mum",
-    "image": "images/Db3bWtpIoyb-1-7d9e1f209b73.webp",
-    "images": [
-      "images/Db3bWtpIoyb-1-7d9e1f209b73.webp"
-    ],
-    "tag": "#gokrumum"
-  },
-  {
-    "id": "Db3bF15opR6",
-    "name": "Kalıp Fiyatı",
-    "price": "büyük  450 TL\nKüçük 400 TL",
-    "description": "",
-    "category": "Mum",
-    "image": "images/Db3bF15opR6-1-689904144dbc.webp",
-    "images": [
-      "images/Db3bF15opR6-1-689904144dbc.webp"
-    ],
-    "tag": "#gokrumum"
-  },
-  {
-    "id": "Db3bB2wIjBC",
-    "name": "Kalıp Fiyatı",
-    "price": "385 TL",
-    "description": "",
-    "category": "Mum",
-    "image": "images/Db3bB2wIjBC-1-6b708728ca8a.webp",
-    "images": [
-      "images/Db3bB2wIjBC-1-6b708728ca8a.webp"
     ],
     "tag": "#gokrumum"
   },
@@ -23008,6 +22924,66 @@
     "image": "images/Dg50emJx79_-1-046245cebd74.webp",
     "images": [
       "images/Dg50emJx79_-1-046245cebd74.webp"
+    ],
+    "tag": "#gokrumum48"
+  },
+  {
+    "id": "Dg5335DxOKT",
+    "name": "Kalıp Fiyatı",
+    "price": "400 TL",
+    "description": "",
+    "category": "Mumluk",
+    "image": "images/Dg5335DxOKT-1-cd7520d33f61.webp",
+    "images": [
+      "images/Dg5335DxOKT-1-cd7520d33f61.webp"
+    ],
+    "tag": "#gokrumum48"
+  },
+  {
+    "id": "Dg53JCRRAzH",
+    "name": "Kalıp Fiyatı",
+    "price": "400 TL",
+    "description": "",
+    "category": "Mumluk",
+    "image": "images/Dg53JCRRAzH-1-c07238f0f9bf.webp",
+    "images": [
+      "images/Dg53JCRRAzH-1-c07238f0f9bf.webp"
+    ],
+    "tag": "#gokrumum48"
+  },
+  {
+    "id": "Dg52zeTxd72",
+    "name": "Kalıp Fiyatı",
+    "price": "3 lü kabak 350 TL",
+    "description": "",
+    "category": "Mumluk",
+    "image": "images/Dg52zeTxd72-1-1fd4430f9ec9.webp",
+    "images": [
+      "images/Dg52zeTxd72-1-1fd4430f9ec9.webp"
+    ],
+    "tag": "#gokrumum48"
+  },
+  {
+    "id": "Dg52n-2RaIR",
+    "name": "Kalıp Fiyatı",
+    "price": "küçük  190 TL\nBüyük  450 TL",
+    "description": "",
+    "category": "Mumluk",
+    "image": "images/Dg52n-2RaIR-1-43a338ae2536.webp",
+    "images": [
+      "images/Dg52n-2RaIR-1-43a338ae2536.webp"
+    ],
+    "tag": "#gokrumum48"
+  },
+  {
+    "id": "Dg51fUbRxoz",
+    "name": "Kalıp Fiyatı",
+    "price": "500 TL",
+    "description": "",
+    "category": "Mumluk",
+    "image": "images/Dg51fUbRxoz-1-ed92ca6f5d19.webp",
+    "images": [
+      "images/Dg51fUbRxoz-1-ed92ca6f5d19.webp"
     ],
     "tag": "#gokrumum48"
   },
