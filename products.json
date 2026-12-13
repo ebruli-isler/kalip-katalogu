@@ -4604,12 +4604,12 @@
   {
     "id": "DdYpv3FIIa9",
     "name": "Kalıp Fiyatı",
-    "price": "10 cm 750 TL\n15 cm 2850 TL\n20 cm 3850 TL\n+kasa 2250 TL",
-    "description": "Kalıp\n3 boyutlu fiyatı\nKasasiz fiyattır",
+    "price": "10 cm 750 TL\r\n15 cm 2850 TL\r\n20 cm 3850 TL\r\n+kasa 2250 TL",
+    "description": "Kalıp\r\n3 boyutlu fiyatı\r\nKasasiz fiyattır",
     "category": "Vazo",
-    "image": "images/DdYpv3FIIa9-1-76d7575ef917.webp",
+    "image": "images/panel-fc176ae87976f77855979978.webp",
     "images": [
-      "images/DdYpv3FIIa9-1-76d7575ef917.webp"
+      "images/panel-fc176ae87976f77855979978.webp"
     ],
     "tag": "#gokruvazo"
   },
