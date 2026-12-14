@@ -7398,18 +7398,6 @@
     "tag": "#gokrumum"
   },
   {
-    "id": "Db2iSC-Indq",
-    "name": "Kalıp Fiyatı",
-    "price": "450 TL",
-    "description": "",
-    "category": "Mum",
-    "image": "images/Db2iSC-Indq-1-1e440700c2e2.webp",
-    "images": [
-      "images/Db2iSC-Indq-1-1e440700c2e2.webp"
-    ],
-    "tag": "#gokrumum"
-  },
-  {
     "id": "Db2iPHCIS3S",
     "name": "Kalıp Fiyatı",
     "price": "65 TL",
@@ -7424,36 +7412,12 @@
   {
     "id": "Db2iD-roXOL",
     "name": "Kalıp Fiyatı",
-    "price": "250 TL",
+    "price": "290 TL",
     "description": "",
     "category": "Mum",
     "image": "images/Db2iD-roXOL-1-15e90610065a.webp",
     "images": [
       "images/Db2iD-roXOL-1-15e90610065a.webp"
-    ],
-    "tag": "#gokrumum"
-  },
-  {
-    "id": "Db2iBOmIOAU",
-    "name": "Kalıp Fiyatı",
-    "price": "adet 450 TL",
-    "description": "",
-    "category": "Mum",
-    "image": "images/Db2iBOmIOAU-1-b05152907a70.webp",
-    "images": [
-      "images/Db2iBOmIOAU-1-b05152907a70.webp"
-    ],
-    "tag": "#gokrumum"
-  },
-  {
-    "id": "Db2h2dwIU4Q",
-    "name": "Kalıp Fiyatı",
-    "price": "200 TL",
-    "description": "",
-    "category": "Mum",
-    "image": "images/Db2h2dwIU4Q-1-a4e665897c15.webp",
-    "images": [
-      "images/Db2h2dwIU4Q-1-a4e665897c15.webp"
     ],
     "tag": "#gokrumum"
   },
@@ -7472,24 +7436,12 @@
   {
     "id": "Db2hkKkImXc",
     "name": "Kalıp Fiyatı",
-    "price": "450 TL",
+    "price": "600  TL",
     "description": "",
     "category": "Mum",
     "image": "images/Db2hkKkImXc-1-bbf0c298c5b7.webp",
     "images": [
       "images/Db2hkKkImXc-1-bbf0c298c5b7.webp"
-    ],
-    "tag": "#gokrumum"
-  },
-  {
-    "id": "Db2hKdbIfuu",
-    "name": "Kalıp Fiyatı",
-    "price": "büyük 155 TL\nKüçük 85 TL",
-    "description": "",
-    "category": "Mum",
-    "image": "images/Db2hKdbIfuu-1-521000a806fc.webp",
-    "images": [
-      "images/Db2hKdbIfuu-1-521000a806fc.webp"
     ],
     "tag": "#gokrumum"
   },
@@ -7518,18 +7470,6 @@
     "tag": "#gokrumum"
   },
   {
-    "id": "Db2g2veI2Nx",
-    "name": "Kalıp Fiyatı",
-    "price": "390 TL",
-    "description": "",
-    "category": "Mum",
-    "image": "images/Db2g2veI2Nx-1-573c40fa8c06.webp",
-    "images": [
-      "images/Db2g2veI2Nx-1-573c40fa8c06.webp"
-    ],
-    "tag": "#gokrumum"
-  },
-  {
     "id": "Db2gtefoNAB",
     "name": "Kalıp Fiyatı",
     "price": "4 lü kalıp 150 TL",
@@ -7554,42 +7494,6 @@
     "tag": "#gokrumum"
   },
   {
-    "id": "Db2gU6IooYh",
-    "name": "Kalıp Fiyatı",
-    "price": "150 TL",
-    "description": "",
-    "category": "Mum",
-    "image": "images/Db2gU6IooYh-1-4c88e6a46efb.webp",
-    "images": [
-      "images/Db2gU6IooYh-1-4c88e6a46efb.webp"
-    ],
-    "tag": "#gokrumum"
-  },
-  {
-    "id": "Db2gIKXILfK",
-    "name": "Kalıp Fiyatı",
-    "price": "390 TL",
-    "description": "",
-    "category": "Mum",
-    "image": "images/Db2gIKXILfK-1-a69b65a5c4af.webp",
-    "images": [
-      "images/Db2gIKXILfK-1-a69b65a5c4af.webp"
-    ],
-    "tag": "#gokrumum"
-  },
-  {
-    "id": "Db2gFUZI14c",
-    "name": "Kalıp Fiyatı",
-    "price": "85 TL",
-    "description": "",
-    "category": "Mum",
-    "image": "images/Db2gFUZI14c-1-971e1f9bb3bd.webp",
-    "images": [
-      "images/Db2gFUZI14c-1-971e1f9bb3bd.webp"
-    ],
-    "tag": "#gokrumum"
-  },
-  {
     "id": "Db2f39Yo5if",
     "name": "Kalıp Fiyatı",
     "price": "150 TL",
@@ -7598,18 +7502,6 @@
     "image": "images/Db2f39Yo5if-1-ebeecbf2f1bb.webp",
     "images": [
       "images/Db2f39Yo5if-1-ebeecbf2f1bb.webp"
-    ],
-    "tag": "#gokrumum"
-  },
-  {
-    "id": "Db06ydrIKRl",
-    "name": "Kalıp Fiyatı",
-    "price": "160 TL",
-    "description": "",
-    "category": "Mum",
-    "image": "images/Db06ydrIKRl-1-59f524189730.webp",
-    "images": [
-      "images/Db06ydrIKRl-1-59f524189730.webp"
     ],
     "tag": "#gokrumum"
   },
@@ -7662,18 +7554,6 @@
     "tag": "#gokrumum"
   },
   {
-    "id": "Db06K1DILNI",
-    "name": "Kalıp Fiyatı",
-    "price": "büyük 100 TL\nKüçük 85 TL",
-    "description": "",
-    "category": "Mum",
-    "image": "images/Db06K1DILNI-1-dcd93814f536.webp",
-    "images": [
-      "images/Db06K1DILNI-1-dcd93814f536.webp"
-    ],
-    "tag": "#gokrumum"
-  },
-  {
     "id": "Db06H3uI3l2",
     "name": "Kalıp Fiyatı",
     "price": "110 TL",
@@ -7682,18 +7562,6 @@
     "image": "images/Db06H3uI3l2-1-f7da59ab9d10.webp",
     "images": [
       "images/Db06H3uI3l2-1-f7da59ab9d10.webp"
-    ],
-    "tag": "#gokrumum"
-  },
-  {
-    "id": "Db05FKTob3Y",
-    "name": "Kalıp Fiyatı",
-    "price": "kücük 390 TL\nBüyük 490 TL",
-    "description": "",
-    "category": "Mumluk",
-    "image": "images/Db05FKTob3Y-1-d4ee2208e81d.webp",
-    "images": [
-      "images/Db05FKTob3Y-1-d4ee2208e81d.webp"
     ],
     "tag": "#gokrumum"
   },
@@ -7710,18 +7578,6 @@
     "tag": "#gokrumumluk"
   },
   {
-    "id": "Db04S8DorFS",
-    "name": "Kalıp Fiyatı",
-    "price": "450 TL",
-    "description": "",
-    "category": "Mumluk",
-    "image": "images/Db04S8DorFS-1-ed0b7ba5c2f1.webp",
-    "images": [
-      "images/Db04S8DorFS-1-ed0b7ba5c2f1.webp"
-    ],
-    "tag": "#gokrumumluk"
-  },
-  {
     "id": "Db04DC-o8Vf",
     "name": "Kalıp Fiyatı",
     "price": "400  TL",
@@ -7732,42 +7588,6 @@
       "images/Db04DC-o8Vf-1-c3411170ef82.webp"
     ],
     "tag": "#gokrumumluk"
-  },
-  {
-    "id": "Db031EFIVJE",
-    "name": "Kalıp Fiyatı",
-    "price": "350 TL",
-    "description": "Mum , Ramazan",
-    "category": "Mum",
-    "image": "images/Db031EFIVJE-1-94c740b1f909.webp",
-    "images": [
-      "images/Db031EFIVJE-1-94c740b1f909.webp"
-    ],
-    "tag": "#gokrumum"
-  },
-  {
-    "id": "Db03yDQooQr",
-    "name": "Kalıp Fiyatı",
-    "price": "300 TL",
-    "description": "Mum , Ramazan",
-    "category": "Mum",
-    "image": "images/Db03yDQooQr-1-bd422df879fd.webp",
-    "images": [
-      "images/Db03yDQooQr-1-bd422df879fd.webp"
-    ],
-    "tag": "#gokrumum"
-  },
-  {
-    "id": "Db03miqoiNN",
-    "name": "Kalıp Fiyatı",
-    "price": "300 TL",
-    "description": "Mum , Ramazan",
-    "category": "Mum",
-    "image": "images/Db03miqoiNN-1-d701adedc0ca.webp",
-    "images": [
-      "images/Db03miqoiNN-1-d701adedc0ca.webp"
-    ],
-    "tag": "#gokrumum"
   },
   {
     "id": "Db03gx6oiFE",
@@ -7784,7 +7604,7 @@
   {
     "id": "Db03TVwIqH3",
     "name": "Kalıp Fiyatı",
-    "price": "380 TL",
+    "price": "450  TL",
     "description": "",
     "category": "Mum",
     "image": "images/Db03TVwIqH3-1-8d562787b076.webp",
@@ -7796,7 +7616,7 @@
   {
     "id": "Db03OySI0DK",
     "name": "Kalıp Fiyatı",
-    "price": "380 TL",
+    "price": "450 TL",
     "description": "",
     "category": "Mum",
     "image": "images/Db03OySI0DK-1-cc68aa0d2ff8.webp",
@@ -7818,81 +7638,9 @@
     "tag": "#gokrumum"
   },
   {
-    "id": "Db02g3YIzKz",
-    "name": "Kalıp Fiyatı",
-    "price": "400 TL",
-    "description": "",
-    "category": "Mum",
-    "image": "images/Db02g3YIzKz-1-e248a5106aa9.webp",
-    "images": [
-      "images/Db02g3YIzKz-1-e248a5106aa9.webp"
-    ],
-    "tag": "#gokrumum"
-  },
-  {
-    "id": "Db02emNoALd",
-    "name": "Kalıp Fiyatı",
-    "price": "550 TL",
-    "description": "",
-    "category": "Mum",
-    "image": "images/Db02emNoALd-1-5c42f17a32e4.webp",
-    "images": [
-      "images/Db02emNoALd-1-5c42f17a32e4.webp"
-    ],
-    "tag": "#gokrumum"
-  },
-  {
-    "id": "DbyvRYtxRID",
-    "name": "Kalıp Fiyatı",
-    "price": "400 TL",
-    "description": "",
-    "category": "Mum",
-    "image": "images/DbyvRYtxRID-1-7bcb69a3e76f.webp",
-    "images": [
-      "images/DbyvRYtxRID-1-7bcb69a3e76f.webp"
-    ],
-    "tag": "#gokrumum"
-  },
-  {
-    "id": "DbyvN6vR8Ay",
-    "name": "Kalıp Fiyatı",
-    "price": "350 TL",
-    "description": "",
-    "category": "Mum",
-    "image": "images/DbyvN6vR8Ay-1-244940e71f77.webp",
-    "images": [
-      "images/DbyvN6vR8Ay-1-244940e71f77.webp"
-    ],
-    "tag": "#gokrumum"
-  },
-  {
-    "id": "DbyvFOeRQLO",
-    "name": "Kalıp Fiyatı",
-    "price": "125 TL",
-    "description": "Mum , Sabun",
-    "category": "Süsleme Kalıpları",
-    "image": "images/DbyvFOeRQLO-1-720f339a94ad.webp",
-    "images": [
-      "images/DbyvFOeRQLO-1-720f339a94ad.webp"
-    ],
-    "tag": "#gokrumum"
-  },
-  {
-    "id": "DbyvB1FxaLv",
-    "name": "Kalıp Fiyatı",
-    "price": "80 TL",
-    "description": "",
-    "category": "Mum",
-    "image": "images/DbyvB1FxaLv-1-d0b49804976e.webp",
-    "images": [
-      "images/DbyvB1FxaLv-1-d0b49804976e.webp"
-    ],
-    "tag": "#gokrumum"
-  },
-  {
     "id": "DbyuqEtxbmQ",
     "name": "Kalıp Fiyatı",
-    "price": "450 TL",
+    "price": "500  TL",
     "description": "",
     "category": "Mum",
     "image": "images/DbyuqEtxbmQ-1-7480719e1b1c.webp",
@@ -7938,21 +7686,9 @@
     "tag": "#gokrumum"
   },
   {
-    "id": "Dbys5X5x75_",
-    "name": "Kalıp Fiyatı",
-    "price": "550 TL",
-    "description": "",
-    "category": "Mumluk",
-    "image": "images/Dbys5X5x75_-1-e1ed26d18ab4.webp",
-    "images": [
-      "images/Dbys5X5x75_-1-e1ed26d18ab4.webp"
-    ],
-    "tag": "#gokrumumluk"
-  },
-  {
     "id": "Dbysu25RT3s",
     "name": "Kalıp Fiyatı",
-    "price": "850 TL",
+    "price": "890  TL",
     "description": "",
     "category": "Mumluk",
     "image": "images/Dbysu25RT3s-1-fde32c6f42f4.webp",
@@ -7964,7 +7700,7 @@
   {
     "id": "DbyskQbR8Eg",
     "name": "Kalıp Fiyatı",
-    "price": "300 TL",
+    "price": "400 TL",
     "description": "",
     "category": "Mum",
     "image": "images/DbyskQbR8Eg-1-3ac235158462.webp",
@@ -7976,7 +7712,7 @@
   {
     "id": "DbyrgtGRS5a",
     "name": "Kalıp Fiyatı",
-    "price": "590 TL",
+    "price": "690 TL",
     "description": "",
     "category": "Mum",
     "image": "images/DbyrgtGRS5a-1-3ad9f654b20c.webp",
@@ -7988,7 +7724,7 @@
   {
     "id": "Dbyra5JRSXD",
     "name": "Kalıp Fiyatı",
-    "price": "350 TL",
+    "price": "450 TL",
     "description": "",
     "category": "Mum",
     "image": "images/Dbyra5JRSXD-1-5a4dbf761b2c.webp",
@@ -8000,7 +7736,7 @@
   {
     "id": "DbyQ9UPoIKJ",
     "name": "Kalıp Fiyatı",
-    "price": "350 TL",
+    "price": "500 TL",
     "description": "",
     "category": "Mum",
     "image": "images/DbyQ9UPoIKJ-1-d38194f55add.webp",
@@ -8012,7 +7748,7 @@
   {
     "id": "DbyQ6h8oYdz",
     "name": "Kalıp Fiyatı",
-    "price": "390 TL",
+    "price": "500 TL",
     "description": "",
     "category": "Mum",
     "image": "images/DbyQ6h8oYdz-1-024dc080e769.webp",
@@ -8024,7 +7760,7 @@
   {
     "id": "DbyQihLoajL",
     "name": "Kalıp Fiyatı",
-    "price": "390 TL",
+    "price": "500 TL",
     "description": "",
     "category": "Mum",
     "image": "images/DbyQihLoajL-1-a06662073199.webp",
@@ -8036,7 +7772,7 @@
   {
     "id": "DbyQfqJoD2-",
     "name": "Kalıp Fiyatı",
-    "price": "3 lü kalıp 215 TL",
+    "price": "3 lü kalıp 250 TL",
     "description": "",
     "category": "Mum",
     "image": "images/DbyQfqJoD2--1-cceec3a3311b.webp",
@@ -8070,21 +7806,9 @@
     "tag": "#gokrumum"
   },
   {
-    "id": "DbyQK3uoUcM",
-    "name": "Kalıp Fiyatı",
-    "price": "1750 TL",
-    "description": "",
-    "category": "Mum",
-    "image": "images/DbyQK3uoUcM-1-ae39edf91e0e.webp",
-    "images": [
-      "images/DbyQK3uoUcM-1-ae39edf91e0e.webp"
-    ],
-    "tag": "#gokrumum"
-  },
-  {
     "id": "DbyQH-1ofV3",
     "name": "Kalıp Fiyatı",
-    "price": "250 TL",
+    "price": "290  TL",
     "description": "",
     "category": "Mum",
     "image": "images/DbyQH-1ofV3-1-eab65020dd69.webp",
@@ -8130,21 +7854,9 @@
     "tag": "#gokrumumluk"
   },
   {
-    "id": "DbyLcM1ohCP",
-    "name": "Kalıp Fiyatı",
-    "price": "890 TL",
-    "description": "",
-    "category": "Mum",
-    "image": "images/DbyLcM1ohCP-1-f1598d0b03e6.webp",
-    "images": [
-      "images/DbyLcM1ohCP-1-f1598d0b03e6.webp"
-    ],
-    "tag": "#gokrumum"
-  },
-  {
     "id": "DbyLZarItAw",
     "name": "Kalıp Fiyatı",
-    "price": "950 TL",
+    "price": "1100TL",
     "description": "",
     "category": "Mum",
     "image": "images/DbyLZarItAw-1-5214487bfa8b.webp",
@@ -22894,18 +22606,6 @@
     "tag": "#gokrumum48"
   },
   {
-    "id": "Dg50emJx79_",
-    "name": "Kalıp Fiyatı",
-    "price": "170 TL",
-    "description": "",
-    "category": "Mum",
-    "image": "images/panel-3fbd23bf1a533cf2b890dd8b.webp",
-    "images": [
-      "images/panel-3fbd23bf1a533cf2b890dd8b.webp"
-    ],
-    "tag": "#gokrumum48"
-  },
-  {
     "id": "Dg5335DxOKT",
     "name": "Kalıp Fiyatı",
     "price": "400 TL",
@@ -22998,6 +22698,78 @@
     "image": "images/panel-91ae9dc8bce25f6ad140deda.webp",
     "images": [
       "images/panel-91ae9dc8bce25f6ad140deda.webp"
+    ],
+    "tag": "#gokrumum48"
+  },
+  {
+    "id": "Dg78vdvhKq5",
+    "name": "Kalıp Fiyatı",
+    "price": "290 TL",
+    "description": "",
+    "category": "Mumluk",
+    "image": "images/Dg78vdvhKq5-1-2dc37eeeee04.webp",
+    "images": [
+      "images/Dg78vdvhKq5-1-2dc37eeeee04.webp"
+    ],
+    "tag": "#gokrumum48"
+  },
+  {
+    "id": "Dg78sNwhCLT",
+    "name": "Kalıp Fiyatı",
+    "price": ". 150 TL",
+    "description": "",
+    "category": "Mumluk",
+    "image": "images/Dg78sNwhCLT-1-71b2e1ace248.webp",
+    "images": [
+      "images/Dg78sNwhCLT-1-71b2e1ace248.webp"
+    ],
+    "tag": "#gokrumum48"
+  },
+  {
+    "id": "Dg78qDYuBdN",
+    "name": "Kalıp Fiyatı",
+    "price": "124 TL",
+    "description": "",
+    "category": "Mumluk",
+    "image": "images/Dg78qDYuBdN-1-4e7c0942ea0d.webp",
+    "images": [
+      "images/Dg78qDYuBdN-1-4e7c0942ea0d.webp"
+    ],
+    "tag": "#gokrumum48"
+  },
+  {
+    "id": "Dg78EriMYet",
+    "name": "Kalıp Fiyatı",
+    "price": "85 TL",
+    "description": "",
+    "category": "Mumluk",
+    "image": "images/Dg78EriMYet-1-f31ebcb22832.webp",
+    "images": [
+      "images/Dg78EriMYet-1-f31ebcb22832.webp"
+    ],
+    "tag": "#gokrumum48"
+  },
+  {
+    "id": "Dg78BjMhj38",
+    "name": "Kalıp Fiyatı",
+    "price": "450 TL",
+    "description": "",
+    "category": "Mumluk",
+    "image": "images/Dg78BjMhj38-1-9208030218a3.webp",
+    "images": [
+      "images/Dg78BjMhj38-1-9208030218a3.webp"
+    ],
+    "tag": "#gokrumum48"
+  },
+  {
+    "id": "Dg77_GAA8Ul",
+    "name": "Kalıp Fiyatı",
+    "price": "600 TL",
+    "description": "",
+    "category": "Mumluk",
+    "image": "images/Dg77_GAA8Ul-1-c3e9abab8fef.webp",
+    "images": [
+      "images/Dg77_GAA8Ul-1-c3e9abab8fef.webp"
     ],
     "tag": "#gokrumum48"
   },
