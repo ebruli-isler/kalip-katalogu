@@ -3319,12 +3319,12 @@
   {
     "id": "DfIXyj7MgmE",
     "name": "Kalıp Fiyatı",
-    "price": "tepsi 950 TL\nLokumluk 400 TL\nKupa üstü 150 TL",
+    "price": "tepsi 950 TL\r\nLokumluk 400 TL\r\nKupa üstü 150 TL",
     "description": "",
     "category": "Yılbaşı",
-    "image": "images/DfIXyj7MgmE-1-d6de129d1733.webp",
+    "image": "images/panel-239fc0437b5b90221fa0dc15.webp",
     "images": [
-      "images/DfIXyj7MgmE-1-d6de129d1733.webp"
+      "images/panel-239fc0437b5b90221fa0dc15.webp"
     ],
     "tag": "#gokrunoal"
   },
