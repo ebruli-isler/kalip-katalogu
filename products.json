@@ -18337,7 +18337,7 @@
   {
     "id": "DUNqmCrCCRX",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 900  TL",
+    "price": "Kalıp 990  TL",
     "description": "",
     "category": "Tütsülük",
     "image": "images/DUNqmCrCCRX-1-05c21a69a214.webp",
@@ -18349,7 +18349,7 @@
   {
     "id": "DUNqeVBiB65",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 990 TL",
+    "price": "Kalıp 1100 TL",
     "description": "",
     "category": "Tütsülük",
     "image": "images/DUNqeVBiB65-1-aa57925d56ad.webp",
@@ -18359,21 +18359,9 @@
     "tag": "#gokrutütsü"
   },
   {
-    "id": "DUNqGbdCDUX",
-    "name": "Kalıp Fiyatı",
-    "price": "Kalıp 1895 TL",
-    "description": "",
-    "category": "Tütsülük",
-    "image": "images/DUNqGbdCDUX-1-216b40a1a8e8.webp",
-    "images": [
-      "images/DUNqGbdCDUX-1-216b40a1a8e8.webp"
-    ],
-    "tag": "#gokrutütsü"
-  },
-  {
     "id": "DUNp8NOCNut",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 550 TL",
+    "price": "Kalıp 790  TL",
     "description": "",
     "category": "Tütsülük",
     "image": "images/DUNp8NOCNut-1-74df715418a9.webp",
@@ -18385,24 +18373,12 @@
   {
     "id": "DUNpwl9CO9N",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 5000 TL",
+    "price": "Kalıp 6500 TL",
     "description": "",
     "category": "Tütsülük",
     "image": "images/DUNpwl9CO9N-1-61aba22cb95b.webp",
     "images": [
       "images/DUNpwl9CO9N-1-61aba22cb95b.webp"
-    ],
-    "tag": "#gokrutütsü"
-  },
-  {
-    "id": "DUNpeojiI1p",
-    "name": "Kalıp Fiyatı",
-    "price": "Kalıp 3500 TL",
-    "description": "",
-    "category": "Tütsülük",
-    "image": "images/DUNpeojiI1p-1-493b491a8aca.webp",
-    "images": [
-      "images/DUNpeojiI1p-1-493b491a8aca.webp"
     ],
     "tag": "#gokrutütsü"
   },
@@ -18419,21 +18395,9 @@
     "tag": "#gokrutütsü"
   },
   {
-    "id": "DULQjxOiMx4",
-    "name": "Kalıp Fiyatı",
-    "price": "Kalıp 1250  TL",
-    "description": "",
-    "category": "Biblo",
-    "image": "images/DULQjxOiMx4-1-56f2bb2223f9.webp",
-    "images": [
-      "images/DULQjxOiMx4-1-56f2bb2223f9.webp"
-    ],
-    "tag": "#gokrubiblo"
-  },
-  {
     "id": "DULQSn4CAcy",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 695 TL",
+    "price": "Kalıp 1250 TL",
     "description": "",
     "category": "Biblo",
     "image": "images/DULQSn4CAcy-1-6c3e63dd0c05.webp",
@@ -18445,7 +18409,7 @@
   {
     "id": "DULQKvqCL7_",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 650 TL",
+    "price": "Kalıp 1290  TL",
     "description": "",
     "category": "Biblo",
     "image": "images/DULQKvqCL7_-1-597733f115af.webp",
@@ -18457,7 +18421,7 @@
   {
     "id": "DULQBtTCGzw",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 950 TL",
+    "price": "Kalıp 1250 TL",
     "description": "",
     "category": "Biblo",
     "image": "images/DULQBtTCGzw-1-f15298f13d5e.webp",
@@ -18481,7 +18445,7 @@
   {
     "id": "DULPu6LiKGF",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 850 TL",
+    "price": "Kalıp 890 TL",
     "description": "",
     "category": "Sevgili & Çift",
     "image": "images/DULPu6LiKGF-1-4e2a425bd157.webp",
@@ -18491,21 +18455,9 @@
     "tag": "#gokrusevgili"
   },
   {
-    "id": "DULPmGzCAol",
-    "name": "Kalıp Fiyatı",
-    "price": "Kalıp 1350 TL",
-    "description": "",
-    "category": "Sevgili & Çift",
-    "image": "images/DULPmGzCAol-1-01c8e22fdc2e.webp",
-    "images": [
-      "images/DULPmGzCAol-1-01c8e22fdc2e.webp"
-    ],
-    "tag": "#gokrusevgili"
-  },
-  {
     "id": "DULPe7ECLnj",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 1100 TL",
+    "price": "Kalıp 1290 TL",
     "description": "",
     "category": "Sevgili & Çift",
     "image": "images/DULPe7ECLnj-1-5d980df82030.webp",
@@ -18517,48 +18469,12 @@
   {
     "id": "DULPU0RCHrQ",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 400 TL",
+    "price": "Kalıp 590  TL",
     "description": "",
     "category": "Sevgili & Çift",
     "image": "images/DULPU0RCHrQ-1-15e76a3b0e23.webp",
     "images": [
       "images/DULPU0RCHrQ-1-15e76a3b0e23.webp"
-    ],
-    "tag": "#gokrusevgili"
-  },
-  {
-    "id": "DULEICJCCPh",
-    "name": "Kalıp Fiyatı",
-    "price": "Kalıp 700  TL",
-    "description": "",
-    "category": "Sevgili & Çift",
-    "image": "images/DULEICJCCPh-1-4bd0f09ffa1d.webp",
-    "images": [
-      "images/DULEICJCCPh-1-4bd0f09ffa1d.webp"
-    ],
-    "tag": "#gokrusevgili"
-  },
-  {
-    "id": "DULD8WlCIEJ",
-    "name": "Kalıp Fiyatı",
-    "price": "Kalıp 1350 TL",
-    "description": "",
-    "category": "Sevgili & Çift",
-    "image": "images/DULD8WlCIEJ-1-cdb955bfe9e6.webp",
-    "images": [
-      "images/DULD8WlCIEJ-1-cdb955bfe9e6.webp"
-    ],
-    "tag": "#gokrusevgili"
-  },
-  {
-    "id": "DULD2HJiOtV",
-    "name": "Kalıp Fiyatı",
-    "price": "Kalıp 900 TL",
-    "description": "",
-    "category": "Sevgili & Çift",
-    "image": "images/DULD2HJiOtV-1-597871d8aed6.webp",
-    "images": [
-      "images/DULD2HJiOtV-1-597871d8aed6.webp"
     ],
     "tag": "#gokrusevgili"
   },
