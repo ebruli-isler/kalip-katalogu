@@ -22016,12 +22016,12 @@
   {
     "id": "DhAyx6do8A2",
     "name": "Kalıp Fiyatı",
-    "price": "10 cm 550 TL\n15 cm 900 TL\n20 cm 1450 TL",
+    "price": "10 cm 550 TL\r\n15 cm 900 TL\r\n20 cm 1450 TL",
     "description": "",
     "category": "Ramazan",
-    "image": "images/DhAyx6do8A2-1-7d5fa37840b0.webp",
+    "image": "images/panel-be66308c3ce575589dd88d5a.webp",
     "images": [
-      "images/DhAyx6do8A2-1-7d5fa37840b0.webp"
+      "images/panel-be66308c3ce575589dd88d5a.webp"
     ],
     "tag": "#gokruboyama"
   },
