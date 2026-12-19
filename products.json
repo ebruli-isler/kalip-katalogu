@@ -18481,7 +18481,7 @@
   {
     "id": "DULDnQjCC7o",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 1350  TL",
+    "price": "Kalıp 1950  TL",
     "description": "",
     "category": "Sevgili & Çift",
     "image": "images/DULDnQjCC7o-1-632f1045a10c.webp",
@@ -18493,7 +18493,7 @@
   {
     "id": "DULDbjxiJEK",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 1300 TL",
+    "price": "Kalıp 1690  TL",
     "description": "",
     "category": "Sevgili & Çift",
     "image": "images/DULDbjxiJEK-1-5c0b7934341d.webp",
@@ -18505,7 +18505,7 @@
   {
     "id": "DULDU3gCF0f",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 1450 TL",
+    "price": "Kalıp 1690  TL",
     "description": "",
     "category": "Sevgili & Çift",
     "image": "images/DULDU3gCF0f-1-63745560589e.webp",
@@ -18517,7 +18517,7 @@
   {
     "id": "DULDNnEiBt7",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 1450  TL",
+    "price": "Kalıp 1995  TL",
     "description": "",
     "category": "Sevgili & Çift",
     "image": "images/DULDNnEiBt7-1-22a263e1f67f.webp",
@@ -18529,7 +18529,7 @@
   {
     "id": "DUKyXYMiIus",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 1450  TL",
+    "price": "Kalıp 1690  TL",
     "description": "",
     "category": "Sevgili & Çift",
     "image": "images/DUKyXYMiIus-1-699ce7b90196.webp",
@@ -18541,7 +18541,7 @@
   {
     "id": "DUKyPlXCP87",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 650  TL",
+    "price": "Kalıp 890  TL",
     "description": "",
     "category": "Sevgili & Çift",
     "image": "images/DUKyPlXCP87-1-cec7e155540a.webp",
@@ -18553,7 +18553,7 @@
   {
     "id": "DUKyHtaCEjJ",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp adet 690  TL",
+    "price": "Kalıp adet 895  TL",
     "description": "",
     "category": "Sevgili & Çift",
     "image": "images/DUKyHtaCEjJ-1-4a86cfcda5db.webp",
@@ -18565,7 +18565,7 @@
   {
     "id": "DUKxtj7CCHf",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 4950 TL",
+    "price": "Kalıp 5200  TL",
     "description": "",
     "category": "Biblo",
     "image": "images/DUKxtj7CCHf-1-71bac1429fd9.webp",
@@ -18575,33 +18575,9 @@
     "tag": "#gokrubiblo"
   },
   {
-    "id": "DUJj9GoiMxI",
-    "name": "Kalıp Fiyatı",
-    "price": "Kalıp 1750 TL",
-    "description": "",
-    "category": "Duvar süsü",
-    "image": "images/DUJj9GoiMxI-1-f549a7e1db15.webp",
-    "images": [
-      "images/DUJj9GoiMxI-1-f549a7e1db15.webp"
-    ],
-    "tag": "#gokruduvarsusu"
-  },
-  {
-    "id": "DUJUNCHiIYq",
-    "name": "Kalıp Fiyatı",
-    "price": "3 lü kalıp 850 TL",
-    "description": "",
-    "category": "Biblo",
-    "image": "images/DUJUNCHiIYq-1-55807d53279e.webp",
-    "images": [
-      "images/DUJUNCHiIYq-1-55807d53279e.webp"
-    ],
-    "tag": "#gokrubiblo"
-  },
-  {
     "id": "DUJS6LHiDXX",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 1150  TL",
+    "price": "Kalıp 1250  TL",
     "description": "",
     "category": "Saksı",
     "image": "images/DUJS6LHiDXX-1-605cd591909f.webp",
@@ -18613,7 +18589,7 @@
   {
     "id": "DUJSsyYiHUZ",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 1590  TL",
+    "price": "Kalıp 1990  TL",
     "description": "",
     "category": "Duvar süsü",
     "image": "images/DUJSsyYiHUZ-1-16f7a019c81a.webp",
@@ -18625,7 +18601,7 @@
   {
     "id": "DUJSmJViHwq",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 1800 TL",
+    "price": "Kalıp 2100 TL",
     "description": "",
     "category": "Duvar süsü",
     "image": "images/DUJSmJViHwq-1-97199e6debe2.webp",
@@ -18637,7 +18613,7 @@
   {
     "id": "DUJQoz8CG61",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 1950 TL",
+    "price": "Kalıp 2350 TL",
     "description": "",
     "category": "Sunumluk & Tepsi",
     "image": "images/DUJQoz8CG61-1-04b65d52ff57.webp",
@@ -18649,7 +18625,7 @@
   {
     "id": "DUJQfFSCOum",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 950 TL",
+    "price": "Kalıp 1450  TL",
     "description": "",
     "category": "Sunumluk & Tepsi",
     "image": "images/DUJQfFSCOum-1-22e28dc8a2a7.webp",
@@ -18661,7 +18637,7 @@
   {
     "id": "DUJP3ahiI7b",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 650 TL",
+    "price": "Kalıp 890 TL",
     "description": "",
     "category": "Biblo",
     "image": "images/DUJP3ahiI7b-1-211862dfe75d.webp",
@@ -18673,7 +18649,7 @@
   {
     "id": "DUJNuRFiNNG",
     "name": "Kalıp Fiyatı",
-    "price": "Adet kalıp 1250 tl  TL",
+    "price": "Adet kalıp 1450 tl  TL",
     "description": "",
     "category": "Biblo",
     "image": "images/DUJNuRFiNNG-1-9f1e145d0070.webp",
@@ -18685,7 +18661,7 @@
   {
     "id": "DUJNK-8CHAa",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 185 TL",
+    "price": "Kalıp 250  TL",
     "description": "",
     "category": "Duvar süsü",
     "image": "images/DUJNK-8CHAa-1-f56bf5e189cf.webp",
@@ -18697,7 +18673,7 @@
   {
     "id": "DUJM1cuiPan",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 185 TL",
+    "price": "Kalıp 200 TL",
     "description": "",
     "category": "Duvar süsü",
     "image": "images/DUJM1cuiPan-1-a616c9a9401e.webp",
@@ -18709,7 +18685,7 @@
   {
     "id": "DUJMurBCO4d",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 185 TL",
+    "price": "Kalıp 250  TL",
     "description": "",
     "category": "Duvar süsü",
     "image": "images/DUJMurBCO4d-1-b2e434c1c871.webp",
@@ -18721,7 +18697,7 @@
   {
     "id": "DUJMniGCOKE",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 185 TL",
+    "price": "Kalıp 200  TL",
     "description": "",
     "category": "Duvar süsü",
     "image": "images/DUJMniGCOKE-1-c7ecd78c3ce9.webp",
@@ -18733,7 +18709,7 @@
   {
     "id": "DUHFhu0CMag",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 550 TL",
+    "price": "Kalıp 750 TL",
     "description": "",
     "category": "Kürdanlık",
     "image": "images/DUHFhu0CMag-1-a56754678de3.webp",
@@ -18745,7 +18721,7 @@
   {
     "id": "DUHEkMNCAiV",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 450 TL",
+    "price": "Kalıp 790 TL",
     "description": "",
     "category": "Kürdanlık",
     "image": "images/DUHEkMNCAiV-1-aea289cf0488.webp",
@@ -18757,7 +18733,7 @@
   {
     "id": "DUHEdiYCMZ9",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 390 TL",
+    "price": "Kalıp 600 TL",
     "description": "",
     "category": "Kürdanlık",
     "image": "images/DUHEdiYCMZ9-1-dfbe94b32107.webp",
@@ -18769,7 +18745,7 @@
   {
     "id": "DUHEH1hiJV3",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 1950 TL",
+    "price": "Kalıp 1990 TL",
     "description": "",
     "category": "Biblo",
     "image": "images/DUHEH1hiJV3-1-c54e587db071.webp",
@@ -18781,7 +18757,7 @@
   {
     "id": "DUHD_kBCK_h",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 1750 TL",
+    "price": "Kalıp 1950 TL",
     "description": "",
     "category": "Duvar süsü",
     "image": "images/DUHD_kBCK_h-1-fbade7996311.webp",
@@ -18791,33 +18767,9 @@
     "tag": "#gokruduvarsusu"
   },
   {
-    "id": "DUHAFUBiKG7",
-    "name": "Kalıp Fiyatı",
-    "price": "Kalıp 750  TL",
-    "description": "",
-    "category": "Vazo",
-    "image": "images/DUHAFUBiKG7-1-e85b29ba5048.webp",
-    "images": [
-      "images/DUHAFUBiKG7-1-e85b29ba5048.webp"
-    ],
-    "tag": "#gokruvazo"
-  },
-  {
-    "id": "DUG_5A1iDWP",
-    "name": "Kalıp Fiyatı",
-    "price": "Kalıp 895 TL",
-    "description": "",
-    "category": "Vazo",
-    "image": "images/DUG_5A1iDWP-1-add6e6140b69.webp",
-    "images": [
-      "images/DUG_5A1iDWP-1-add6e6140b69.webp"
-    ],
-    "tag": "#gokruvazo"
-  },
-  {
     "id": "DUG_qFICDuy",
     "name": "Kalıp Fiyatı",
-    "price": "Büyük 5000 TL  kalıp\nKüçük 1800 TL",
+    "price": "Büyük 5700 TL  kalıp\nKüçük 1990 TL",
     "description": "",
     "category": "Vazo",
     "image": "images/DUG_qFICDuy-1-c838ac90d85a.webp",
@@ -18829,7 +18781,7 @@
   {
     "id": "DUFxSSsCM9F",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 750 TL",
+    "price": "Kalıp 890 TL",
     "description": "",
     "category": "Vazo",
     "image": "images/DUFxSSsCM9F-1-06e121a7b94f.webp",
@@ -18839,21 +18791,9 @@
     "tag": "#gokruvazo"
   },
   {
-    "id": "DUFxINDCP3g",
-    "name": "Kalıp Fiyatı",
-    "price": "Kalıp 3150  TL",
-    "description": "",
-    "category": "Vazo",
-    "image": "images/DUFxINDCP3g-1-fdda27718ef0.webp",
-    "images": [
-      "images/DUFxINDCP3g-1-fdda27718ef0.webp"
-    ],
-    "tag": "#gokruvazo"
-  },
-  {
     "id": "DUFw5myCJg8",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 790 TL",
+    "price": "Kalıp 890 TL",
     "description": "",
     "category": "Vazo",
     "image": "images/DUFw5myCJg8-1-e5750607972b.webp",
@@ -18865,7 +18805,7 @@
   {
     "id": "DUFww4oCNPZ",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 2100 TL",
+    "price": "Kalıp 2250  TL",
     "description": "",
     "category": "Vazo",
     "image": "images/DUFww4oCNPZ-1-510f2a51e9f3.webp",
@@ -18877,7 +18817,7 @@
   {
     "id": "DUFqgjYCMWd",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 850  TL",
+    "price": "Kalıp 890  TL",
     "description": "",
     "category": "Vazo",
     "image": "images/DUFqgjYCMWd-1-df7b6e86e416.webp",
@@ -18887,21 +18827,9 @@
     "tag": "#gokruvazo"
   },
   {
-    "id": "DUFqOWYCMB4",
-    "name": "Kalıp Fiyatı",
-    "price": "3 lü kalıp 2950 TL",
-    "description": "",
-    "category": "Vazo",
-    "image": "images/DUFqOWYCMB4-1-9646d9b3b855.webp",
-    "images": [
-      "images/DUFqOWYCMB4-1-9646d9b3b855.webp"
-    ],
-    "tag": "#gokruvazo"
-  },
-  {
     "id": "DUFqEg1iLIk",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 1450  TL",
+    "price": "Kalıp 1590  TL",
     "description": "",
     "category": "Vazo",
     "image": "images/DUFqEg1iLIk-1-21535e10b792.webp",
@@ -18911,81 +18839,9 @@
     "tag": "#gokruvazo"
   },
   {
-    "id": "DUFp5zoCMAW",
-    "name": "Kalıp Fiyatı",
-    "price": "Kalıp 1650 TL",
-    "description": "",
-    "category": "Vazo",
-    "image": "images/DUFp5zoCMAW-1-b9c675153700.webp",
-    "images": [
-      "images/DUFp5zoCMAW-1-b9c675153700.webp"
-    ],
-    "tag": "#gokruvazo"
-  },
-  {
-    "id": "DUERSTOCF2g",
-    "name": "Kalıp Fiyatı",
-    "price": "Kalıp 1850 TL",
-    "description": "",
-    "category": "Duvar süsü",
-    "image": "images/DUERSTOCF2g-1-eb13de909872.webp",
-    "images": [
-      "images/DUERSTOCF2g-1-eb13de909872.webp"
-    ],
-    "tag": "#gokruduvarsusu"
-  },
-  {
-    "id": "DUEQ6x5CGLE",
-    "name": "Kalıp Fiyatı",
-    "price": "2 li kalıp 4450 TL",
-    "description": "",
-    "category": "Duvar süsü",
-    "image": "images/DUEQ6x5CGLE-1-35cc14f7c85a.webp",
-    "images": [
-      "images/DUEQ6x5CGLE-1-35cc14f7c85a.webp"
-    ],
-    "tag": "#gokruduvarsusu"
-  },
-  {
-    "id": "DUEQlLbCOVO",
-    "name": "Kalıp Fiyatı",
-    "price": "Kalıp 890 TL",
-    "description": "",
-    "category": "Duvar süsü",
-    "image": "images/DUEQlLbCOVO-1-43c025712ba4.webp",
-    "images": [
-      "images/DUEQlLbCOVO-1-43c025712ba4.webp"
-    ],
-    "tag": "#gokruduvarsusu"
-  },
-  {
-    "id": "DUEOabeCCQK",
-    "name": "Kalıp Fiyatı",
-    "price": "Kalıp 2100TL",
-    "description": "",
-    "category": "Duvar süsü",
-    "image": "images/DUEOabeCCQK-1-bc89e0f4dd24.webp",
-    "images": [
-      "images/DUEOabeCCQK-1-bc89e0f4dd24.webp"
-    ],
-    "tag": "#gokruduvarsusu"
-  },
-  {
-    "id": "DUENnw1iGLT",
-    "name": "Kalıp Fiyatı",
-    "price": "Kalıp 1950  TL",
-    "description": "",
-    "category": "Duvar süsü",
-    "image": "images/DUENnw1iGLT-1-77c7120a36ff.webp",
-    "images": [
-      "images/DUENnw1iGLT-1-77c7120a36ff.webp"
-    ],
-    "tag": "#gokruduvarsusu"
-  },
-  {
     "id": "DUDjDr7CMv9",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 850 TL",
+    "price": "Kalıp 995 TL",
     "description": "",
     "category": "Sunumluk & Tepsi",
     "image": "images/DUDjDr7CMv9-1-35d351b3f766.webp",
@@ -18997,7 +18853,7 @@
   {
     "id": "DUDf6qJCFA8",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 1550 TL",
+    "price": "Kalıp 2450 TL",
     "description": "",
     "category": "Sunumluk & Tepsi",
     "image": "images/DUDf6qJCFA8-1-e11f6b84fc2a.webp",
@@ -19009,7 +18865,7 @@
   {
     "id": "DUDfbI_CHpX",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 1350 TL",
+    "price": "Kalıp 1490 TL",
     "description": "",
     "category": "Sunumluk & Tepsi",
     "image": "images/DUDfbI_CHpX-1-b81d9068bdd0.webp",
@@ -19019,33 +18875,9 @@
     "tag": "#gokrutepsi"
   },
   {
-    "id": "DUDfKXKCJe5",
-    "name": "Kalıp Fiyatı",
-    "price": "El 150 tl tepsi 850TL",
-    "description": "",
-    "category": "Sunumluk & Tepsi",
-    "image": "images/DUDfKXKCJe5-1-0d239b8fe2db.webp",
-    "images": [
-      "images/DUDfKXKCJe5-1-0d239b8fe2db.webp"
-    ],
-    "tag": "#gokrutepsi"
-  },
-  {
-    "id": "DUDeKLsCOlX",
-    "name": "Kalıp Fiyatı",
-    "price": "Kalıp 350  TL",
-    "description": "",
-    "category": "Sunumluk & Tepsi",
-    "image": "images/DUDeKLsCOlX-1-c190f2b36924.webp",
-    "images": [
-      "images/DUDeKLsCOlX-1-c190f2b36924.webp"
-    ],
-    "tag": "#gokrutepsi"
-  },
-  {
     "id": "DUDKZKciAfp",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 850 TL",
+    "price": "Kalıp 1250 TL",
     "description": "",
     "category": "Sunumluk & Tepsi",
     "image": "images/DUDKZKciAfp-1-c628994abe04.webp",
@@ -19055,69 +18887,9 @@
     "tag": "#gokrutepsi"
   },
   {
-    "id": "DUDKLw5CIP8",
-    "name": "Kalıp Fiyatı",
-    "price": "Kalıp 650  TL",
-    "description": "",
-    "category": "Sunumluk & Tepsi",
-    "image": "images/DUDKLw5CIP8-1-35e7d8c4bff8.webp",
-    "images": [
-      "images/DUDKLw5CIP8-1-35e7d8c4bff8.webp"
-    ],
-    "tag": "#gokrutepsi"
-  },
-  {
-    "id": "DUDKCTGCDPz",
-    "name": "Kalıp Fiyatı",
-    "price": "Kalıp 400  TL",
-    "description": "",
-    "category": "Sunumluk & Tepsi",
-    "image": "images/DUDKCTGCDPz-1-4aec1005f38b.webp",
-    "images": [
-      "images/DUDKCTGCDPz-1-4aec1005f38b.webp"
-    ],
-    "tag": "#gokrutepsi"
-  },
-  {
-    "id": "DUDJstQiPIV",
-    "name": "Kalıp Fiyatı",
-    "price": "Kalıp 650 TL",
-    "description": "",
-    "category": "Sunumluk & Tepsi",
-    "image": "images/DUDJstQiPIV-1-618649572c5d.webp",
-    "images": [
-      "images/DUDJstQiPIV-1-618649572c5d.webp"
-    ],
-    "tag": "#gokrutepsi"
-  },
-  {
-    "id": "DUDJdaLCKn8",
-    "name": "Kalıp Fiyatı",
-    "price": "Kalıp 790 TL",
-    "description": "",
-    "category": "Sunumluk & Tepsi",
-    "image": "images/DUDJdaLCKn8-1-7f715aa633e4.webp",
-    "images": [
-      "images/DUDJdaLCKn8-1-7f715aa633e4.webp"
-    ],
-    "tag": "#gokrutepsi"
-  },
-  {
-    "id": "DUDJUjRCJij",
-    "name": "Kalıp Fiyatı",
-    "price": "Kalıp 790 TL",
-    "description": "",
-    "category": "Sunumluk & Tepsi",
-    "image": "images/DUDJUjRCJij-1-ef0e6ca57092.webp",
-    "images": [
-      "images/DUDJUjRCJij-1-ef0e6ca57092.webp"
-    ],
-    "tag": "#gokrutepsi"
-  },
-  {
     "id": "DUDE94_CH5R",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 990 TL",
+    "price": "Kalıp 1100  TL",
     "description": "",
     "category": "Vazo",
     "image": "images/DUDE94_CH5R-1-5d7fe400b101.webp",
@@ -19129,7 +18901,7 @@
   {
     "id": "DUDEznTiJpS",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 990 TL",
+    "price": "Kalıp 1100 TL",
     "description": "",
     "category": "Vazo",
     "image": "images/DUDEznTiJpS-1-7129fb2fe268.webp",
@@ -19141,7 +18913,7 @@
   {
     "id": "DUDEowNCOhd",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 1250  TL",
+    "price": "Kalıp 1490  TL",
     "description": "",
     "category": "Biblo",
     "image": "images/DUDEowNCOhd-1-439a207e80fe.webp",
@@ -19153,7 +18925,7 @@
   {
     "id": "DUDEfuWiK3h",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 1250 TL",
+    "price": "Kalıp 1490 TL",
     "description": "",
     "category": "Biblo",
     "image": "images/DUDEfuWiK3h-1-4d6d716f7dfa.webp",
@@ -19165,7 +18937,7 @@
   {
     "id": "DUDEZ9MCNcT",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 1250  TL",
+    "price": "Kalıp 1490  TL",
     "description": "",
     "category": "Biblo",
     "image": "images/DUDEZ9MCNcT-1-33f67bdcd2b9.webp",
@@ -19177,7 +18949,7 @@
   {
     "id": "DUDESX1iEny",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 1250 TL",
+    "price": "Kalıp 1490 TL",
     "description": "",
     "category": "Biblo",
     "image": "images/DUDESX1iEny-1-3a4a4c62b83d.webp",
@@ -19189,7 +18961,7 @@
   {
     "id": "DUDEHXfCBFC",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 750  TL",
+    "price": "Kalıp 990  TL",
     "description": "",
     "category": "Sunumluk & Tepsi",
     "image": "images/DUDEHXfCBFC-1-747ee7ed32f1.webp",
@@ -19201,7 +18973,7 @@
   {
     "id": "DUDD0VniOtW",
     "name": "Kalıp Fiyatı",
-    "price": "2li Kalıp fiyatı 850 TL",
+    "price": "2li Kalıp fiyatı 990 TL",
     "description": "",
     "category": "Sunumluk & Tepsi",
     "image": "images/DUDD0VniOtW-1-5806c22a844c.webp",
@@ -19213,7 +18985,7 @@
   {
     "id": "DUDDdndiK9I",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp fiyatı 1100  TL",
+    "price": "Kalıp fiyatı 1300  TL",
     "description": "",
     "category": "Sunumluk & Tepsi",
     "image": "images/DUDDdndiK9I-1-a8b165aa9b79.webp",
@@ -19225,7 +18997,7 @@
   {
     "id": "DUDDH_8iOTr",
     "name": "Kalıp Fiyatı",
-    "price": "2 li kalıp 890  TL",
+    "price": "2 li kalıp 990  TL",
     "description": "",
     "category": "Sunumluk & Tepsi",
     "image": "images/DUDDH_8iOTr-1-5bc04ba53bbd.webp",
@@ -19237,7 +19009,7 @@
   {
     "id": "DUDCxZ3CPLq",
     "name": "Kalıp Fiyatı",
-    "price": "2li kalıp fiyatı 1350 TL",
+    "price": "2li kalıp fiyatı 1590 TL",
     "description": "",
     "category": "Sunumluk & Tepsi",
     "image": "images/DUDCxZ3CPLq-1-05611917eb8e.webp",
@@ -19249,7 +19021,7 @@
   {
     "id": "DT_KhyZCPVI",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 1990 TL",
+    "price": "Kalıp 2750  TL",
     "description": "17x9.5 cm",
     "category": "Tütsülük",
     "image": "images/DT_KhyZCPVI-1-e56dadb18d41.webp",
@@ -19261,7 +19033,7 @@
   {
     "id": "DT--vOziMLI",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 890 TL",
+    "price": "Kalıp 990 TL",
     "description": "10x8.5 cm",
     "category": "Saksı",
     "image": "images/DT--vOziMLI-1-d5b4f120a938.webp",
@@ -19273,7 +19045,7 @@
   {
     "id": "DT-9_rUiK8S",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp fiyatı  1950 TL",
+    "price": "Kalıp fiyatı  2150  TL",
     "description": "15x14 cm",
     "category": "Saksı",
     "image": "images/DT-9_rUiK8S-1-6eddd85d1046.webp",
@@ -19283,33 +19055,9 @@
     "tag": "#gokrusaksi"
   },
   {
-    "id": "DT-90d7iKeL",
-    "name": "Kalıp Fiyatı",
-    "price": "Kalıp 2890  TL",
-    "description": "",
-    "category": "Sunumluk & Tepsi",
-    "image": "images/DT-90d7iKeL-1-33470b491abc.webp",
-    "images": [
-      "images/DT-90d7iKeL-1-33470b491abc.webp"
-    ],
-    "tag": "#gokrutepsi"
-  },
-  {
-    "id": "DT-8f78CF71",
-    "name": "Kalıp Fiyatı",
-    "price": "Kalıp 1150  TL",
-    "description": "13x13",
-    "category": "Kalemlik",
-    "image": "images/DT-8f78CF71-1-c78875777ba3.webp",
-    "images": [
-      "images/DT-8f78CF71-1-c78875777ba3.webp"
-    ],
-    "tag": "#gokrukalemlik"
-  },
-  {
     "id": "DT-8O6WiELI",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 750 TL",
+    "price": "Kalıp 900  TL",
     "description": "19x14 cm\n2 boyutlu",
     "category": "Biblo",
     "image": "images/DT-8O6WiELI-1-5b3391b16fc3.webp",
@@ -19321,7 +19069,7 @@
   {
     "id": "DT-8DtiiCec",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 780  TL",
+    "price": "Kalıp 890  TL",
     "description": "9x11 cm",
     "category": "Vazo",
     "image": "images/DT-8DtiiCec-1-bd2973d6af65.webp",
@@ -19333,7 +19081,7 @@
   {
     "id": "DT-75MRiJCx",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 1995 TL",
+    "price": "Kalıp 2750 TL",
     "description": "18 cm",
     "category": "Tütsülük",
     "image": "images/DT-75MRiJCx-1-c354c551ff48.webp",
@@ -19345,7 +19093,7 @@
   {
     "id": "DT-4381iKWu",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp fiyatı 1750 TL",
+    "price": "Kalıp fiyatı 1850 TL",
     "description": "22x10.5 cm",
     "category": "Biblo",
     "image": "images/DT-4381iKWu-1-b52f4c5b2ce1.webp",
@@ -19355,21 +19103,9 @@
     "tag": "#gokrubiblo"
   },
   {
-    "id": "DT-4NMUCNy0",
-    "name": "Kalıp Fiyatı",
-    "price": "Kalıp 1400 TL",
-    "description": "12x10.5x8 cm",
-    "category": "Kalemlik",
-    "image": "images/DT-4NMUCNy0-1-cbcfc675bd76.webp",
-    "images": [
-      "images/DT-4NMUCNy0-1-cbcfc675bd76.webp"
-    ],
-    "tag": "#gokrukalemlik"
-  },
-  {
     "id": "DT-HLRXCFME",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 2650 TL",
+    "price": "Kalıp 2850 TL",
     "description": "22 cm",
     "category": "Duvar süsü",
     "image": "images/DT-HLRXCFME-1-ae42f3ac2b65.webp",
@@ -19379,21 +19115,9 @@
     "tag": "#gokruduvarsusu"
   },
   {
-    "id": "DT-Gz1OCAP0",
-    "name": "Kalıp Fiyatı",
-    "price": "Kalıp 790 TL",
-    "description": "10.5x5cm",
-    "category": "Lokumluk",
-    "image": "images/DT-Gz1OCAP0-1-12d3b36329f8.webp",
-    "images": [
-      "images/DT-Gz1OCAP0-1-12d3b36329f8.webp"
-    ],
-    "tag": "#gokrulokumluk"
-  },
-  {
     "id": "DT-FiAZCKzc",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 250 TL",
+    "price": "Kalıp 300 TL",
     "description": "13 cm",
     "category": "Duvar süsü",
     "image": "images/DT-FiAZCKzc-1-c3ca8d524e07.webp",
@@ -19405,7 +19129,7 @@
   {
     "id": "DT-D-ghiOzT",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 650 TL",
+    "price": "Kalıp 890 TL",
     "description": "9x11 cm",
     "category": "Saksı",
     "image": "images/DT-D-ghiOzT-1-6787f2bd3b7d.webp",
@@ -19413,18 +19137,6 @@
       "images/DT-D-ghiOzT-1-6787f2bd3b7d.webp"
     ],
     "tag": ""
-  },
-  {
-    "id": "DT-D4s4iEdn",
-    "name": "Kalıp Fiyatı",
-    "price": "Kalıp 1450 TL",
-    "description": "18.12 cm",
-    "category": "Saksı",
-    "image": "images/DT-D4s4iEdn-1-9386b78f6cb8.webp",
-    "images": [
-      "images/DT-D4s4iEdn-1-9386b78f6cb8.webp"
-    ],
-    "tag": "#gokrusaksi"
   },
   {
     "id": "DT-ChUgCAhw",
@@ -19765,7 +19477,7 @@
   {
     "id": "DgpMb7Lxnsq",
     "name": "Kalıp Fiyatı",
-    "price": "750 TL",
+    "price": "790 TL",
     "description": "8x.10",
     "category": "Saksı",
     "image": "images/DgpMb7Lxnsq-1-16a5c9150be3.webp",
@@ -22093,6 +21805,78 @@
     "image": "images/DhAvzTMons4-1-8dd839e813b0.webp",
     "images": [
       "images/DhAvzTMons4-1-8dd839e813b0.webp"
+    ],
+    "tag": "#gokrumevlana48"
+  },
+  {
+    "id": "DhAwZqdou1n",
+    "name": "Kalıp Fiyatı",
+    "price": "1650 TL",
+    "description": "18 cm",
+    "category": "Mevlana",
+    "image": "images/DhAwZqdou1n-1-38b3e612a1f3.webp",
+    "images": [
+      "images/DhAwZqdou1n-1-38b3e612a1f3.webp"
+    ],
+    "tag": "#gokrumevlana48"
+  },
+  {
+    "id": "DhAwWCjocTZ",
+    "name": "Kalıp Fiyatı",
+    "price": "1650 TL",
+    "description": "18 cm",
+    "category": "Mevlana",
+    "image": "images/DhAwWCjocTZ-1-a4049f5c1e74.webp",
+    "images": [
+      "images/DhAwWCjocTZ-1-a4049f5c1e74.webp"
+    ],
+    "tag": "#gokrumevlana48"
+  },
+  {
+    "id": "DhAwS1soQBy",
+    "name": "Kalıp Fiyatı",
+    "price": "1650 TL",
+    "description": "24 cm",
+    "category": "Mevlana",
+    "image": "images/DhAwS1soQBy-1-2f23d35b70ab.webp",
+    "images": [
+      "images/DhAwS1soQBy-1-2f23d35b70ab.webp"
+    ],
+    "tag": "#gokrumevlana48"
+  },
+  {
+    "id": "DhAwQAqI9e9",
+    "name": "Kalıp Fiyatı",
+    "price": "1500 TL",
+    "description": "22 cm",
+    "category": "Mevlana",
+    "image": "images/DhAwQAqI9e9-1-5c92e7e32e61.webp",
+    "images": [
+      "images/DhAwQAqI9e9-1-5c92e7e32e61.webp"
+    ],
+    "tag": "#gokrumevlana48"
+  },
+  {
+    "id": "DhAwMzpoIat",
+    "name": "Kalıp Fiyatı",
+    "price": "990 TL",
+    "description": "10 cm",
+    "category": "Mevlana",
+    "image": "images/DhAwMzpoIat-1-464375612f83.webp",
+    "images": [
+      "images/DhAwMzpoIat-1-464375612f83.webp"
+    ],
+    "tag": "#gokrumevlana48"
+  },
+  {
+    "id": "DhAwJdkoWyb",
+    "name": "Kalıp Fiyatı",
+    "price": "950 TL",
+    "description": "15 cm cap",
+    "category": "Mevlana",
+    "image": "images/DhAwJdkoWyb-1-a38b2b33317b.webp",
+    "images": [
+      "images/DhAwJdkoWyb-1-a38b2b33317b.webp"
     ],
     "tag": "#gokrumevlana48"
   },
