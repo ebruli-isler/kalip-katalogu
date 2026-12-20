@@ -19139,18 +19139,6 @@
     "tag": ""
   },
   {
-    "id": "DT-ChUgCAhw",
-    "name": "Kalıp Fiyatı",
-    "price": "Kalıp fiyatı 650  TL",
-    "description": "11x7  cm\nİç derinlik 6 cm",
-    "category": "Saksı",
-    "image": "images/DT-ChUgCAhw-1-ed569ed54c32.webp",
-    "images": [
-      "images/DT-ChUgCAhw-1-ed569ed54c32.webp"
-    ],
-    "tag": "#gokrusaksi"
-  },
-  {
     "id": "DT-BhQIiD89",
     "name": "Kalıp Fiyatı",
     "price": "Kalıp 750  TL",
@@ -19161,30 +19149,6 @@
       "images/DT-BhQIiD89-1-210e5ab67ba3.webp"
     ],
     "tag": "#gokrutütsü"
-  },
-  {
-    "id": "DT-BYyDiMQ1",
-    "name": "Kalıp Fiyatı",
-    "price": "Kalıp 1990 TL",
-    "description": "15cm",
-    "category": "Vazo",
-    "image": "images/DT-BYyDiMQ1-1-82498b5b98ff.webp",
-    "images": [
-      "images/DT-BYyDiMQ1-1-82498b5b98ff.webp"
-    ],
-    "tag": "#gokruvazo"
-  },
-  {
-    "id": "DT-BFHhCCzT",
-    "name": "Kalıp Fiyatı",
-    "price": "Kalıp fiyatı 600 TL",
-    "description": "8x8.5 cm",
-    "category": "Küllük",
-    "image": "images/DT-BFHhCCzT-1-f4b7492837ff.webp",
-    "images": [
-      "images/DT-BFHhCCzT-1-f4b7492837ff.webp"
-    ],
-    "tag": "#gokruküllük"
   },
   {
     "id": "DT-A7tWCDg6",
@@ -19213,7 +19177,7 @@
   {
     "id": "DT9__CsiPic",
     "name": "Kalıp Fiyatı",
-    "price": "Kalıp 2250 TL",
+    "price": "Kalıp 2390 TL",
     "description": "18x13 cm",
     "category": "Tütsülük",
     "image": "images/DT9__CsiPic-1-442024ce2d9d.webp",
@@ -19221,54 +19185,6 @@
       "images/DT9__CsiPic-1-442024ce2d9d.webp"
     ],
     "tag": "#gokrutütsü"
-  },
-  {
-    "id": "DT25ADGiLY9",
-    "name": "Kalıp Fiyatı",
-    "price": "// kalıp 750 TL",
-    "description": "#gokrukalemlik",
-    "category": "Kalemlik",
-    "image": "images/DT25ADGiLY9-1-8fd5979c67ec.webp",
-    "images": [
-      "images/DT25ADGiLY9-1-8fd5979c67ec.webp"
-    ],
-    "tag": "#gokrukalemlik"
-  },
-  {
-    "id": "DTxUTUeCBCz",
-    "name": "Kalıp Fiyatı",
-    "price": "2250 TL",
-    "description": "#gokruduvarsusu",
-    "category": "Duvar süsü",
-    "image": "images/panel-f530367beab7a04142034b15.webp",
-    "images": [
-      "images/panel-f530367beab7a04142034b15.webp"
-    ],
-    "tag": "#gokruduvarsusu"
-  },
-  {
-    "id": "DTxUP7_iH6L",
-    "name": "Kalıp Fiyatı",
-    "price": "2250 TL",
-    "description": "",
-    "category": "Duvar süsü",
-    "image": "images/panel-357b859fc11b6e0a44ca56da.webp",
-    "images": [
-      "images/panel-357b859fc11b6e0a44ca56da.webp"
-    ],
-    "tag": "#gokruduvarsusu"
-  },
-  {
-    "id": "DTvQFkkiChU",
-    "name": "Kalıp Fiyatı",
-    "price": "2250 TL",
-    "description": "",
-    "category": "Duvar süsü",
-    "image": "images/panel-5e07087351355f54ffe12722.webp",
-    "images": [
-      "images/panel-5e07087351355f54ffe12722.webp"
-    ],
-    "tag": "#gokruduvarsusu"
   },
   {
     "id": "DTspnabCJba",
