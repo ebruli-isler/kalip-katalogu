@@ -2792,12 +2792,13 @@
   {
     "id": "DfUnsf5R6GW",
     "name": "Kalıp Fiyatı",
-    "price": "3900 TL",
+    "price": "4.250TL",
     "description": "Kabe",
     "category": "Ramazan",
     "image": "images/panel-29e2b20afdf52f3303d1a3ef.webp",
     "images": [
-      "images/panel-29e2b20afdf52f3303d1a3ef.webp"
+      "images/panel-29e2b20afdf52f3303d1a3ef.webp",
+      "images/panel-567802b3bce7e51dbe345304.webp"
     ],
     "tag": "#gokrumevlana48"
   },
