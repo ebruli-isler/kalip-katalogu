@@ -23184,6 +23184,235 @@
     "tag": "#gokrulokumluk48"
   },
   {
+    "id": "DhYN7NMn59u",
+    "name": "Kalıp Fiyatı",
+    "price": "15 cm 2250 TL\n10 cm  1250 TL",
+    "description": "",
+    "category": "Tütsülük",
+    "image": "images/DhYN7NMn59u-2-4dcdbf52a9ea.webp",
+    "images": [
+      "images/DhYN7NMn59u-2-4dcdbf52a9ea.webp",
+      "images/panel-07f2773eaf5e64038211adf4.webp"
+    ],
+    "tag": "#gokrutütsü48"
+  },
+  {
+    "id": "DhYJFwWt1N6",
+    "name": "Kalıp Fiyatı",
+    "price": "adet 490 TL",
+    "description": "",
+    "category": "Set",
+    "image": "images/DhYJFwWt1N6-1-0866b842ff4c.webp",
+    "images": [
+      "images/DhYJFwWt1N6-1-0866b842ff4c.webp"
+    ],
+    "tag": "#gokrusetoglankız"
+  },
+  {
+    "id": "DhXP6pPPOqV",
+    "name": "Kalıp Fiyatı",
+    "price": "adet 490 TL",
+    "description": "",
+    "category": "Set",
+    "image": "images/DhXP6pPPOqV-1-7c7d45480103.webp",
+    "images": [
+      "images/DhXP6pPPOqV-1-7c7d45480103.webp"
+    ],
+    "tag": "#gokrusetoglankız"
+  },
+  {
+    "id": "DhXO77Bh4FY",
+    "name": "Kalıp Fiyatı",
+    "price": "adet 300 TL",
+    "description": "",
+    "category": "Set",
+    "image": "images/DhXO77Bh4FY-1-497c2109bc2a.webp",
+    "images": [
+      "images/DhXO77Bh4FY-1-497c2109bc2a.webp"
+    ],
+    "tag": "#gokrusetoglankız"
+  },
+  {
+    "id": "DhWHZNwsEiI",
+    "name": "Kalıp Fiyatı",
+    "price": "1850 TL",
+    "description": "",
+    "category": "Duvar süsü",
+    "image": "images/DhWHZNwsEiI-1-db99867ca9b8.webp",
+    "images": [
+      "images/DhWHZNwsEiI-1-db99867ca9b8.webp"
+    ],
+    "tag": "#gokruduvarsusu48"
+  },
+  {
+    "id": "DhWHW-yuBaJ",
+    "name": "Kalıp Fiyatı",
+    "price": "1950 TL",
+    "description": "",
+    "category": "Duvar süsü",
+    "image": "images/DhWHW-yuBaJ-1-eea175f26c0a.webp",
+    "images": [
+      "images/DhWHW-yuBaJ-1-eea175f26c0a.webp"
+    ],
+    "tag": "#gokruduvarsusu48"
+  },
+  {
+    "id": "DhWHH7MAZa6",
+    "name": "Kalıp Fiyatı",
+    "price": "950 TL",
+    "description": "",
+    "category": "Kapaklı kutu",
+    "image": "images/DhWHH7MAZa6-1-6cfeadb102a5.webp",
+    "images": [
+      "images/DhWHH7MAZa6-1-6cfeadb102a5.webp"
+    ],
+    "tag": "#gokrukapaklikutu"
+  },
+  {
+    "id": "Dg76NV8OOwx",
+    "name": "Kalıp Fiyatı",
+    "price": "400 TL",
+    "description": "",
+    "category": "Yaprak",
+    "image": "images/Dg76NV8OOwx-1-ca5cbabd9a29.webp",
+    "images": [
+      "images/Dg76NV8OOwx-1-ca5cbabd9a29.webp"
+    ],
+    "tag": "#gokruyaprak"
+  },
+  {
+    "id": "Dg76LREuvUi",
+    "name": "Kalıp Fiyatı",
+    "price": "500 TL",
+    "description": "",
+    "category": "Mum",
+    "image": "images/Dg76LREuvUi-1-46da98c4da55.webp",
+    "images": [
+      "images/Dg76LREuvUi-1-46da98c4da55.webp"
+    ],
+    "tag": "#gokrumum48"
+  },
+  {
+    "id": "Dg76Dv2PcLc",
+    "name": "Kalıp Fiyatı",
+    "price": "650 TL",
+    "description": "",
+    "category": "Mum",
+    "image": "images/panel-480840cdd52468646174ab7e.webp",
+    "images": [
+      "images/panel-480840cdd52468646174ab7e.webp"
+    ],
+    "tag": "#gokrumum48"
+  },
+  {
+    "id": "Dg76BWEtCNc",
+    "name": "Kalıp Fiyatı",
+    "price": "500 TL",
+    "description": "",
+    "category": "Mumluk",
+    "image": "images/Dg76BWEtCNc-1-83cb92ef508d.webp",
+    "images": [
+      "images/Dg76BWEtCNc-1-83cb92ef508d.webp"
+    ],
+    "tag": "#gokrumum48"
+  },
+  {
+    "id": "Dg7nYa1I8xz",
+    "name": "Kalıp Fiyatı",
+    "price": "590 TL",
+    "description": "",
+    "category": "Mumluk",
+    "image": "images/Dg7nYa1I8xz-1-60f46cdea582.webp",
+    "images": [
+      "images/Dg7nYa1I8xz-1-60f46cdea582.webp"
+    ],
+    "tag": "#gokrumum48"
+  },
+  {
+    "id": "Dg7nVfqITSc",
+    "name": "Kalıp Fiyatı",
+    "price": "490 TL",
+    "description": "",
+    "category": "Mumluk",
+    "image": "images/Dg7nVfqITSc-1-3251495cc560.webp",
+    "images": [
+      "images/Dg7nVfqITSc-1-3251495cc560.webp"
+    ],
+    "tag": "#gokrumum48"
+  },
+  {
+    "id": "Dg7k1IDosvj",
+    "name": "Kalıp Fiyatı",
+    "price": "350 TL",
+    "description": "4.8x6 cm\nTop olan mumluk",
+    "category": "Mumluk",
+    "image": "images/Dg7k1IDosvj-1-eb23e026fdc7.webp",
+    "images": [
+      "images/Dg7k1IDosvj-1-eb23e026fdc7.webp"
+    ],
+    "tag": "#gokrumum48"
+  },
+  {
+    "id": "Dg7kFXEoWW7",
+    "name": "Kalıp Fiyatı",
+    "price": "5x6 cm  büyük 150 TL\n3.5x6 cm kücük  85 TL",
+    "description": "",
+    "category": "Mumluk",
+    "image": "images/Dg7kFXEoWW7-1-5ce44a5cc66a.webp",
+    "images": [
+      "images/Dg7kFXEoWW7-1-5ce44a5cc66a.webp"
+    ],
+    "tag": "#gokrumum48"
+  },
+  {
+    "id": "Dg7jMBAoOyH",
+    "name": "Kalıp Fiyatı",
+    "price": "450 TL",
+    "description": "",
+    "category": "Mumluk",
+    "image": "images/Dg7jMBAoOyH-1-c44bf4920ac2.webp",
+    "images": [
+      "images/Dg7jMBAoOyH-1-c44bf4920ac2.webp"
+    ],
+    "tag": "#gokrumum48"
+  },
+  {
+    "id": "Dg7jJqDIqkh",
+    "name": "Kalıp Fiyatı",
+    "price": "80 TL",
+    "description": "🖤1. kalite esnek vakumlanmış  silikon\nile yapılmış\n👈👉#teraryum, 👉#Mum, 👉👉#Vazo,👉 Tütsülük, 👉tepsi 👉Bebek👉Çiçek,👉 boyakiti 👉 ,biblo, 👉balkonsüsü 👉 ,kupaüzeri 👈 modelleri  vb.  her çeşit kokulu taş kalıpları hepsini aynı noktada bulabileceğiniz tek adres...\n👉Kalıplarım vakumlu yapılmaktadır hata, defo, hava kabarcığı ve delikli gözenekler  asla olmaz...\n👉Ödemeler ister havale eft olup,  kargo çıkışları  ödeme geldikten sonra geçmiş olduğunuz siparişinizin  azlığına çokluğuna göre\n👉(8 ila10  iş günü) 👈\nve benim sipariş yoğunluğuma göre sağlanacaktır.  toplu siparişlerinizde\n👉 (15 iş günü)...👈\n👉Kargo ücreti alıcıya aittir, ürün ücretine eklenip hesaba alınıp peşin ödeme yollanmaktadır.\n👉Gözden kaçmış bir hata kusur durumunda  değişim vardır\n♥️Herkese keyifli alışverişler diliyorum sevgiler...\n#gokruyaprak",
+    "category": "Yaprak",
+    "image": "images/Dg7jJqDIqkh-1-1318fe805562.webp",
+    "images": [
+      "images/Dg7jJqDIqkh-1-1318fe805562.webp"
+    ],
+    "tag": "#gokruyaprak"
+  },
+  {
+    "id": "Dg7jHJEolfN",
+    "name": "Kalıp Fiyatı",
+    "price": "300 TL",
+    "description": "",
+    "category": "Mumluk",
+    "image": "images/Dg7jHJEolfN-1-93e4ea75899e.webp",
+    "images": [
+      "images/Dg7jHJEolfN-1-93e4ea75899e.webp"
+    ],
+    "tag": "#gokrumum48"
+  },
+  {
+    "id": "Dg7jDiKo5b_",
+    "name": "Kalıp Fiyatı",
+    "price": "5x6 cm  büyük 150 TL\n3.5x6 cm kücük  85 TL",
+    "description": "",
+    "category": "Mumluk",
+    "image": "images/Dg7jDiKo5b_-1-484cd1f3259d.webp",
+    "images": [
+      "images/Dg7jDiKo5b_-1-484cd1f3259d.webp"
+    ],
+    "tag": "#gokrumum48"
+  },
+  {
     "id": "DfnOQ00BwMn",
     "name": "Kalıp Fiyatı",
     "price": "16cm 1.950TL                                                                                                                                                            25 cm 5.100TL",
@@ -23250,28 +23479,6 @@
     ]
   },
   {
-    "id": "Dg76LREuvUi",
-    "name": "Kalıp Fiyatı",
-    "price": "",
-    "description": "",
-    "category": "Mum",
-    "image": "images/Dg76LREuvUi-1-46da98c4da55.webp",
-    "images": [
-      "images/Dg76LREuvUi-1-46da98c4da55.webp"
-    ]
-  },
-  {
-    "id": "Dg76Dv2PcLc",
-    "name": "Kalıp Fiyatı",
-    "price": "",
-    "description": "",
-    "category": "Mum",
-    "image": "images/panel-480840cdd52468646174ab7e.webp",
-    "images": [
-      "images/panel-480840cdd52468646174ab7e.webp"
-    ]
-  },
-  {
     "id": "Da-o9jKoFc0",
     "name": "Kalıp Fiyatı",
     "price": "",
@@ -23280,18 +23487,6 @@
     "image": "images/Da-o9jKoFc0-1-8d8c39b61125.webp",
     "images": [
       "images/Da-o9jKoFc0-1-8d8c39b61125.webp"
-    ]
-  },
-  {
-    "id": "DhYN7NMn59u",
-    "name": "Kalıp Fiyatı",
-    "price": "",
-    "description": "",
-    "category": "Tütsülük",
-    "image": "images/DhYN7NMn59u-2-4dcdbf52a9ea.webp",
-    "images": [
-      "images/DhYN7NMn59u-2-4dcdbf52a9ea.webp",
-      "images/panel-07f2773eaf5e64038211adf4.webp"
     ]
   }
 ]
