@@ -24613,6 +24613,270 @@
     "tag": "#gokruteraryum48"
   },
   {
+    "id": "DhnGKDOhB9J",
+    "name": "Kalıp Fiyatı",
+    "price": "2750TL",
+    "description": "",
+    "category": "Tütsülük",
+    "image": "images/DhnGKDOhB9J-1-66e932228a9b.webp",
+    "images": [
+      "images/DhnGKDOhB9J-1-66e932228a9b.webp"
+    ],
+    "tag": "#gokrutütsü48"
+  },
+  {
+    "id": "DhnGHN6B3Oo",
+    "name": "Kalıp Fiyatı",
+    "price": "2500TL",
+    "description": "",
+    "category": "Tütsülük",
+    "image": "images/DhnGHN6B3Oo-1-8d299df68ba1.webp",
+    "images": [
+      "images/DhnGHN6B3Oo-1-8d299df68ba1.webp"
+    ],
+    "tag": "#gokrutütsü48"
+  },
+  {
+    "id": "DhnEdBYhJoJ",
+    "name": "Kalıp Fiyatı",
+    "price": "1350 TL",
+    "description": "",
+    "category": "Küllük",
+    "image": "images/DhnEdBYhJoJ-1-861f5563af08.webp",
+    "images": [
+      "images/DhnEdBYhJoJ-1-861f5563af08.webp"
+    ],
+    "tag": "#gokruküllük"
+  },
+  {
+    "id": "DhnEUA_BwZM",
+    "name": "Kalıp Fiyatı",
+    "price": "adet 900 TL",
+    "description": "",
+    "category": "Tütsülük",
+    "image": "images/DhnEUA_BwZM-1-4acb220debc0.webp",
+    "images": [
+      "images/DhnEUA_BwZM-1-4acb220debc0.webp"
+    ],
+    "tag": "#gokrutütsü48"
+  },
+  {
+    "id": "DhnEMyphThM",
+    "name": "Kalıp Fiyatı",
+    "price": "1750TL",
+    "description": "",
+    "category": "Tütsülük",
+    "image": "images/DhnEMyphThM-1-ba5a0ea7c959.webp",
+    "images": [
+      "images/DhnEMyphThM-1-ba5a0ea7c959.webp"
+    ],
+    "tag": "#gokrutütsü48"
+  },
+  {
+    "id": "DhnEGjMB4zr",
+    "name": "Kalıp Fiyatı",
+    "price": "1150  TL",
+    "description": "",
+    "category": "Kalemlik",
+    "image": "images/DhnEGjMB4zr-1-394248f71af3.webp",
+    "images": [
+      "images/DhnEGjMB4zr-1-394248f71af3.webp"
+    ],
+    "tag": "#gokrukalemlik48"
+  },
+  {
+    "id": "DhnEEVtuunq",
+    "name": "Kalıp Fiyatı",
+    "price": "850 TL",
+    "description": "",
+    "category": "Küllük",
+    "image": "images/DhnEEVtuunq-1-872510fb6269.webp",
+    "images": [
+      "images/DhnEEVtuunq-1-872510fb6269.webp"
+    ],
+    "tag": "#gokruküllük"
+  },
+  {
+    "id": "DhnEDDnuy9g",
+    "name": "Kalıp Fiyatı",
+    "price": "1350TL",
+    "description": "",
+    "category": "Küllük",
+    "image": "images/DhnEDDnuy9g-1-1dd1b1cefd1f.webp",
+    "images": [
+      "images/DhnEDDnuy9g-1-1dd1b1cefd1f.webp"
+    ],
+    "tag": "#gokruküllük"
+  },
+  {
+    "id": "DhnEAxYBZ7z",
+    "name": "Kalıp Fiyatı",
+    "price": "1350TL",
+    "description": "",
+    "category": "Küllük",
+    "image": "images/DhnEAxYBZ7z-1-14550c3966e9.webp",
+    "images": [
+      "images/DhnEAxYBZ7z-1-14550c3966e9.webp"
+    ],
+    "tag": "#gokruküllük"
+  },
+  {
+    "id": "DhnD-iABpko",
+    "name": "Kalıp Fiyatı",
+    "price": "2290 TL",
+    "description": "",
+    "category": "Tütsülük",
+    "image": "images/DhnD-iABpko-1-9150884ea2f0.webp",
+    "images": [
+      "images/DhnD-iABpko-1-9150884ea2f0.webp"
+    ],
+    "tag": "#gokrutütsü48"
+  },
+  {
+    "id": "DhnD5NRtArH",
+    "name": "Kalıp Fiyatı",
+    "price": "2 li kalıp 2550  TL",
+    "description": "",
+    "category": "Mumluk",
+    "image": "images/DhnD5NRtArH-1-baa578d41e97.webp",
+    "images": [
+      "images/DhnD5NRtArH-1-baa578d41e97.webp"
+    ],
+    "tag": "#gokrumumlukset"
+  },
+  {
+    "id": "DhnD3EqBkus",
+    "name": "Kalıp Fiyatı",
+    "price": "2 li kalıp 2550  TL",
+    "description": "",
+    "category": "Mumluk",
+    "image": "images/DhnD3EqBkus-1-99d09a24a05a.webp",
+    "images": [
+      "images/DhnD3EqBkus-1-99d09a24a05a.webp"
+    ],
+    "tag": "#gokrumumlukset"
+  },
+  {
+    "id": "DhnDzHMNEoj",
+    "name": "Kalıp Fiyatı",
+    "price": "1590  TL",
+    "description": "",
+    "category": "Diğer",
+    "image": "images/DhnDzHMNEoj-1-1359795a0b46.webp",
+    "images": [
+      "images/DhnDzHMNEoj-1-1359795a0b46.webp"
+    ],
+    "tag": "#gokruaşcı"
+  },
+  {
+    "id": "DhnDvbuptUE",
+    "name": "Kalıp Fiyatı",
+    "price": "10 cm 950  TL\n16 cm 1990 TL",
+    "description": "",
+    "category": "Diğer",
+    "image": "images/DhnDvbuptUE-1-0bc2d74ea9a6.webp",
+    "images": [
+      "images/DhnDvbuptUE-1-0bc2d74ea9a6.webp"
+    ],
+    "tag": "#gokruaşcı"
+  },
+  {
+    "id": "DhnDQ6ehsZf",
+    "name": "Kalıp Fiyatı",
+    "price": "1590  TL",
+    "description": "",
+    "category": "Diğer",
+    "image": "images/DhnDQ6ehsZf-1-2365d7553d9e.webp",
+    "images": [
+      "images/DhnDQ6ehsZf-1-2365d7553d9e.webp"
+    ],
+    "tag": "#gokruaşcı"
+  },
+  {
+    "id": "DhnDJpENR0Y",
+    "name": "Kalıp Fiyatı",
+    "price": "1890 TL",
+    "description": "",
+    "category": "Diğer",
+    "image": "images/DhnDJpENR0Y-1-1d7b1f0d7d7e.webp",
+    "images": [
+      "images/DhnDJpENR0Y-1-1d7b1f0d7d7e.webp"
+    ],
+    "tag": "#gokruaşcı"
+  },
+  {
+    "id": "DhnDEkGsqSv",
+    "name": "Kalıp Fiyatı",
+    "price": "10 cm 950  TL\n16 cm 1990 TL",
+    "description": "",
+    "category": "Diğer",
+    "image": "images/DhnDEkGsqSv-1-ce10fd646c80.webp",
+    "images": [
+      "images/DhnDEkGsqSv-1-ce10fd646c80.webp"
+    ],
+    "tag": "#gokruaşcı"
+  },
+  {
+    "id": "DhnC8iMBCXN",
+    "name": "Kalıp Fiyatı",
+    "price": "2250 TL",
+    "description": "",
+    "category": "Diğer",
+    "image": "images/DhnC8iMBCXN-1-9b3ddb0d677a.webp",
+    "images": [
+      "images/DhnC8iMBCXN-1-9b3ddb0d677a.webp"
+    ],
+    "tag": "#gokruaşcı"
+  },
+  {
+    "id": "DhnC3z1hPNV",
+    "name": "Kalıp Fiyatı",
+    "price": "10 cm 950  TL\n16 cm 1990 TL",
+    "description": "",
+    "category": "Diğer",
+    "image": "images/DhnC3z1hPNV-1-a1b1d3d89f08.webp",
+    "images": [
+      "images/DhnC3z1hPNV-1-a1b1d3d89f08.webp"
+    ],
+    "tag": "#gokruaşcı"
+  },
+  {
+    "id": "DhnCyD8uyZS",
+    "name": "Kalıp Fiyatı",
+    "price": "adet 850 TL",
+    "description": "",
+    "category": "Diğer",
+    "image": "images/DhnCyD8uyZS-1-b122464f8725.webp",
+    "images": [
+      "images/DhnCyD8uyZS-1-b122464f8725.webp"
+    ],
+    "tag": "#gokruaşcı"
+  },
+  {
+    "id": "DhnCt6eBnU7",
+    "name": "Kalıp Fiyatı",
+    "price": "adet 1690 TL",
+    "description": "",
+    "category": "Diğer",
+    "image": "images/DhnCt6eBnU7-1-dbdf562add22.webp",
+    "images": [
+      "images/DhnCt6eBnU7-1-dbdf562add22.webp"
+    ],
+    "tag": "#gokruaşcı"
+  },
+  {
+    "id": "DhnCkAnhgQu",
+    "name": "Kalıp Fiyatı",
+    "price": "400 TL",
+    "description": "",
+    "category": "Mumluk",
+    "image": "images/DhnCkAnhgQu-1-df2f4cc5f24c.webp",
+    "images": [
+      "images/DhnCkAnhgQu-1-df2f4cc5f24c.webp"
+    ],
+    "tag": "#gokrumum48"
+  },
+  {
     "id": "DfnOQ00BwMn",
     "name": "Kalıp Fiyatı",
     "price": "16cm 1.950TL                                                                                                                                                            25 cm 5.100TL",
