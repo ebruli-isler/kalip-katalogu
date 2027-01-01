@@ -20132,12 +20132,13 @@
   {
     "id": "Dg5BmBlRfse",
     "name": "Kalıp Fiyatı",
-    "price": "kücük 490 TL\nBüyük 750 TL",
+    "price": "kücük 490 TL\r\nBüyük 750 TL",
     "description": "",
     "category": "Saksı",
     "image": "images/Dg5BmBlRfse-1-a3328e052443.webp",
     "images": [
-      "images/Dg5BmBlRfse-1-a3328e052443.webp"
+      "images/Dg5BmBlRfse-1-a3328e052443.webp",
+      "images/panel-1cf98958cdd6451b210a72ff.webp"
     ],
     "tag": "#modelgokru82"
   },
