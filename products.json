@@ -2,7 +2,7 @@
   {
     "id": "De4DcWBRtx7",
     "name": "Kalıp Fiyatı",
-    "price": "Büyük kalıp 1450TL.                                                                                                                                             Orta kalıp 1.350TL.                                                                                                                                             Küçük kalıp 1150TL.",
+    "price": "Büyük kalıp 1990 TL\nOrta kalıp 1.690₺\nKüçük kalıp 1590 ₺",
     "description": "Kapaklı mumluk",
     "category": "Mumluk",
     "image": "images/De4DcWBRtx7.webp",
@@ -362,7 +362,7 @@
   {
     "id": "Dgb5CUnR8Vu",
     "name": "Kalıp Fiyatı",
-    "price": "2550 TL",
+    "price": "3500  TL",
     "description": "",
     "category": "Ramazan",
     "image": "images/panel-2856c84b925c8c0589513c48.webp",
@@ -21662,7 +21662,7 @@
   {
     "id": "DhAyoIhoFYH",
     "name": "Kalıp Fiyatı",
-    "price": "1350 TL",
+    "price": "1690  TL",
     "description": "",
     "category": "Ramazan",
     "image": "images/panel-e936eec141fd0702ffd2754c.webp",
@@ -21686,7 +21686,7 @@
   {
     "id": "DhAyitPIeC6",
     "name": "Kalıp Fiyatı",
-    "price": "1250 TL",
+    "price": "1490 TL",
     "description": "10 cm",
     "category": "Ramazan",
     "image": "images/panel-59a4ac1fb37b7cbef4770547.webp",
@@ -21782,7 +21782,7 @@
   {
     "id": "DhAx1P_IBQb",
     "name": "Kalıp Fiyatı",
-    "price": "1250 TL",
+    "price": "1490  TL",
     "description": "",
     "category": "Ramazan",
     "image": "images/panel-e8c02a760a86a41a03638587.webp",
@@ -21794,7 +21794,7 @@
   {
     "id": "DhAxvhpI51S",
     "name": "Kalıp Fiyatı",
-    "price": "1100 TL",
+    "price": "1490 TL",
     "description": "10 cm",
     "category": "Ramazan",
     "image": "images/panel-2f6053e82cb8b3f9fbfd3aa9.webp",
@@ -21819,7 +21819,7 @@
   {
     "id": "DhAxLZsBEo6",
     "name": "Kalıp Fiyatı",
-    "price": "1100 TL",
+    "price": "1450 TL",
     "description": "",
     "category": "Ramazan",
     "image": "images/DhAxLZsBEo6-1-5a0ac38e82a4.webp",
@@ -21844,7 +21844,7 @@
   {
     "id": "DhAw5K2ITJ5",
     "name": "Kalıp Fiyatı",
-    "price": "1150 TL",
+    "price": "1490 TL",
     "description": "10 cm",
     "category": "Ramazan",
     "image": "images/DhAw5K2ITJ5-1-9c7c476f7332.webp",
@@ -21858,7 +21858,7 @@
   {
     "id": "DhAwe_jIcJ9",
     "name": "Kalıp Fiyatı",
-    "price": "1250 TL",
+    "price": "1550TL",
     "description": "10 cm",
     "category": "Ramazan",
     "image": "images/panel-9d912ca84baecacc03282b7d.webp",
@@ -22603,7 +22603,7 @@
   {
     "id": "DhGhzVMRg-B",
     "name": "Kalıp Fiyatı",
-    "price": "2100 TL",
+    "price": "2790  TL",
     "description": "25x18 cm",
     "category": "Duvar süsü",
     "image": "images/panel-4f20d06ae27a6f6d24113682.webp",
@@ -23113,7 +23113,7 @@
   {
     "id": "DhQhSUmNim9",
     "name": "Kalıp Fiyatı",
-    "price": "1350 TL",
+    "price": "1550 TL",
     "description": "",
     "category": "Ramazan",
     "image": "images/DhQhSUmNim9-1-243cef0f3dd9.webp",
@@ -24603,18 +24603,6 @@
     "tag": "#gokruteraryum48"
   },
   {
-    "id": "DhnGKDOhB9J",
-    "name": "Kalıp Fiyatı",
-    "price": "2750TL",
-    "description": "",
-    "category": "Tütsülük",
-    "image": "images/panel-5a3cd4168401ab833662b398.webp",
-    "images": [
-      "images/panel-5a3cd4168401ab833662b398.webp"
-    ],
-    "tag": "#gokrutütsü48"
-  },
-  {
     "id": "DhnGHN6B3Oo",
     "name": "Kalıp Fiyatı",
     "price": "2500TL",
@@ -24629,7 +24617,7 @@
   {
     "id": "DhnEdBYhJoJ",
     "name": "Kalıp Fiyatı",
-    "price": "1350 TL",
+    "price": "1690 TL",
     "description": "",
     "category": "Küllük",
     "image": "images/panel-8a8b19f339cfe0db3c1cd413.webp",
@@ -24641,7 +24629,7 @@
   {
     "id": "DhnEUA_BwZM",
     "name": "Kalıp Fiyatı",
-    "price": "adet 900 TL",
+    "price": "adet 1450  TL",
     "description": "",
     "category": "Tütsülük",
     "image": "images/panel-9dd8508b77cd2ffe4826d407.webp",
@@ -24653,7 +24641,7 @@
   {
     "id": "DhnEMyphThM",
     "name": "Kalıp Fiyatı",
-    "price": "1750TL",
+    "price": "1990TL",
     "description": "",
     "category": "Tütsülük",
     "image": "images/panel-f1c961305cb5c1082cdc115e.webp",
@@ -24677,7 +24665,7 @@
   {
     "id": "DhnEEVtuunq",
     "name": "Kalıp Fiyatı",
-    "price": "850 TL",
+    "price": "1290 TL",
     "description": "",
     "category": "Küllük",
     "image": "images/panel-e407862fcec783dbe3cacc4e.webp",
@@ -24689,7 +24677,7 @@
   {
     "id": "DhnEDDnuy9g",
     "name": "Kalıp Fiyatı",
-    "price": "1350TL",
+    "price": "1690 TL",
     "description": "",
     "category": "Küllük",
     "image": "images/panel-50b81e85f4de58fa1fe88162.webp",
@@ -24701,7 +24689,7 @@
   {
     "id": "DhnEAxYBZ7z",
     "name": "Kalıp Fiyatı",
-    "price": "1350TL",
+    "price": "1690TL",
     "description": "",
     "category": "Küllük",
     "image": "images/panel-eaa6061cef9b8a86c1bfa7f6.webp",
@@ -24713,7 +24701,7 @@
   {
     "id": "DhnD-iABpko",
     "name": "Kalıp Fiyatı",
-    "price": "2290 TL",
+    "price": "2990  TL",
     "description": "",
     "category": "Tütsülük",
     "image": "images/panel-24ecdb30eeacb7fe63f89612.webp",
@@ -24725,7 +24713,7 @@
   {
     "id": "DhnD5NRtArH",
     "name": "Kalıp Fiyatı",
-    "price": "2 li kalıp 2550  TL",
+    "price": "2 li kalıp 3750  TL",
     "description": "",
     "category": "Mumluk",
     "image": "images/panel-73dfc8c5750f127cf1cec544.webp",
@@ -24737,7 +24725,7 @@
   {
     "id": "DhnD3EqBkus",
     "name": "Kalıp Fiyatı",
-    "price": "2 li kalıp 2550  TL",
+    "price": "2 li kalıp 3750  TL",
     "description": "",
     "category": "Mumluk",
     "image": "images/panel-a764701d0a1249e53e52193f.webp",
@@ -24749,7 +24737,7 @@
   {
     "id": "DhnDzHMNEoj",
     "name": "Kalıp Fiyatı",
-    "price": "1590  TL",
+    "price": "1790  TL",
     "description": "",
     "category": "Mutfak",
     "image": "images/DhnDzHMNEoj-1-1359795a0b46.webp",
@@ -24762,7 +24750,7 @@
   {
     "id": "DhnDvbuptUE",
     "name": "Kalıp Fiyatı",
-    "price": "10 cm 950  TL\r\n16 cm 1990 TL",
+    "price": "10 cm 1590  TL\n16 cm 2450  TL",
     "description": "",
     "category": "Mutfak",
     "image": "images/panel-3103e2bba0b9434311a6880f.webp",
@@ -24774,7 +24762,7 @@
   {
     "id": "DhnDQ6ehsZf",
     "name": "Kalıp Fiyatı",
-    "price": "1590  TL",
+    "price": "1790 TL",
     "description": "",
     "category": "Mutfak",
     "image": "images/panel-fe6269929f869942a170f7f5.webp",
@@ -24798,7 +24786,7 @@
   {
     "id": "DhnDEkGsqSv",
     "name": "Kalıp Fiyatı",
-    "price": "10 cm 950  TL\r\n16 cm 1990 TL",
+    "price": "10 cm 1590  TL\n16 cm 2450  TL",
     "description": "",
     "category": "Mutfak",
     "image": "images/panel-74ae9a44ee1fbf511b088a80.webp",
@@ -24823,7 +24811,7 @@
   {
     "id": "DhnC3z1hPNV",
     "name": "Kalıp Fiyatı",
-    "price": "10 cm 950  TL\r\n16 cm 1990 TL",
+    "price": "10 cm 1590  TL\n16 cm 2450 TL",
     "description": "",
     "category": "Mutfak",
     "image": "images/panel-0251270ffa2915c59b1c9b1d.webp",
